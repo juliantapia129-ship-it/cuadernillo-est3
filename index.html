@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estadística III — Cuadernillo</title>
-<meta name="claude:search" content="Muestra interactiva de un cuadernillo de ejercicios de Estadística III, unidad de estimación puntual, tema estimadores insesgados. Se leen definiciones y herramientas, se resuelven ejercicios con pistas que se abren de a una y se marca el avance. Aspecto de libro de matemática compuesto en LaTeX, con símbolos coloreados por tipo.">
+<meta name="claude:search" content="Biblioteca de libros de estudio de Estadística III: un capítulo de contenidos evaluados, ocho unidades con teoría y ejercicios guiados, la guía de prácticos y un libro de glosario y ejercicios para leer en voz alta la notación matemática. Se abren como libros, con pistas y soluciones de a una, progreso, notas y objetivo diario. Aspecto de libro de matemática compuesto en LaTeX, con símbolos coloreados por tipo.">
 <link rel="stylesheet" href="katex/katex.min.css">
 <style>
 @font-face{font-family:"CMU Serif";font-style:normal;font-weight:400;font-display:block;src:url("fonts/cmu-serif-500-roman.woff2") format("woff2")}
@@ -422,6 +422,7 @@ ul.it{list-style:none;margin:.3em 0 .6em;padding-left:1.2em}ul.it li{margin:0 0 
 /*rev17*/#ribbon{transform:translateY(calc(-100% - 48px))}#ribbon.on{transform:none}#pfoot{opacity:1;background:linear-gradient(transparent,var(--bg,#fff) 55%)}#pfoot>*{opacity:.62}.btoc li{min-height:0;padding:4px 0 4px 1.3em;line-height:1.35}.btoc li.sec{padding-left:0;margin-top:.6em}.btoc li.sec:first-child{margin-top:0}.btoc li.sec .ok{display:none}.tb0 td{vertical-align:top}.btoc{text-align:left;hyphens:manual}#pfoot{background:linear-gradient(transparent,var(--bg,#fff) 30%)}@font-face{font-family:KaTeX_Main;font-style:normal;font-weight:400;font-display:block;src:url(fonts/cmu-serif-500-roman.woff2) format("woff2");unicode-range:U+0028-0029,U+002B-002E,U+0030-0039,U+003D,U+0041-005A,U+005B,U+005D,U+0061-007A,U+00C0-00FF}
 /*rev19*/body.paged .btoc ul{overflow:visible}@media(min-width:700px){main{max-width:40rem}.bi{max-width:40rem}#lib{max-width:46rem}}@media(min-width:1000px){main{max-width:44rem}.bi{max-width:44rem}#lib{max-width:60rem}}
 /*rev20*/details.aux{margin:1.1em 0}details.aux>summary{list-style:none;cursor:pointer;display:inline-block;font-variant:small-caps;letter-spacing:.02em;font-size:.95rem;text-decoration:underline;text-decoration-thickness:.5px;text-underline-offset:3px;padding:6px 0;min-height:36px;-webkit-tap-highlight-color:transparent}details.aux>summary::-webkit-details-marker{display:none}details.aux>summary::before{content:none}details.aux>summary .cnt{font-variant:normal;color:#7a7a7a}details.aux .auxin{overflow:hidden;padding-left:1em;border-left:.5px solid #bbb;margin-top:.4em}details.aux[open]{animation:none}.blk.xa{margin:1.1em 0}.blk.xa .hd{font-variant:small-caps}.blk.xa .hd i{font-variant:normal}html[class*="t-"] details.aux .auxin{border-color:currentColor}
+/*rev21*/h2.capi{font-variant:small-caps;font-size:1.6rem;border-bottom:none;margin-top:2.6em}h2.capi .n{font-variant:normal}.glt{margin:1.2em 0 .3em}.glt .sc{font-variant:small-caps}.tb0.gl td:first-child{white-space:nowrap}.tb0.gl td{font-size:.86rem}@media(max-width:520px){.tb0.gl td:first-child{white-space:normal}}
 </style>
 </head>
 <body>
@@ -458,7 +459,8 @@ ul.it{list-style:none;margin:.3em 0 .6em;padding-left:1.2em}ul.it li{margin:0 0 
 <span class="bt">Unidad 6</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button><button class="bk" type="button" data-b="7"><span class="cv" style="--c:#706b52"><span class="cvs">Estadística III</span><span class="cvu">Unidad 7</span><span class="cvt">Estimación puntual</span><svg class="cva" viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="50" r="40"/><circle cx="60" cy="50" r="26"/><circle cx="60" cy="50" r="12"/></g><g fill="#fff"><circle cx="57" cy="47" r="2.2"/><circle cx="64" cy="53" r="2.2"/><circle cx="60" cy="44" r="2.2"/><circle cx="54" cy="55" r="2.2"/><circle cx="66" cy="46" r="2.2"/><circle cx="61" cy="57" r="2.2"/></g></svg></span>
 <span class="bt">Unidad 7</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button><button class="bk" type="button" data-b="8"><span class="cv" style="--c:#5d5d66"><span class="cvs">Estadística III</span><span class="cvu">Unidad 8</span><span class="cvt">Métodos de estimación</span><svg class="cva" viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 90H112M14 94V8"/><path d="M16 86C34 84 44 22 64 22S94 76 110 82"/><path d="M64 22V90" stroke-dasharray="2 3"/><circle cx="64" cy="22" r="2.4" fill="#fff"/></g></svg></span>
 <span class="bt">Unidad 8</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button><button class="bk" type="button" data-b="9"><span class="cv" style="--c:#6a5f56"><span class="cvs">Estadística III</span><span class="cvu">Guía</span><span class="cvt">Guía de prácticos</span><svg class="cva" viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14H98V86H22Z"/><path d="M34 30H86M34 44H86M34 58H70"/><path d="M34 72L40 78 52 66"/></g></svg></span>
-<span class="bt">Guía de prácticos</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button></div>
+<span class="bt">Guía de prácticos</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button><button class="bk" type="button" data-b="10"><span class="cv" style="--c:#6f6478"><span class="cvs">Estadística III</span><span class="cvu">Lectura</span><span class="cvt">Cómo se lee</span><svg class="cva" viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16H102Q108 16 108 22V62Q108 68 102 68H54L36 84V68H18Q12 68 12 62V22Q12 16 18 16Z"/><path d="M30 34Q34 26 38 34T46 34"/><path d="M54 30V46M50 38H58"/><path d="M66 34Q70 26 74 34T82 34"/><path d="M30 52H90" stroke-dasharray="2 3"/></g></svg></span>
+<span class="bt">Cómo se lee</span><span class="bpr"><span class="bp"><i></i></span><span class="bpn"></span></span></button></div>
 <div id="mhold" hidden><div class="medals" id="medals"></div></div>
 </div>
 
@@ -6746,6 +6748,1696 @@ convergen en distribución. En caso afirmativo, halle la distribución límite.<
 <div class="sol"><span class="hd">Solución.</span> Resuelto como ejercicio de <a class="ref" href="#ex-ad21">examen 8.3.9</a>: es de la clase exponencial regular; \(\es{\hat\theta}=-n/\sum\ln(1-e^{-\va{X_i}^2})\); su densidad es \(\frac{(n\pa\theta)^n}{\Gamma(n)}u^{-n-1}e^{-n\pa\theta/u}\); y \(\sqrt n(\es{\hat\theta}-\pa\theta)\cd\Norm(0,\pa\theta^2)\).</div>
 </div>
 </section>
+<section class="book" data-b="10">
+<h1>Cómo se lee</h1>
+<p class="sub">Glosario y ejercicios para leer en voz alta la notación de Estadística III, unidad por unidad.</p>
+<nav class="toc btoc"><p class="cap">Contenido</p><ul><li class="sec"><span class="ok">–</span><a href="#cap-h-0">0. Preliminares: reglas de lectura, conjuntos y funciones</a></li>
+<li><span class="ok" data-ok="hl-0-2-1">–</span><a href="#hl-0-2-1">0.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-2-2">–</span><a href="#hl-0-2-2">0.2.2 Pertenece o contenido</a></li>
+<li><span class="ok" data-ok="hl-0-2-3">–</span><a href="#hl-0-2-3">0.2.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-0-2-4">–</span><a href="#hl-0-2-4">0.2.4 Dictado</a></li>
+<li><span class="ok" data-ok="hl-0-2-5">–</span><a href="#hl-0-2-5">0.2.5 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-2-6">–</span><a href="#hl-0-2-6">0.2.6 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-3-1">–</span><a href="#hl-0-3-1">0.3.1 Finita, numerable o arbitraria</a></li>
+<li><span class="ok" data-ok="hl-0-3-2">–</span><a href="#hl-0-3-2">0.3.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-3-3">–</span><a href="#hl-0-3-3">0.3.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-0-3-4">–</span><a href="#hl-0-3-4">0.3.4 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-0-3-5">–</span><a href="#hl-0-3-5">0.3.5 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-4-1">–</span><a href="#hl-0-4-1">0.4.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-4-2">–</span><a href="#hl-0-4-2">0.4.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-4-3">–</span><a href="#hl-0-4-3">0.4.3 De corrido</a></li>
+<li><span class="ok" data-ok="hl-0-5-1">–</span><a href="#hl-0-5-1">0.5.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-5-2">–</span><a href="#hl-0-5-2">0.5.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-0-5-3">–</span><a href="#hl-0-5-3">0.5.3 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-6-1">–</span><a href="#hl-0-6-1">0.6.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-0-6-2">–</span><a href="#hl-0-6-2">0.6.2 Dictado</a></li>
+<li><span class="ok" data-ok="hl-0-7-1">–</span><a href="#hl-0-7-1">0.7.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-0-7-2">–</span><a href="#hl-0-7-2">0.7.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-0-7-3">–</span><a href="#hl-0-7-3">0.7.3 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-0-7-4">–</span><a href="#hl-0-7-4">0.7.4 Dictado</a></li>
+<li><span class="ok" data-ok="hl-0-7-5">–</span><a href="#hl-0-7-5">0.7.5 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-0-7-6">–</span><a href="#hl-0-7-6">0.7.6 Dictado</a></li>
+<li><span class="ok" data-ok="hl-0-7-7">–</span><a href="#hl-0-7-7">0.7.7 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-0-7-8">–</span><a href="#hl-0-7-8">0.7.8 Corregir la lectura</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-1">1. Espacio probabilístico</a></li>
+<li><span class="ok" data-ok="hl-1-1-1">–</span><a href="#hl-1-1-1">1.1.1 Pertenece o contenido</a></li>
+<li><span class="ok" data-ok="hl-1-1-2">–</span><a href="#hl-1-1-2">1.1.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-1-3">–</span><a href="#hl-1-1-3">1.1.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-1-1-4">–</span><a href="#hl-1-1-4">1.1.4 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-1-5">–</span><a href="#hl-1-1-5">1.1.5 Finita, numerable o arbitraria</a></li>
+<li><span class="ok" data-ok="hl-1-1-6">–</span><a href="#hl-1-1-6">1.1.6 De corrido</a></li>
+<li><span class="ok" data-ok="hl-1-1-7">–</span><a href="#hl-1-1-7">1.1.7 Dictado</a></li>
+<li><span class="ok" data-ok="hl-1-2-1">–</span><a href="#hl-1-2-1">1.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-2-2">–</span><a href="#hl-1-2-2">1.2.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-1-2-3">–</span><a href="#hl-1-2-3">1.2.3 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-3-1">–</span><a href="#hl-1-3-1">1.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-3-2">–</span><a href="#hl-1-3-2">1.3.2 Dictado</a></li>
+<li><span class="ok" data-ok="hl-1-3-3">–</span><a href="#hl-1-3-3">1.3.3 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-1-3-4">–</span><a href="#hl-1-3-4">1.3.4 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-1-4-1">–</span><a href="#hl-1-4-1">1.4.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-4-2">–</span><a href="#hl-1-4-2">1.4.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-1-4-3">–</span><a href="#hl-1-4-3">1.4.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-1-5-1">–</span><a href="#hl-1-5-1">1.5.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-1-5-2">–</span><a href="#hl-1-5-2">1.5.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-1-5-3">–</span><a href="#hl-1-5-3">1.5.3 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-2">2. Variables aleatorias</a></li>
+<li><span class="ok" data-ok="hl-2-1-1">–</span><a href="#hl-2-1-1">2.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-2-1-2">–</span><a href="#hl-2-1-2">2.1.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-2-1-3">–</span><a href="#hl-2-1-3">2.1.3 Pertenece o contenido</a></li>
+<li><span class="ok" data-ok="hl-2-1-4">–</span><a href="#hl-2-1-4">2.1.4 De corrido</a></li>
+<li><span class="ok" data-ok="hl-2-2-1">–</span><a href="#hl-2-2-1">2.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-2-2-2">–</span><a href="#hl-2-2-2">2.2.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-2-2-3">–</span><a href="#hl-2-2-3">2.2.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-2-3-1">–</span><a href="#hl-2-3-1">2.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-2-3-2">–</span><a href="#hl-2-3-2">2.3.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-2-3-3">–</span><a href="#hl-2-3-3">2.3.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-2-3-4">–</span><a href="#hl-2-3-4">2.3.4 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-2-4-1">–</span><a href="#hl-2-4-1">2.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-2-4-2">–</span><a href="#hl-2-4-2">2.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-2-4-3">–</span><a href="#hl-2-4-3">2.4.3 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-3">3. Vectores aleatorios</a></li>
+<li><span class="ok" data-ok="hl-3-1-1">–</span><a href="#hl-3-1-1">3.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-3-1-2">–</span><a href="#hl-3-1-2">3.1.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-3-1-3">–</span><a href="#hl-3-1-3">3.1.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-3-2-1">–</span><a href="#hl-3-2-1">3.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-3-2-2">–</span><a href="#hl-3-2-2">3.2.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-3-2-3">–</span><a href="#hl-3-2-3">3.2.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-3-2-4">–</span><a href="#hl-3-2-4">3.2.4 Dictado</a></li>
+<li><span class="ok" data-ok="hl-3-3-1">–</span><a href="#hl-3-3-1">3.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-3-3-2">–</span><a href="#hl-3-3-2">3.3.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-3-4-1">–</span><a href="#hl-3-4-1">3.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-3-4-2">–</span><a href="#hl-3-4-2">3.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-3-4-3">–</span><a href="#hl-3-4-3">3.4.3 Pertenece o contenido</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-4">4. Distribución de funciones de variables y vectores aleatorios</a></li>
+<li><span class="ok" data-ok="hl-4-1-1">–</span><a href="#hl-4-1-1">4.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-4-1-2">–</span><a href="#hl-4-1-2">4.1.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-4-2-1">–</span><a href="#hl-4-2-1">4.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-4-2-2">–</span><a href="#hl-4-2-2">4.2.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-4-2-3">–</span><a href="#hl-4-2-3">4.2.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-4-2-4">–</span><a href="#hl-4-2-4">4.2.4 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-4-3-1">–</span><a href="#hl-4-3-1">4.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-4-3-2">–</span><a href="#hl-4-3-2">4.3.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-4-3-3">–</span><a href="#hl-4-3-3">4.3.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-4-3-4">–</span><a href="#hl-4-3-4">4.3.4 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-5">5. Momentos de variables aleatorias</a></li>
+<li><span class="ok" data-ok="hl-5-1-1">–</span><a href="#hl-5-1-1">5.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-5-1-2">–</span><a href="#hl-5-1-2">5.1.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-5-1-3">–</span><a href="#hl-5-1-3">5.1.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-5-2-1">–</span><a href="#hl-5-2-1">5.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-5-2-2">–</span><a href="#hl-5-2-2">5.2.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-5-2-3">–</span><a href="#hl-5-2-3">5.2.3 Dictado</a></li>
+<li><span class="ok" data-ok="hl-5-2-4">–</span><a href="#hl-5-2-4">5.2.4 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-5-3-1">–</span><a href="#hl-5-3-1">5.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-5-3-2">–</span><a href="#hl-5-3-2">5.3.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-5-3-3">–</span><a href="#hl-5-3-3">5.3.3 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-5-4-1">–</span><a href="#hl-5-4-1">5.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-5-4-2">–</span><a href="#hl-5-4-2">5.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-5-4-3">–</span><a href="#hl-5-4-3">5.4.3 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-6">6. Teoría asintótica</a></li>
+<li><span class="ok" data-ok="hl-6-1-1">–</span><a href="#hl-6-1-1">6.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-6-1-2">–</span><a href="#hl-6-1-2">6.1.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-6-1-3">–</span><a href="#hl-6-1-3">6.1.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-6-1-4">–</span><a href="#hl-6-1-4">6.1.4 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-6-2-1">–</span><a href="#hl-6-2-1">6.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-6-2-2">–</span><a href="#hl-6-2-2">6.2.2 Dictado</a></li>
+<li><span class="ok" data-ok="hl-6-2-3">–</span><a href="#hl-6-2-3">6.2.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-6-3-1">–</span><a href="#hl-6-3-1">6.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-6-3-2">–</span><a href="#hl-6-3-2">6.3.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-6-4-1">–</span><a href="#hl-6-4-1">6.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-6-4-2">–</span><a href="#hl-6-4-2">6.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-6-4-3">–</span><a href="#hl-6-4-3">6.4.3 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-7">7. Estimación puntual</a></li>
+<li><span class="ok" data-ok="hl-7-1-1">–</span><a href="#hl-7-1-1">7.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-7-1-2">–</span><a href="#hl-7-1-2">7.1.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-7-1-3">–</span><a href="#hl-7-1-3">7.1.3 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-7-2-1">–</span><a href="#hl-7-2-1">7.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-7-2-2">–</span><a href="#hl-7-2-2">7.2.2 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-7-2-3">–</span><a href="#hl-7-2-3">7.2.3 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-7-3-1">–</span><a href="#hl-7-3-1">7.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-7-3-2">–</span><a href="#hl-7-3-2">7.3.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-7-4-1">–</span><a href="#hl-7-4-1">7.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-7-4-2">–</span><a href="#hl-7-4-2">7.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-7-4-3">–</span><a href="#hl-7-4-3">7.4.3 Dictado</a></li>
+<li class="sec"><span class="ok">–</span><a href="#cap-h-8">8. Métodos de estimación</a></li>
+<li><span class="ok" data-ok="hl-8-1-1">–</span><a href="#hl-8-1-1">8.1.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-8-1-2">–</span><a href="#hl-8-1-2">8.1.2 Corregir la lectura</a></li>
+<li><span class="ok" data-ok="hl-8-1-3">–</span><a href="#hl-8-1-3">8.1.3 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-8-2-1">–</span><a href="#hl-8-2-1">8.2.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-8-2-2">–</span><a href="#hl-8-2-2">8.2.2 Dictado</a></li>
+<li><span class="ok" data-ok="hl-8-2-3">–</span><a href="#hl-8-2-3">8.2.3 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-8-3-1">–</span><a href="#hl-8-3-1">8.3.1 Leer en voz alta</a></li>
+<li><span class="ok" data-ok="hl-8-4-1">–</span><a href="#hl-8-4-1">8.4.1 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-8-4-2">–</span><a href="#hl-8-4-2">8.4.2 Lectura difícil</a></li>
+<li><span class="ok" data-ok="hl-8-4-3">–</span><a href="#hl-8-4-3">8.4.3 Dictado</a></li></ul></nav>
+<p class="legend"><span class="hd">Convenciones.</span> las lecturas van entre comillas latinas, «así»; variables aleatorias \(\va{X}\), parámetros \(\pa{\theta}\), estadísticos \(\es{T}\), probabilidades \(\pr{f}\), operadores \(\op{\mathrm{E}}\), conjuntos \(\cj{A}\).</p>
+
+<h2 class="capi" id="cap-h-0"><span class="n">0</span>Preliminares: reglas de lectura, conjuntos y funciones</h2>
+
+<h2 id="s-h-0-1"><span class="n">0.1</span>Reglas generales</h2>
+
+<p>Una fórmula se lee como una oración del castellano: tiene sujeto, verbo y complementos, y quien escucha tiene que poder escribirla sin verla. Leer bien no es nombrar los símbolos uno por uno, sino decir qué objeto es cada cosa (un elemento, un conjunto, una familia, una sucesión, un número, una función) y qué relación hay entre ellos.</p>
+
+<div class="blk">
+<span class="hd">Definición <i>(Reglas básicas)</i>.</span>
+<ul class="it"><li><span class="lb">(R1)</span> Un subíndice se lee con «sub»: \(\cj{A_n}\) es «a sub ene». Cuando el contexto ya es claro, en una lectura de corrido se puede decir «a ene».</li><li><span class="lb">(R2)</span> Un exponente se lee con «a la»: \(x^{k}\) es «equis a la ka»; \(x^2\) y \(x^3\) son «equis al cuadrado» y «equis al cubo». Un supraíndice que no es potencia se nombra por lo que es: \(\cj{A}^{c}\) es «a complemento», \(f^{-1}\) aplicada a un conjunto es «la preimagen».</li><li><span class="lb">(R3)</span> Un paréntesis que agrupa se marca con la voz o con palabras: \((a+b)^2\) es «el cuadrado de a más be» o «a más be, todo al cuadrado»; \(a+b^2\) es «a más be al cuadrado».</li><li><span class="lb">(R4)</span> Los límites de una unión, una intersección, una suma o un producto se dicen antes del término general: «la unión, para ene desde uno hasta infinito, de los a sub ene».</li><li><span class="lb">(R5)</span> Una letra ligada (índice o variable de integración) se nombra una vez, al principio; no se repite en cada término.</li><li><span class="lb">(R6)</span> Se dice el tipo de objeto: «el conjunto a», «la familia ce», «la sucesión de conjuntos a sub ene», «la variable aleatoria equis». Ese tipo decide si corresponde «pertenece» o «está contenido».</li><li><span class="lb">(R7)</span> Las mayúsculas y minúsculas se distinguen solo cuando hace falta: \(x\) y \(\va{X}\) en la misma fórmula se leen «equis minúscula» y «equis mayúscula», o mejor «el valor equis» y «la variable aleatoria equis».</li></ul>
+</div>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Alfabeto griego, como se dice en clase)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\alpha\)</td><td>alfa</td><td></td></tr><tr><td>\(\beta\)</td><td>beta</td><td></td></tr><tr><td>\(\gamma\), \(\Gamma\)</td><td>gamma, gamma mayúscula</td><td>\(\Gamma(\alpha)\) es «la función gamma evaluada en alfa».</td></tr><tr><td>\(\delta\), \(\Delta\)</td><td>delta, delta mayúscula</td><td>\(\cj{A}\,\Delta\,\cj{B}\) es la diferencia simétrica.</td></tr><tr><td>\(\varepsilon\)</td><td>épsilon</td><td></td></tr><tr><td>\(\eta\)</td><td>eta</td><td></td></tr><tr><td>\(\theta\), \(\Theta\)</td><td>tita, tita mayúscula</td><td>En clase se dice «tita», no «zeta». \(\cj{\Theta}\) es el espacio paramétrico.</td></tr><tr><td>\(\lambda\)</td><td>lambda</td><td></td></tr><tr><td>\(\mu\)</td><td>mu</td><td></td></tr><tr><td>\(\nu\)</td><td>nu</td><td></td></tr><tr><td>\(\xi\)</td><td>xi</td><td></td></tr><tr><td>\(\pi\)</td><td>pi</td><td></td></tr><tr><td>\(\rho\)</td><td>ro</td><td>Coeficiente de correlación.</td></tr><tr><td>\(\sigma\), \(\Sigma\)</td><td>sigma, sigma mayúscula</td><td>\(\sigma\)-álgebra: «sigma álgebra».</td></tr><tr><td>\(\tau\)</td><td>tau</td><td></td></tr><tr><td>\(\varphi\), \(\phi\)</td><td>fi</td><td>Función característica o densidad normal estándar.</td></tr><tr><td>\(\chi\)</td><td>ji</td><td>\(\chi^2_n\): «ji cuadrado con ene grados de libertad».</td></tr><tr><td>\(\psi\)</td><td>psi</td><td></td></tr><tr><td>\(\omega\), \(\Omega\)</td><td>omega, omega mayúscula</td><td>\(\omega\) es un resultado; \(\cj{\Omega}\) es el espacio muestral.</td></tr></tbody></table></div>
+
+<h2 id="s-h-0-2"><span class="n">0.2</span>Conjuntos: pertenece y está contenido</h2>
+
+<p>La distinción que más se corrige en clase es entre <em>pertenecer</em> y <em>estar contenido</em>. Un elemento <em>pertenece</em> a un conjunto; un conjunto <em>está contenido</em> en otro conjunto. Si los elementos de una familia son conjuntos (como en una \(\sigma\)-álgebra), esos conjuntos <em>pertenecen</em> a la familia.</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Conjuntos)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(a\in\cj{A}\)</td><td>a pertenece a a mayúscula; a está en a</td><td>Elemento en conjunto.</td></tr><tr><td>\(a\notin\cj{A}\)</td><td>a no pertenece a a mayúscula</td><td></td></tr><tr><td>\(\cj{A}\subset\cj{B}\)</td><td>a está contenido en be; a está incluido en be; a es subconjunto de be</td><td>Conjunto en conjunto. En las clases de Hugo \(\subset\) es inclusión estricta; en las diapositivas suele ser amplia. Se lee igual.</td></tr><tr><td>\(\cj{A}\subseteq\cj{B}\)</td><td>a está contenido o es igual a be</td><td>Inclusión amplia.</td></tr><tr><td>\(\cj{A}\subsetneq\cj{B}\)</td><td>a está estrictamente contenido en be</td><td>Hay un elemento de \(\cj{B}\) que no está en \(\cj{A}\).</td></tr><tr><td>\(\cj{B}\supset\cj{A}\)</td><td>be contiene a a</td><td>Se lee de izquierda a derecha: el más grande primero.</td></tr><tr><td>\(\cj{A}=\cj{B}\)</td><td>a es igual a be</td><td>Se prueba por doble inclusión.</td></tr><tr><td>\(\varnothing\)</td><td>el vacío; el conjunto vacío</td><td>Nunca «cero».</td></tr><tr><td>\(\cj{\Omega}\), \(\cj{U}\)</td><td>omega; el universal</td><td></td></tr><tr><td>\(\{a,b,c\}\)</td><td>el conjunto formado por a, be y ce</td><td>Por extensión.</td></tr><tr><td>\(\{x : x&gt;0\}\), \(\{x / x&gt;0\}\)</td><td>el conjunto de los equis tales que equis es mayor que cero</td><td>Por comprensión. Los dos puntos y la barra se leen «tales que».</td></tr><tr><td>\(\{x\in\R : x&gt;0\}\)</td><td>el conjunto de los equis reales tales que equis es mayor que cero</td><td></td></tr><tr><td>\(\{a\}\)</td><td>el conjunto unitario a; el conjunto formado por a</td><td>No es lo mismo que \(a\).</td></tr><tr><td>\(\cj{A}\cup\cj{B}\)</td><td>a unión be</td><td></td></tr><tr><td>\(\cj{A}\cap\cj{B}\)</td><td>a intersección be</td><td></td></tr><tr><td>\(\cj{A}^{c}\), \(\overline{\cj{A}}\), \(\cj{A}'\)</td><td>a complemento</td><td></td></tr><tr><td>\(\cj{A}-\cj{B}\), \(\cj{A}\setminus\cj{B}\)</td><td>a menos be; la diferencia entre a y be</td><td>Lo que está en \(\cj{A}\) y no en \(\cj{B}\).</td></tr><tr><td>\(\cj{A}\,\Delta\,\cj{B}\)</td><td>la diferencia simétrica entre a y be</td><td>«Todo menos lo común».</td></tr><tr><td>\(\cj{A}\times\cj{B}\)</td><td>a cruz be; el producto cartesiano de a y be</td><td></td></tr><tr><td>\((a,b)\)</td><td>el par ordenado a, be</td><td>También es el intervalo abierto: se aclara cuál.</td></tr><tr><td>\(\cj{\mathcal{P}(\Omega)}\)</td><td>partes de omega; el conjunto de partes de omega</td><td>Sus elementos son los subconjuntos de \(\cj{\Omega}\).</td></tr><tr><td>\(\#\cj{A}\), \(|\cj{A}|\)</td><td>el cardinal de a</td><td></td></tr></tbody></table></div>
+
+<div class="blk ojo">
+<span class="hd">Observación.</span>
+<p>Una oración del tipo «la unión contiene a cada uno de los uniendos» lee \(\cj{A}\subset\cj{A}\cup\cj{B}\) y \(\cj{B}\subset\cj{A}\cup\cj{B}\) de una vez. Esa forma de decir es preferible a recitar los símbolos.</p>
+</div>
+
+<div class="blk ej" id="hl-0-2-1" data-id="hl-0-2-1" data-titulo="Ejercicio 0.2.1">
+<span class="hd">Ejercicio 0.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\cj{A}\subset\cj{B}\iff\bigl(\forall x,\ x\in\cj{A}\Rightarrow x\in\cj{B}\bigr)\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-2-1">Pista 1</button>
+  <button type="button" data-sol="hl-0-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-1"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Hay dos relaciones distintas: una entre conjuntos y otra entre un elemento y un conjunto.</div>
+<div class="sol"><span class="hd">Solución.</span> «A está contenido en be si y solo si, para todo equis, si equis pertenece a a, entonces equis pertenece a be». En palabras: un conjunto está contenido en otro si todo elemento del primero es elemento del segundo.</div>
+</div>
+
+<div class="blk ej" id="hl-0-2-2" data-id="hl-0-2-2" data-titulo="Ejercicio 0.2.2">
+<span class="hd">Ejercicio 0.2.2 <i>(Pertenece o contenido)</i>.</span>
+<p>Sea \(\cj{A}=\{1,2,\{3\}\}\). Completar con \(\in\) o \(\subset\) y leer cada línea: a) \(1\ \square\ \cj{A}\); b) \(\{1\}\ \square\ \cj{A}\); c) \(\{3\}\ \square\ \cj{A}\); d) \(\{\{3\}\}\ \square\ \cj{A}\); e) \(\varnothing\ \square\ \cj{A}\); f) \(\{1,2\}\ \square\ \cj{A}\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-2-2">Pista 1</button>
+  <button type="button" data-sol="hl-0-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-2"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Listar primero los tres elementos de \(\cj{A}\). Uno de ellos es un conjunto.</div>
+<div class="hint"><span class="hd">Pista 2.</span> Algo está contenido en \(\cj{A}\) cuando es un conjunto cuyos elementos son, todos, elementos de \(\cj{A}\).</div>
+<div class="sol"><span class="hd">Solución.</span> a) \(1\in\cj{A}\), «uno pertenece a a». b) \(\{1\}\subset\cj{A}\), «el conjunto formado por uno está contenido en a». c) \(\{3\}\in\cj{A}\), «el conjunto formado por tres pertenece a a»: es uno de sus elementos. Además \(3\notin\cj{A}\). d) \(\{\{3\}\}\subset\cj{A}\), «el conjunto cuyo único elemento es el conjunto formado por tres está contenido en a». e) \(\varnothing\subset\cj{A}\), «el vacío está contenido en a»; no pertenece, porque \(\varnothing\) no es uno de los elementos listados. f) \(\{1,2\}\subset\cj{A}\), «el conjunto formado por uno y dos está contenido en a».</div>
+</div>
+
+<div class="blk ej" id="hl-0-2-3" data-id="hl-0-2-3" data-titulo="Ejercicio 0.2.3">
+<span class="hd">Ejercicio 0.2.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\cj{A}=\{a,b,c\}\) se lee «el conjunto a está formado por los conjuntos a, be y ce» y se escribe \(\cj{A}=\{\{a\},\{b\},\{c\}\}\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-2-3">Pista 1</button>
+  <button type="button" data-sol="hl-0-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> ¿Los elementos de \(\cj{A}\) son letras o conjuntos de una letra?</div>
+<div class="sol"><span class="hd">Solución.</span> \(\cj{A}\) tiene como elementos a las letras \(a\), \(b\), \(c\), no a conjuntos unitarios. Se lee «el conjunto a está formado por los elementos a, be y ce». La escritura \(\{\{a\},\{b\},\{c\}\}\) es otro conjunto: una familia de tres conjuntos unitarios. Es el ejemplo de la clase 1.</div>
+</div>
+
+<div class="blk ej" id="hl-0-2-4" data-id="hl-0-2-4" data-titulo="Ejercicio 0.2.4">
+<span class="hd">Ejercicio 0.2.4 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «a menos be es igual a a intersección be complemento, que a su vez es igual a be complemento menos a complemento».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-2-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\cj{A}-\cj{B}=\cj{A}\cap\cj{B}^{c}=\cj{B}^{c}-\cj{A}^{c}\).</div>
+</div>
+
+<div class="blk ej" id="hl-0-2-5" data-id="hl-0-2-5" data-titulo="Ejercicio 0.2.5">
+<span class="hd">Ejercicio 0.2.5 <i>(Leer en voz alta)</i>.</span>
+<p>Leer las leyes de De Morgan, \((\cj{A}\cup\cj{B})^{c}=\cj{A}^{c}\cap\cj{B}^{c}\) y \((\cj{A}\cap\cj{B})^{c}=\cj{A}^{c}\cup\cj{B}^{c}\), primero símbolo por símbolo y después en palabras.</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-2-5">Pista 1</button>
+  <button type="button" data-sol="hl-0-2-5">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-5"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> El paréntesis cambia todo: no es lo mismo \((\cj{A}\cup\cj{B})^{c}\) que \(\cj{A}\cup\cj{B}^{c}\).</div>
+<div class="sol"><span class="hd">Solución.</span> Símbolo por símbolo: «a unión be, todo complemento, es igual a a complemento intersección be complemento» y «a intersección be, todo complemento, es igual a a complemento unión be complemento». En palabras: «el complemento de la unión es la intersección de los complementos, y el complemento de la intersección es la unión de los complementos». La ley enseña que el complemento no se distribuye: al pasar adentro cambia la unión por intersección.</div>
+</div>
+
+<div class="blk ej" id="hl-0-2-6" data-id="hl-0-2-6" data-titulo="Ejercicio 0.2.6">
+<span class="hd">Ejercicio 0.2.6 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\cj{A}\,\Delta\,\cj{B}=(\cj{A}\cup\cj{B})-(\cj{A}\cap\cj{B})=(\cj{A}-\cj{B})\cup(\cj{B}-\cj{A})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-2-6">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-2-6"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La diferencia simétrica entre a y be es igual a a unión be menos a intersección be, y es igual a la unión de a menos be con be menos a». En palabras: los elementos que están en uno de los dos conjuntos pero no en ambos.</div>
+</div>
+
+<h2 id="s-h-0-3"><span class="n">0.3</span>Familias, uniones e intersecciones generalizadas</h2>
+
+<p>Una <em>familia</em> es un conjunto cuyos elementos son conjuntos. Cuando se indexa, el conjunto de índices dice qué tan grande es: <em>finita</em> si los índices son \(1,\ldots,n\); <em>numerable</em> si son los naturales (una sucesión); <em>arbitraria</em> si el índice recorre un conjunto cualquiera, posiblemente no numerable, como \([0,1]\) o \(\R\). Hugo insiste en decir siempre cuál de las tres es, porque la propiedad que se pide o se prueba cambia.</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Familias y operaciones generalizadas)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\{\cj{A_i}\}_{i\in I}\)</td><td>la familia de conjuntos a sub i, con i en i mayúscula; la familia de los a sub i indexados en i</td><td>\(I\) es el conjunto de índices.</td></tr><tr><td>\(\{\cj{A_i}\}_{i=1}^{n}\), \(\cj{A_1},\ldots,\cj{A_n}\)</td><td>la familia finita a sub uno, …, a sub ene</td><td>«Sucesión finita» es contradictorio: se dice «enumeración finita» o «familia finita».</td></tr><tr><td>\((\cj{A_n})_{n\in\N}\), \(\{\cj{A_n}\}_{n\ge1}\), \(\cj{A_1},\cj{A_2},\ldots\)</td><td>la sucesión de conjuntos a sub ene; a sub uno, a sub dos, etcétera</td><td>Toda sucesión es numerable.</td></tr><tr><td>\(\displaystyle\bigcup_{i=1}^{n}\cj{A_i}\)</td><td>la unión, para i desde uno hasta ene, de los a sub i; la unión finita de los a sub i</td><td></td></tr><tr><td>\(\displaystyle\bigcup_{n=1}^{\infty}\cj{A_n}\), \(\displaystyle\bigcup_{n\in\N}\cj{A_n}\)</td><td>la unión, para ene desde uno hasta infinito, de los a sub ene; la unión numerable de los a sub ene</td><td>Se dice «la unión de los conjuntos de la sucesión», no «la unión de las sucesiones».</td></tr><tr><td>\(\displaystyle\bigcup_{i\in I}\cj{A_i}\)</td><td>la unión, para i en i mayúscula, de los a sub i; la unión arbitraria</td><td>Los \(x\) que están en <em>alguno</em> de los \(\cj{A_i}\).</td></tr><tr><td>\(\displaystyle\bigcap_{n=1}^{\infty}\cj{A_n}\)</td><td>la intersección, para ene desde uno hasta infinito, de los a sub ene; la intersección numerable</td><td>Los \(x\) que están en <em>todos</em> los \(\cj{A_n}\).</td></tr><tr><td>\(\displaystyle\bigcap_{i\in I}\cj{A_i}\)</td><td>la intersección arbitraria de los a sub i, con i en i mayúscula</td><td></td></tr><tr><td>\(\displaystyle\bigcup_{k=n}^{\infty}\cj{A_k}\)</td><td>la unión, para ka desde ene hasta infinito, de los a sub ka</td><td>La «cola» de la sucesión a partir de \(n\).</td></tr><tr><td>\(\displaystyle\bigcup_{(i,j)\in I\times J}\)</td><td>la unión, para el par i jota en i cruz jota</td><td></td></tr><tr><td>\(\cj{A_i}\cap\cj{A_j}=\varnothing,\ i\neq j\)</td><td>los a sub i son disjuntos dos a dos</td><td>Mejor que leer el símbolo: «disjuntos dos a dos».</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-0-3-1" data-id="hl-0-3-1" data-titulo="Ejercicio 0.3.1">
+<span class="hd">Ejercicio 0.3.1 <i>(Finita, numerable o arbitraria)</i>.</span>
+<p>Decir si cada unión es finita, numerable o arbitraria, y leerla: a) \(\bigcup_{i=1}^{350\,000}\cj{A_i}\); b) \(\bigcup_{n=1}^{\infty}(-n,n)\); c) \(\bigcup_{x\in[0,1]}\{x\}\); d) \(\bigcup_{q\in\mathbb{Q}}(q-1,q+1)\); e) \(\cj{A_1}\cup\cj{A_2}\cup\cdots\); f) \(\bigcup_{i\in I}\cj{A_i}\) con \(I\) un conjunto cualquiera.</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-3-1">Pista 1</button>
+  <button type="button" data-sol="hl-0-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-3-1"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Mirar el conjunto en que varía el índice: si es finito, si es \(\N\) o puede ponerse en biyección con \(\N\), o si no se sabe nada.</div>
+<div class="hint"><span class="hd">Pista 2.</span> Los racionales son numerables.</div>
+<div class="sol"><span class="hd">Solución.</span> a) Finita: «la unión, para i desde uno hasta trescientos cincuenta mil, de los a sub i». Por grande que sea, termina. b) Numerable: «la unión, para ene desde uno hasta infinito, de los intervalos abiertos menos ene, ene»; da \(\R\). c) Arbitraria (no numerable): «la unión, para equis en el intervalo cerrado cero uno, de los conjuntos unitarios equis»; da \([0,1]\). d) Numerable, porque \(\mathbb{Q}\) es numerable: «la unión, para cu racional, de los intervalos abiertos cu menos uno, cu más uno». e) Numerable: «a sub uno unión a sub dos unión, etcétera»; los puntos suspensivos indican una sucesión. f) Arbitraria: «la unión, para i en i mayúscula, de los a sub i».</div>
+</div>
+
+<div class="blk ej" id="hl-0-3-2" data-id="hl-0-3-2" data-titulo="Ejercicio 0.3.2">
+<span class="hd">Ejercicio 0.3.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer las definiciones: \(\bigcup_{i\in I}\cj{A_i}=\{x : \exists\, i\in I,\ x\in\cj{A_i}\}\) y \(\bigcap_{i\in I}\cj{A_i}=\{x : \forall\, i\in I,\ x\in\cj{A_i}\}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La unión, para i en i mayúscula, de los a sub i es el conjunto de los equis tales que existe un i en i mayúscula con equis perteneciente a a sub i», y «la intersección, para i en i mayúscula, de los a sub i es el conjunto de los equis tales que, para todo i en i mayúscula, equis pertenece a a sub i». Unión: estar en alguno. Intersección: estar en todos.</div>
+</div>
+
+<div class="blk ej" id="hl-0-3-3" data-id="hl-0-3-3" data-titulo="Ejercicio 0.3.3">
+<span class="hd">Ejercicio 0.3.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «sea la familia de conjuntos a sub i, con i en el intervalo cerrado cero uno». Decir cuántos conjuntos tiene.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-3-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-3-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\{\cj{A_i}\}_{i\in[0,1]}\). Hay un conjunto por cada número real entre \(0\) y \(1\): la familia es infinita no numerable.</div>
+</div>
+
+<div class="blk ej" id="hl-0-3-4" data-id="hl-0-3-4" data-titulo="Ejercicio 0.3.4">
+<span class="hd">Ejercicio 0.3.4 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\bigcup_{n=1}^{\infty}\cj{A_n}\in\F\) se lee «la unión numerable de las sucesiones a sub ene pertenece a efe».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-3-4">Pista 1</button>
+  <button type="button" data-sol="hl-0-3-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-3-4"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Hay una sola sucesión.</div>
+<div class="sol"><span class="hd">Solución.</span> Hay una sola sucesión, \((\cj{A_n})_{n\in\N}\), y se unen sus términos. Se lee «la unión numerable de los conjuntos de la sucesión a sub ene pertenece a efe», o «la unión, para ene desde uno hasta infinito, de los a sub ene pertenece a efe». Es la corrección de la clase 5.</div>
+</div>
+
+<div class="blk ej" id="hl-0-3-5" data-id="hl-0-3-5" data-titulo="Ejercicio 0.3.5">
+<span class="hd">Ejercicio 0.3.5 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la distributiva generalizada: \[\bigl(\bigcup_{i\in I}\cj{A_i}\bigr)\cap\bigl(\bigcup_{j\in J}\cj{B_j}\bigr)=\bigcup_{(i,j)\in I\times J}(\cj{A_i}\cap\cj{B_j}).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-3-5">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-3-5"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La unión, para i en i mayúscula, de los a sub i, intersección la unión, para jota en jota mayúscula, de los be sub jota, es igual a la unión, para el par i jota en i cruz jota, de a sub i intersección be sub jota».</div>
+</div>
+
+<h2 id="s-h-0-4"><span class="n">0.4</span>Lógica, cuantificadores y demostraciones</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Lógica)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\forall x\)</td><td>para todo equis</td><td></td></tr><tr><td>\(\exists\, x\)</td><td>existe un equis; existe al menos un equis</td><td></td></tr><tr><td>\(\exists !\, x\)</td><td>existe un único equis</td><td></td></tr><tr><td>\(\nexists\)</td><td>no existe</td><td></td></tr><tr><td>\(p\Rightarrow q\)</td><td>pe implica cu; si pe, entonces cu</td><td></td></tr><tr><td>\(p\iff q\)</td><td>pe si y solo si cu</td><td>Se abrevia «sii».</td></tr><tr><td>\(\neg p\), \(\sim p\)</td><td>no pe</td><td></td></tr><tr><td>\(p\wedge q\), \(p\vee q\)</td><td>pe y cu; pe o cu</td><td>El «o» matemático es inclusivo.</td></tr><tr><td>\(:=\)</td><td>se define como</td><td></td></tr><tr><td>\(\equiv\)</td><td>es idénticamente igual a; es equivalente a</td><td></td></tr><tr><td>\(\therefore\)</td><td>por lo tanto</td><td></td></tr><tr><td>i.e., c.s.</td><td>es decir; casi seguramente</td><td>Se dicen enteras.</td></tr><tr><td>sea, dado</td><td>sea a un conjunto; dado épsilon mayor que cero</td><td>Fija un objeto arbitrario.</td></tr><tr><td>(H), (T)</td><td>hipótesis, tesis</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-0-4-1" data-id="hl-0-4-1" data-titulo="Ejercicio 0.4.1">
+<span class="hd">Ejercicio 0.4.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\forall\varepsilon&gt;0\ \exists\, N\in\N : \forall n\ge N,\ |a_n-L|&lt;\varepsilon\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-4-1">Pista 1</button>
+  <button type="button" data-sol="hl-0-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-4-1"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> El orden de los cuantificadores importa: \(N\) depende de \(\varepsilon\).</div>
+<div class="sol"><span class="hd">Solución.</span> «Para todo épsilon mayor que cero existe un ene mayúscula natural tal que, para todo ene mayor o igual que ene mayúscula, el valor absoluto de a sub ene menos ele es menor que épsilon». En palabras: «a partir de cierto término, la sucesión queda tan cerca de ele como se quiera».</div>
+</div>
+
+<div class="blk ej" id="hl-0-4-2" data-id="hl-0-4-2" data-titulo="Ejercicio 0.4.2">
+<span class="hd">Ejercicio 0.4.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la negación de la fórmula anterior: \(\exists\,\varepsilon&gt;0 : \forall N\in\N\ \exists\, n\ge N,\ |a_n-L|\ge\varepsilon\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Existe un épsilon mayor que cero tal que, para todo ene mayúscula natural, existe un ene mayor o igual que ene mayúscula con el valor absoluto de a sub ene menos ele mayor o igual que épsilon». Negar cambia cada «para todo» por «existe» y viceversa.</div>
+</div>
+
+<div class="blk ej" id="hl-0-4-3" data-id="hl-0-4-3" data-titulo="Ejercicio 0.4.3">
+<span class="hd">Ejercicio 0.4.3 <i>(De corrido)</i>.</span>
+<p>Leer en voz alta la demostración por el absurdo de la clase 3: «No existe el menor número real en \((0,1)\). Supóngase que existe y llámese \(a\). Entonces \(0&lt;a/2&lt;a\) y \(a/2\in(0,1)\), contradicción.»</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Queremos probar que no existe el menor número real en el intervalo abierto cero uno. Supongamos, por el absurdo, que existe, y llamémoslo a. Entonces a sobre dos es mayor que cero y menor que a, y a sobre dos pertenece al intervalo abierto cero uno. Encontramos un elemento del intervalo menor que a, lo que contradice que a sea el menor. Por lo tanto, no existe el menor número real en el intervalo abierto cero uno».</div>
+</div>
+
+<h2 id="s-h-0-5"><span class="n">0.5</span>Funciones, intervalos y numerabilidad</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Funciones e intervalos)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(f:\cj{A}\to\cj{B}\)</td><td>efe de a en be; efe es una función de a en be</td><td>\(\cj{A}\) dominio, \(\cj{B}\) conjunto de llegada.</td></tr><tr><td>\(x\mapsto x^2\)</td><td>equis va a equis al cuadrado</td><td></td></tr><tr><td>\(f(x)\)</td><td>efe de equis; la imagen de equis por efe</td><td></td></tr><tr><td>\(f(\cj{C})\)</td><td>la imagen del conjunto ce por efe</td><td>Es un conjunto.</td></tr><tr><td>\(f^{-1}(\cj{D})\)</td><td>la preimagen de de por efe; la imagen inversa de de</td><td>Existe siempre, aunque \(f\) no sea biyectiva. «Efe a la menos uno de de» se acepta si se aclara que es preimagen.</td></tr><tr><td>\(f^{-1}(y)\)</td><td>la inversa de efe evaluada en ye</td><td>Solo si \(f\) es biyectiva.</td></tr><tr><td>\(g\circ f\)</td><td>ge compuesta con efe; ge de efe</td><td>Primero se aplica \(f\).</td></tr><tr><td>\([a,b]\)</td><td>el intervalo cerrado a, be</td><td></td></tr><tr><td>\((a,b)\)</td><td>el intervalo abierto a, be</td><td></td></tr><tr><td>\((a,b]\)</td><td>el intervalo abierto en a y cerrado en be; semicerrado a derecha</td><td></td></tr><tr><td>\([a,b)\)</td><td>el intervalo cerrado en a y abierto en be; semicerrado a izquierda</td><td></td></tr><tr><td>\((-\infty,x]\)</td><td>el intervalo de menos infinito a equis, cerrado en equis</td><td>Genera los borelianos.</td></tr><tr><td>\(\N\), \(\mathbb{Z}\), \(\mathbb{Q}\), \(\R\)</td><td>los naturales, los enteros, los racionales, los reales</td><td></td></tr><tr><td>\(\R^n\)</td><td>erre ene</td><td></td></tr><tr><td>\(\aleph_0\)</td><td>álef cero</td><td>Cardinal de los naturales.</td></tr><tr><td>numerable</td><td>que se puede poner en biyección con los naturales (o es finito)</td><td>«Infinito numerable» y «infinito no numerable» son las dos clases de infinito de la materia.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-0-5-1" data-id="hl-0-5-1" data-titulo="Ejercicio 0.5.1">
+<span class="hd">Ejercicio 0.5.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[(-\infty,3]\times(-\infty,1)=\{(x,y) : x\in(-\infty,3],\ y\in(-\infty,1)\}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-5-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-5-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El intervalo de menos infinito a tres, cerrado en tres, cruz el intervalo de menos infinito a uno, abierto en uno, es el conjunto de los pares equis ye tales que equis pertenece al primer intervalo e ye pertenece al segundo». Es un rectángulo infinito con borde derecho cerrado y borde superior abierto.</div>
+</div>
+
+<div class="blk ej" id="hl-0-5-2" data-id="hl-0-5-2" data-titulo="Ejercicio 0.5.2">
+<span class="hd">Ejercicio 0.5.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «como efe no es biyectiva, efe a la menos uno de be no existe».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-5-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-5-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(f^{-1}(\cj{B})\), con \(\cj{B}\) un conjunto, es la preimagen: el conjunto de los \(x\) del dominio cuya imagen está en \(\cj{B}\). Existe siempre (puede ser vacía). Lo que no existe sin biyectividad es la función inversa. Se dice «la preimagen de be por efe».</div>
+</div>
+
+<div class="blk ej" id="hl-0-5-3" data-id="hl-0-5-3" data-titulo="Ejercicio 0.5.3">
+<span class="hd">Ejercicio 0.5.3 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: «el producto cartesiano finito de conjuntos numerables es numerable; el producto cartesiano numerable de conjuntos numerables (de al menos dos elementos cada uno) no es numerable».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-5-3">Pista 1</button>
+  <button type="button" data-sol="hl-0-5-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-5-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Cada «numerable» se refiere a algo distinto: a la cantidad de factores o al tamaño de cada factor.</div>
+<div class="sol"><span class="hd">Solución.</span> En la primera, «finito» dice cuántos conjuntos se multiplican (\(\cj{A_1}\times\cdots\times\cj{A_k}\)) y «numerables» dice cómo es cada uno. En la segunda se multiplican infinitos numerables conjuntos (\(\cj{A_1}\times\cj{A_2}\times\cdots\)), cada uno numerable, y el resultado ya no es numerable. Una lectura clara: «si multiplico una cantidad finita de conjuntos numerables, obtengo un conjunto numerable; si multiplico una sucesión de conjuntos numerables, el resultado no es numerable».</div>
+</div>
+
+<h2 id="s-h-0-6"><span class="n">0.6</span>Sucesiones, series y límites</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Sucesiones y límites)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\((a_n)_{n\in\N}\)</td><td>la sucesión a sub ene</td><td></td></tr><tr><td>\(\lim_{n\to\infty}a_n=L\)</td><td>el límite, cuando ene tiende a infinito, de a sub ene es ele</td><td></td></tr><tr><td>\(a_n\to L\)</td><td>a sub ene tiende a ele; converge a ele</td><td></td></tr><tr><td>\(\displaystyle\sum_{i=1}^{n}a_i\)</td><td>la sumatoria, para i desde uno hasta ene, de a sub i</td><td></td></tr><tr><td>\(\displaystyle\sum_{n=1}^{\infty}a_n\)</td><td>la serie, para ene desde uno hasta infinito, de a sub ene</td><td>Es el límite de las sumas parciales.</td></tr><tr><td>\(\displaystyle\prod_{i=1}^{n}a_i\)</td><td>la productoria, para i desde uno hasta ene, de a sub i</td><td></td></tr><tr><td>\(n!\)</td><td>ene factorial</td><td></td></tr><tr><td>\(\binom{n}{k}\)</td><td>combinatorio ene ka; ene sobre ka</td><td>Nunca «ene dividido ka».</td></tr><tr><td>\(\lim_{x\to a^{+}}f(x)\)</td><td>el límite, cuando equis tiende a a por derecha, de efe de equis</td><td></td></tr><tr><td>\(f(x^{-})\), \(f(x^{+})\)</td><td>el límite por izquierda (por derecha) de efe en equis</td><td></td></tr><tr><td>\(\sup\), \(\inf\)</td><td>el supremo, el ínfimo</td><td></td></tr><tr><td>\(\max\), \(\min\)</td><td>el máximo, el mínimo</td><td></td></tr><tr><td>\(e^{x}\), \(\exp(x)\)</td><td>e a la equis; exponencial de equis</td><td></td></tr><tr><td>\(\ln x\), \(\log x\)</td><td>logaritmo natural de equis</td><td></td></tr><tr><td>\(|x|\)</td><td>el valor absoluto de equis; módulo de equis</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-0-6-1" data-id="hl-0-6-1" data-titulo="Ejercicio 0.6.1">
+<span class="hd">Ejercicio 0.6.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\sum_{i=1}^{n}i^2=\dfrac{n(n+1)(2n+1)}{6}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-6-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-6-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La sumatoria, para i desde uno hasta ene, de i al cuadrado es igual a ene por ene más uno por dos ene más uno, todo sobre seis».</div>
+</div>
+
+<div class="blk ej" id="hl-0-6-2" data-id="hl-0-6-2" data-titulo="Ejercicio 0.6.2">
+<span class="hd">Ejercicio 0.6.2 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la serie, para ene desde cero hasta infinito, de equis a la ene sobre ene factorial es e a la equis».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-6-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-6-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}=e^{x}\).</div>
+</div>
+
+<h2 id="s-h-0-7"><span class="n">0.7</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-0-7-1" data-id="hl-0-7-1" data-titulo="Ejercicio 0.7.1">
+<span class="hd">Ejercicio 0.7.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer y decir qué conjunto es: \(\bigcap_{n=1}^{\infty}\bigl(-\tfrac1n,\tfrac1n\bigr)\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-7-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La intersección, para ene desde uno hasta infinito, de los intervalos abiertos menos uno sobre ene, uno sobre ene». Es una intersección numerable y da \(\{0\}\), «el conjunto formado por el cero», no el número cero.</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-2" data-id="hl-0-7-2" data-titulo="Ejercicio 0.7.2">
+<span class="hd">Ejercicio 0.7.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\bigl(\bigcap_{i\in I}\cj{A_i}\bigr)\cup\bigl(\bigcap_{j\in J}\cj{B_j}\bigr)=\bigcap_{(i,j)\in I\times J}(\cj{A_i}\cup\cj{B_j}).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-7-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La intersección, para i en i mayúscula, de los a sub i, unión la intersección, para jota en jota mayúscula, de los be sub jota, es igual a la intersección, para el par i jota en i cruz jota, de a sub i unión be sub jota». Es la distributiva generalizada de la unión respecto de la intersección arbitraria.</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-3" data-id="hl-0-7-3" data-titulo="Ejercicio 0.7.3">
+<span class="hd">Ejercicio 0.7.3 <i>(Lectura difícil)</i>.</span>
+<p>Leer sin perderse: \[\Bigl(\bigcup_{n=1}^{\infty}\bigl(\cj{A_n}\cap\cj{B}^{c}\bigr)\Bigr)^{c}=\bigcap_{n=1}^{\infty}\bigl(\cj{A_n}^{c}\cup\cj{B}\bigr).\]</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-7-3">Pista 1</button>
+  <button type="button" data-sol="hl-0-7-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Leer primero la estructura (el complemento de una unión numerable) y después el término general.</div>
+<div class="sol"><span class="hd">Solución.</span> «El complemento de la unión, para ene desde uno hasta infinito, de a sub ene intersección be complemento, es igual a la intersección, para ene desde uno hasta infinito, de a sub ene complemento unión be». Se aplicaron De Morgan dos veces: afuera (unión pasa a intersección) y adentro (intersección pasa a unión, y \((\cj{B}^c)^c=\cj{B}\)).</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-4" data-id="hl-0-7-4" data-titulo="Ejercicio 0.7.4">
+<span class="hd">Ejercicio 0.7.4 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la unión, para i en los naturales, de la intersección, para jota desde uno hasta i, de los a sub jota». Decir cuál de las dos operaciones es numerable y cuál finita.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-7-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\displaystyle\bigcup_{i\in\N}\ \bigcap_{j=1}^{i}\cj{A_j}\). La unión exterior es numerable; cada intersección interior es finita (tiene \(i\) términos).</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-5" data-id="hl-0-7-5" data-titulo="Ejercicio 0.7.5">
+<span class="hd">Ejercicio 0.7.5 <i>(Lectura difícil)</i>.</span>
+<p>Leer de corrido, sin cortar: \[\bigcup_{i\in I}\ \bigcap_{n=1}^{\infty}\ \bigcup_{k=1}^{n}\bigl(\cj{A_{i,k}}\cap\cj{B_n}^{c}\bigr).\] Decir para cada operación si es finita, numerable o arbitraria.</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-7-5">Pista 1</button>
+  <button type="button" data-sol="hl-0-7-5">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-5"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Leer de afuera hacia adentro: primero la operación con el índice \(i\), después la de \(n\), después la de \(k\), y al final el término general.</div>
+<div class="sol"><span class="hd">Solución.</span> «La unión, para i en i mayúscula, de la intersección, para ene desde uno hasta infinito, de la unión, para ka desde uno hasta ene, de a sub i coma ka intersección be sub ene complemento». La unión exterior es arbitraria, la intersección del medio es numerable y la unión interior es finita (tiene \(n\) términos). El subíndice doble \(\cj{A_{i,k}}\) se lee «a sub i coma ka».</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-6" data-id="hl-0-7-6" data-titulo="Ejercicio 0.7.6">
+<span class="hd">Ejercicio 0.7.6 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «el complemento de la intersección, para i en i mayúscula, de la unión, para ene natural, de los a sub i coma ene, es igual a la unión, para i en i mayúscula, de la intersección, para ene natural, de los a sub i coma ene complemento». Verificar que es correcto.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-7-6">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-6"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \[\Bigl(\bigcap_{i\in I}\bigcup_{n\in\N}\cj{A_{i,n}}\Bigr)^{c}=\bigcup_{i\in I}\bigcap_{n\in\N}\cj{A_{i,n}}^{c}.\] Es correcto: De Morgan arbitrario afuera (intersección pasa a unión) y De Morgan numerable adentro (unión pasa a intersección).</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-7" data-id="hl-0-7-7" data-titulo="Ejercicio 0.7.7">
+<span class="hd">Ejercicio 0.7.7 <i>(Lectura difícil)</i>.</span>
+<p>Leer y decir qué conjunto es: \[\bigcap_{n=1}^{\infty}\Bigl(\bigcup_{k=n}^{\infty}\Bigl[\tfrac1k,\,1-\tfrac1k\Bigr]\Bigr).\]</p>
+<div class="tools">
+  <button type="button" data-hint="hl-0-7-7">Pista 1</button>
+  <button type="button" data-sol="hl-0-7-7">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-7"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Calcular primero la unión interior para un \(n\) fijo.</div>
+<div class="sol"><span class="hd">Solución.</span> «La intersección, para ene desde uno hasta infinito, de la unión, para ka desde ene hasta infinito, de los intervalos cerrados uno sobre ka, uno menos uno sobre ka». Los intervalos crecen con \(k\), así que la unión interior es \((0,1)\) para todo \(n\), y la intersección también es \((0,1)\), «el intervalo abierto cero uno».</div>
+</div>
+
+<div class="blk ej" id="hl-0-7-8" data-id="hl-0-7-8" data-titulo="Ejercicio 0.7.8">
+<span class="hd">Ejercicio 0.7.8 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\bigcup_{n=1}^{\infty}\bigcap_{k=n}^{\infty}\cj{A_k}\) se lee «la unión de ene igual a uno a infinito intersección de ka igual a ene a infinito de los a sub ka».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-0-7-8">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-0-7-8"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Así leída no se sabe qué está adentro de qué ni qué índice recorre qué. Lectura correcta: «la unión, para ene desde uno hasta infinito, de la intersección, para ka desde ene hasta infinito, de los a sub ka». Decir «de la» marca que la intersección está adentro de la unión. Es el límite inferior de la sucesión.</div>
+</div>
+
+<h2 class="capi" id="cap-h-1"><span class="n">1</span>Espacio probabilístico</h2>
+
+<h2 id="s-h-1-1"><span class="n">1.1</span>Sigma álgebras</h2>
+
+<p>En una \(\sigma\)-álgebra los <em>elementos</em> son conjuntos. Por eso \(\cj{\Omega}\in\F\) se lee «omega pertenece a efe», aunque \(\cj{\Omega}\) sea un conjunto: es uno de los elementos de \(\F\). En cambio, \(\cj{\mathcal{C}}\subset\F\) se lee «la familia ce está contenida en efe»: todos los conjuntos de \(\cj{\mathcal{C}}\) son elementos de \(\F\).</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Sigma álgebras)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\F\)</td><td>efe; la sigma álgebra efe</td><td>Letra caligráfica. «Efe cursiva» o «efe caligráfica» si hay otra \(F\) cerca.</td></tr><tr><td>\(\cj{A}\in\F\)</td><td>a pertenece a efe; a es un evento</td><td>Un evento es un elemento de la \(\sigma\)-álgebra.</td></tr><tr><td>\(\cj{A}\subset\cj{\Omega}\)</td><td>a está contenido en omega</td><td>Todo evento es subconjunto de \(\cj{\Omega}\).</td></tr><tr><td>\(\{\varnothing,\cj{\Omega}\}\)</td><td>la sigma álgebra trivial</td><td></td></tr><tr><td>\(\{\varnothing,\cj{A},\cj{A}^{c},\cj{\Omega}\}\)</td><td>la sigma álgebra generada por a</td><td></td></tr><tr><td>\(\cj{\sigma(\mathcal{C})}\)</td><td>sigma de ce; la sigma álgebra generada por ce</td><td>Hugo: no decir «sigma álgebra ce».</td></tr><tr><td>\(\B\), \(\cj{\mathcal{B}(\R)}\)</td><td>be; los borelianos; la sigma álgebra de Borel</td><td></td></tr><tr><td>\(\cj{B}\in\B\)</td><td>be es un boreliano</td><td></td></tr><tr><td>(F1), (F2), (F3)</td><td>axioma uno, dos, tres de sigma álgebra</td><td>(A3) es el axioma de álgebra (unión finita).</td></tr><tr><td>cerrada por</td><td>la sigma álgebra es cerrada por complementos, por uniones numerables, por intersecciones numerables</td><td>«Cerrada» quiere decir que la operación no saca de la clase.</td></tr><tr><td>\(\cj{\sigma(\mathcal{C}_1)}\subset\cj{\sigma(\mathcal{C}_2)}\)</td><td>sigma de ce uno está contenida en sigma de ce dos</td><td>«Tomar sigma álgebra generada preserva el orden».</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-1-1-1" data-id="hl-1-1-1" data-titulo="Ejercicio 1.1.1">
+<span class="hd">Ejercicio 1.1.1 <i>(Pertenece o contenido)</i>.</span>
+<p>Sea \(\F\) una \(\sigma\)-álgebra sobre \(\cj{\Omega}\) y \(\cj{A}\in\F\). Completar con \(\in\) o \(\subset\) y leer: a) \(\cj{\Omega}\ \square\ \F\); b) \(\varnothing\ \square\ \F\) (las dos opciones son verdaderas: decir por qué); c) \(\{\varnothing,\cj{\Omega}\}\ \square\ \F\); d) \(\cj{A}^{c}\ \square\ \F\); e) \(\cj{A}\ \square\ \cj{\Omega}\); f) \(\omega\ \square\ \cj{A}\), con \(\omega\) un resultado de \(\cj{A}\); g) \(\{\omega\}\ \square\ \cj{\Omega}\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-1-1-1">Pista 1</button>
+  <button type="button" data-sol="hl-1-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-1"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> En cada caso preguntarse: lo de la izquierda, ¿es uno de los elementos de lo de la derecha, o es una colección de elementos de lo de la derecha?</div>
+<div class="hint"><span class="hd">Pista 2.</span> El vacío está contenido en cualquier conjunto; además, en una \(\sigma\)-álgebra es uno de sus elementos.</div>
+<div class="sol"><span class="hd">Solución.</span> a) \(\cj{\Omega}\in\F\): «omega pertenece a efe», por (F1). b) \(\varnothing\in\F\), porque es el complemento de \(\cj{\Omega}\); y también \(\varnothing\subset\F\), como para cualquier conjunto. La que interesa es «el vacío pertenece a efe». c) \(\{\varnothing,\cj{\Omega}\}\subset\F\): «la sigma álgebra trivial está contenida en efe». d) \(\cj{A}^{c}\in\F\): «a complemento pertenece a efe», por (F2). e) \(\cj{A}\subset\cj{\Omega}\): «a está contenido en omega». f) \(\omega\in\cj{A}\): «omega minúscula pertenece a a». g) \(\{\omega\}\subset\cj{\Omega}\): «el conjunto unitario omega minúscula está contenido en omega».</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-2" data-id="hl-1-1-2" data-titulo="Ejercicio 1.1.2">
+<span class="hd">Ejercicio 1.1.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer los tres axiomas: (F1) \(\cj{\Omega}\in\F\); (F2) \(\cj{A}\in\F\Rightarrow\cj{A}^{c}\in\F\); (F3) \(\cj{A_n}\in\F,\ n=1,2,\ldots\ \Rightarrow\ \bigcup_{n=1}^{\infty}\cj{A_n}\in\F\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Uno: omega pertenece a efe. Dos: si a pertenece a efe, entonces a complemento pertenece a efe. Tres: si a sub ene pertenece a efe para ene igual a uno, dos, etcétera, entonces la unión, para ene desde uno hasta infinito, de los a sub ene pertenece a efe». Versión de clase para el tercero: «si tomo una sucesión de conjuntos de la sigma álgebra, la unión numerable de todos ellos está en la sigma álgebra».</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-3" data-id="hl-1-1-3" data-titulo="Ejercicio 1.1.3">
+<span class="hd">Ejercicio 1.1.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\cj{\mathcal{C}_1}\subset\cj{\mathcal{C}_2}\Rightarrow\cj{\sigma(\mathcal{C}_1)}\subset\cj{\sigma(\mathcal{C}_2)}\) se lee «la colección uno pertenece de manera no estricta a la colección dos, entonces la sigma álgebra ce uno pertenece a la sigma álgebra ce dos».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-1-1-3">Pista 1</button>
+  <button type="button" data-sol="hl-1-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Dos errores de verbo y uno de nombre.</div>
+<div class="sol"><span class="hd">Solución.</span> Una colección no <em>pertenece</em> a otra: <em>está contenida</em>. Y \(\cj{\sigma(\mathcal{C})}\) se lee «sigma de ce». Lectura correcta: «si la colección ce uno está contenida en la colección ce dos, entonces sigma de ce uno está contenida en sigma de ce dos». En palabras: «tomar sigma álgebra generada preserva el orden». Son las correcciones de la clase 5.</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-4" data-id="hl-1-1-4" data-titulo="Ejercicio 1.1.4">
+<span class="hd">Ejercicio 1.1.4 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\cj{\sigma(\mathcal{C})}=\bigcap\{\F : \F\ \text{es }\sigma\text{-álgebra sobre }\cj{\Omega}\text{ y }\cj{\mathcal{C}}\subset\F\}\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-1-1-4">Pista 1</button>
+  <button type="button" data-sol="hl-1-1-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-4"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> La intersección es sobre una familia de \(\sigma\)-álgebras que puede no ser numerable.</div>
+<div class="sol"><span class="hd">Solución.</span> «Sigma de ce es la intersección de todas las sigma álgebras efe sobre omega que contienen a la familia ce». La intersección es arbitraria.</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-5" data-id="hl-1-1-5" data-titulo="Ejercicio 1.1.5">
+<span class="hd">Ejercicio 1.1.5 <i>(Finita, numerable o arbitraria)</i>.</span>
+<p>Enunciar en voz alta las tres versiones de «la intersección de \(\sigma\)-álgebras es \(\sigma\)-álgebra»: finita, numerable y arbitraria, y escribir cada una.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-1-5">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-5"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Finita: «sean efe sub uno, …, efe sub ene sigma álgebras; entonces la intersección, para i desde uno hasta ene, de los efe sub i es una sigma álgebra», \(\bigcap_{i=1}^{n}\cj{\F_i}\). Numerable: «sea efe sub ene, con ene natural, una sucesión de sigma álgebras; entonces la intersección, para ene desde uno hasta infinito, de los efe sub ene es una sigma álgebra», \(\bigcap_{n=1}^{\infty}\cj{\F_n}\). Arbitraria: «sea la familia de sigma álgebras efe sub i, con i en i mayúscula; entonces la intersección, para i en i mayúscula, de los efe sub i es una sigma álgebra», \(\bigcap_{i\in I}\cj{\F_i}\).</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-6" data-id="hl-1-1-6" data-titulo="Ejercicio 1.1.6">
+<span class="hd">Ejercicio 1.1.6 <i>(De corrido)</i>.</span>
+<p>Leer en voz alta la prueba de (F3) para \(\bigcap_{i\in I}\cj{\F_i}\): sea \((\cj{B_n})\) una sucesión en \(\bigcap_{i\in I}\cj{\F_i}\); entonces \(\cj{B_n}\in\cj{\F_i}\) para todo \(n\) y todo \(i\); por (F3) en cada \(\cj{\F_i}\), \(\bigcup_n\cj{B_n}\in\cj{\F_i}\) para todo \(i\); luego \(\bigcup_n\cj{B_n}\in\bigcap_{i\in I}\cj{\F_i}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-1-6">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-6"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Sea be sub ene una sucesión de conjuntos que pertenecen a la intersección arbitraria de las sigma álgebras efe sub i. Entonces cada be sub ene pertenece a cada una de las efe sub i. Como cada efe sub i es sigma álgebra, por el axioma efe tres aplicado a efe sub i, la unión numerable de los conjuntos de la sucesión pertenece a efe sub i, y esto vale para todo i. Como la unión numerable está en cada una de las sigma álgebras, está en su intersección». Es casi textual la versión que Hugo aprobó con «así lo tenés que decir».</div>
+</div>
+
+<div class="blk ej" id="hl-1-1-7" data-id="hl-1-1-7" data-titulo="Ejercicio 1.1.7">
+<span class="hd">Ejercicio 1.1.7 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la sigma álgebra de Borel es sigma de la familia de los intervalos de menos infinito a equis, cerrados en equis, con equis real». Decir cuántos intervalos tiene la familia.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-1-7">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-1-7"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\B=\cj{\sigma\bigl(\{(-\infty,x] : x\in\R\}\bigr)}\). Hay un intervalo por cada número real: la familia generadora es infinita no numerable.</div>
+</div>
+
+<h2 id="s-h-1-2"><span class="n">1.2</span>Probabilidad y espacio probabilístico</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Probabilidad)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\((\cj{\Omega},\F,\Ps)\)</td><td>el espacio probabilístico omega, efe, pe; la terna omega, efe, pe</td><td></td></tr><tr><td>\((\cj{\Omega},\F)\)</td><td>el espacio medible omega, efe</td><td></td></tr><tr><td>\(\Ps:\F\to[0,1]\)</td><td>pe es una función de efe en el intervalo cerrado cero uno</td><td>El dominio es \(\F\), no \(\cj{\Omega}\): \(\Ps\) se aplica a eventos.</td></tr><tr><td>\(\Ps(\cj{A})\)</td><td>la probabilidad de a; pe de a</td><td></td></tr><tr><td>\(\Ps(\{\omega\})\)</td><td>la probabilidad del conjunto unitario omega</td><td>No \(\Ps(\omega)\).</td></tr><tr><td>\(\Ps\bigl(\bigcup_{n}\cj{A_n}\bigr)=\sum_{n}\Ps(\cj{A_n})\)</td><td>la probabilidad de la unión numerable es la suma de las probabilidades</td><td>Con los \(\cj{A_n}\) disjuntos dos a dos: \(\sigma\)-aditividad.</td></tr><tr><td>\(\Ps\bigl(\bigcup_{n}\cj{A_n}\bigr)\le\sum_{n}\Ps(\cj{A_n})\)</td><td>la probabilidad de la unión es menor o igual que la suma de las probabilidades</td><td>Subaditividad.</td></tr><tr><td>\(\Ps(\cj{A}^{c})=1-\Ps(\cj{A})\)</td><td>la probabilidad del complemento es uno menos la probabilidad de a</td><td></td></tr><tr><td>\(\cj{A}\subset\cj{B}\Rightarrow\Ps(\cj{A})\le\Ps(\cj{B})\)</td><td>si a está contenido en be, la probabilidad de a es menor o igual que la de be</td><td>Monotonía.</td></tr><tr><td>partición</td><td>los a sub i forman una partición de omega</td><td>Disjuntos dos a dos y con unión \(\cj{\Omega}\).</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-1-2-1" data-id="hl-1-2-1" data-titulo="Ejercicio 1.2.1">
+<span class="hd">Ejercicio 1.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\{\cj{A_n}\}_{n\in\N}\) es una partición numerable de \(\cj{\Omega}\) si y solo si \(\bigcup_{n=1}^{\infty}\cj{A_n}=\cj{\Omega}\) y \(\cj{A_i}\cap\cj{A_j}=\varnothing\) para todo \(i,j\in\N\), \(i\neq j\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La sucesión de conjuntos a sub ene es una partición numerable de omega si y solo si la unión, para ene desde uno hasta infinito, de los a sub ene es omega y, para todo i y jota naturales distintos, a sub i intersección a sub jota es vacío». Mejor: «… y los a sub ene son disjuntos dos a dos».</div>
+</div>
+
+<div class="blk ej" id="hl-1-2-2" data-id="hl-1-2-2" data-titulo="Ejercicio 1.2.2">
+<span class="hd">Ejercicio 1.2.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «pe de omega minúscula es la probabilidad del resultado omega, y pe es una función de omega en cero uno».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\Ps\) está definida sobre la \(\sigma\)-álgebra: se aplica a eventos, no a resultados. Se escribe \(\Ps(\{\omega\})\), «la probabilidad del conjunto unitario omega», que tiene sentido solo si \(\{\omega\}\in\F\). Y «pe es una función de efe en el intervalo cerrado cero uno».</div>
+</div>
+
+<div class="blk ej" id="hl-1-2-3" data-id="hl-1-2-3" data-titulo="Ejercicio 1.2.3">
+<span class="hd">Ejercicio 1.2.3 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la fórmula de inclusión y exclusión para tres eventos: \[\Ps(\cj{A}\cup\cj{B}\cup\cj{C})=\Ps(\cj{A})+\Ps(\cj{B})+\Ps(\cj{C})-\Ps(\cj{A}\cap\cj{B})-\Ps(\cj{A}\cap\cj{C})-\Ps(\cj{B}\cap\cj{C})+\Ps(\cj{A}\cap\cj{B}\cap\cj{C}).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de a unión be unión ce es igual a la suma de las probabilidades de a, de be y de ce, menos las probabilidades de las intersecciones de a dos (a con be, a con ce, be con ce), más la probabilidad de la intersección de los tres».</div>
+</div>
+
+<h2 id="s-h-1-3"><span class="n">1.3</span>Sucesiones de eventos y continuidad</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Sucesiones de conjuntos)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\cj{A_n}\subset\cj{A_{n+1}}\)</td><td>la sucesión es expansiva; creciente</td><td></td></tr><tr><td>\(\cj{A_{n+1}}\subset\cj{A_n}\)</td><td>la sucesión es contractiva; decreciente</td><td></td></tr><tr><td>\(\cj{A_n}\uparrow\cj{A}\)</td><td>a sub ene crece a a; a sub ene crece hacia a</td><td>Expansiva con \(\bigcup_n\cj{A_n}=\cj{A}\).</td></tr><tr><td>\(\cj{A_n}\downarrow\cj{A}\)</td><td>a sub ene decrece a a</td><td>Contractiva con \(\bigcap_n\cj{A_n}=\cj{A}\).</td></tr><tr><td>\(\cj{A_n}\downarrow\varnothing\)</td><td>a sub ene decrece hacia el vacío</td><td></td></tr><tr><td>\(\lim_{n\to\infty}\cj{A_n}\)</td><td>el límite de la sucesión de conjuntos a sub ene; el conjunto límite</td><td></td></tr><tr><td>\(\displaystyle\limsup_{n}\cj{A_n}=\bigcap_{n=1}^{\infty}\bigcup_{k=n}^{\infty}\cj{A_k}\)</td><td>límite superior de los a sub ene</td><td>Los \(\omega\) que están en infinitos \(\cj{A_k}\).</td></tr><tr><td>\(\displaystyle\liminf_{n}\cj{A_n}=\bigcup_{n=1}^{\infty}\bigcap_{k=n}^{\infty}\cj{A_k}\)</td><td>límite inferior de los a sub ene</td><td>Los \(\omega\) que están en todos los \(\cj{A_k}\) a partir de uno.</td></tr><tr><td>\(\lim_{n}\Ps(\cj{A_n})=\Ps(\lim_{n}\cj{A_n})\)</td><td>el límite de las probabilidades es la probabilidad del límite</td><td>Continuidad de \(\Ps\).</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-1-3-1" data-id="hl-1-3-1" data-titulo="Ejercicio 1.3.1">
+<span class="hd">Ejercicio 1.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la continuidad en el vacío: si \(\cj{A_n}\downarrow\varnothing\), entonces \(\lim_{n\to\infty}\Ps(\cj{A_n})=0\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si la sucesión de eventos a sub ene decrece hacia el vacío, entonces el límite, cuando ene tiende a infinito, de la probabilidad de a sub ene es cero».</div>
+</div>
+
+<div class="blk ej" id="hl-1-3-2" data-id="hl-1-3-2" data-titulo="Ejercicio 1.3.2">
+<span class="hd">Ejercicio 1.3.2 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos y decir a qué conjunto decrece: «a sub ene igual al intervalo cerrado a, be más uno sobre ene».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\cj{A_n}=\bigl[a,\,b+\tfrac1n\bigr]\). Es contractiva y \(\cj{A_n}\downarrow\bigcap_{n=1}^{\infty}\cj{A_n}=[a,b]\): no decrece al vacío.</div>
+</div>
+
+<div class="blk ej" id="hl-1-3-3" data-id="hl-1-3-3" data-titulo="Ejercicio 1.3.3">
+<span class="hd">Ejercicio 1.3.3 <i>(Lectura difícil)</i>.</span>
+<p>Leer y explicar con palabras: \(\bigcap_{n=1}^{\infty}\bigcup_{k=n}^{\infty}\cj{A_k}\).</p>
+<div class="tools">
+  <button type="button" data-hint="hl-1-3-3">Pista 1</button>
+  <button type="button" data-sol="hl-1-3-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-3-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Leer de afuera hacia adentro, y después explicar de adentro hacia afuera.</div>
+<div class="hint"><span class="hd">Pista 2.</span> \(\bigcup_{k\ge n}\cj{A_k}\) son los \(\omega\) que están en algún \(\cj{A_k}\) con \(k\ge n\).</div>
+<div class="sol"><span class="hd">Solución.</span> «La intersección, para ene desde uno hasta infinito, de la unión, para ka desde ene hasta infinito, de los a sub ka». Explicación: \(\omega\) está en la unión interior si aparece en algún \(\cj{A_k}\) a partir del lugar \(n\); está en la intersección si eso pasa para todo \(n\), es decir, si aparece en infinitos \(\cj{A_k}\). Es el límite superior de la sucesión.</div>
+</div>
+
+<div class="blk ej" id="hl-1-3-4" data-id="hl-1-3-4" data-titulo="Ejercicio 1.3.4">
+<span class="hd">Ejercicio 1.3.4 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \(\cj{B_1}=\cj{A_1}\), \(\cj{B_n}=\cj{A_n}\cap\Bigl(\bigcup_{i=1}^{n-1}\cj{A_i}\Bigr)^{c}\) para \(n\ge2\), y entonces \(\bigcup_{n=1}^{\infty}\cj{B_n}=\bigcup_{n=1}^{\infty}\cj{A_n}\) con los \(\cj{B_n}\) disjuntos dos a dos.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-3-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-3-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Be sub uno es a sub uno, y para ene mayor o igual que dos, be sub ene es a sub ene intersección el complemento de la unión, para i desde uno hasta ene menos uno, de los a sub i. Entonces la unión numerable de los be sub ene es igual a la unión numerable de los a sub ene, y los be sub ene son disjuntos dos a dos». En palabras: \(\cj{B_n}\) es lo que \(\cj{A_n}\) agrega que no estaba en los anteriores. Es el truco para pasar de subaditividad a \(\sigma\)-aditividad.</div>
+</div>
+
+<h2 id="s-h-1-4"><span class="n">1.4</span>Probabilidad condicional e independencia</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Condicional e independencia)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\Ps(\cj{A}\mid\cj{B})\)</td><td>la probabilidad de a dado be; probabilidad condicional de a dado be</td><td>La barra se lee «dado».</td></tr><tr><td>\(\Ps_{\cj{B}}(\cdot)=\Ps(\cdot\mid\cj{B})\)</td><td>la probabilidad condicional a be</td><td>El punto es el lugar del argumento: «pe de punto dado be».</td></tr><tr><td>\(\Ps(\cj{A}\cap\cj{B})=\Ps(\cj{A})\Ps(\cj{B})\)</td><td>a y be son independientes</td><td></td></tr><tr><td>\(\Ps(\cj{A}\mid\cj{B})=\Ps(\cj{A})\)</td><td>saber que ocurrió be no cambia la probabilidad de a</td><td></td></tr><tr><td>independencia conjunta</td><td>los eventos son mutuamente independientes</td><td>Toda subfamilia finita factoriza.</td></tr><tr><td>independencia de a pares</td><td>independientes dos a dos</td><td>No implica la conjunta.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-1-4-1" data-id="hl-1-4-1" data-titulo="Ejercicio 1.4.1">
+<span class="hd">Ejercicio 1.4.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la regla de probabilidad compuesta: \[\Ps(\cj{A_1}\cap\cdots\cap\cj{A_n})=\Ps(\cj{A_1})\,\Ps(\cj{A_2}\mid\cj{A_1})\,\Ps(\cj{A_3}\mid\cj{A_1}\cap\cj{A_2})\cdots\Ps\bigl(\cj{A_n}\mid\bigcap_{i=1}^{n-1}\cj{A_i}\bigr).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de la intersección de a sub uno hasta a sub ene es igual a la probabilidad de a sub uno, por la probabilidad de a sub dos dado a sub uno, por la probabilidad de a sub tres dado a sub uno intersección a sub dos, y así hasta la probabilidad de a sub ene dado la intersección, para i desde uno hasta ene menos uno, de los a sub i».</div>
+</div>
+
+<div class="blk ej" id="hl-1-4-2" data-id="hl-1-4-2" data-titulo="Ejercicio 1.4.2">
+<span class="hd">Ejercicio 1.4.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer el teorema de Bayes: si \(\{\cj{B_i}\}_{i\in\N}\) es una partición de \(\cj{\Omega}\) con \(\Ps(\cj{B_i})&gt;0\), entonces \[\Ps(\cj{B_k}\mid\cj{A})=\dfrac{\Ps(\cj{A}\mid\cj{B_k})\Ps(\cj{B_k})}{\sum_{i=1}^{\infty}\Ps(\cj{A}\mid\cj{B_i})\Ps(\cj{B_i})}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si los be sub i forman una partición numerable de omega, con probabilidades positivas, entonces la probabilidad de be sub ka dado a es igual a la probabilidad de a dado be sub ka por la probabilidad de be sub ka, sobre la suma, para i desde uno hasta infinito, de la probabilidad de a dado be sub i por la probabilidad de be sub i».</div>
+</div>
+
+<div class="blk ej" id="hl-1-4-3" data-id="hl-1-4-3" data-titulo="Ejercicio 1.4.3">
+<span class="hd">Ejercicio 1.4.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «pe de a dado be es pe de a dividido pe de be».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Falta la intersección: \(\Ps(\cj{A}\mid\cj{B})=\Ps(\cj{A}\cap\cj{B})/\Ps(\cj{B})\), «la probabilidad de a intersección be sobre la probabilidad de be», definida si \(\Ps(\cj{B})&gt;0\).</div>
+</div>
+
+<h2 id="s-h-1-5"><span class="n">1.5</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-1-5-1" data-id="hl-1-5-1" data-titulo="Ejercicio 1.5.1">
+<span class="hd">Ejercicio 1.5.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\Ps\Bigl(\bigcup_{n=1}^{\infty}\cj{A_n}\Bigr)=\lim_{N\to\infty}\Ps\Bigl(\bigcup_{n=1}^{N}\cj{A_n}\Bigr)\le\lim_{N\to\infty}\sum_{n=1}^{N}\Ps(\cj{A_n})=\sum_{n=1}^{\infty}\Ps(\cj{A_n}).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-5-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-5-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de la unión numerable de los a sub ene es igual al límite, cuando ene mayúscula tiende a infinito, de la probabilidad de la unión finita, para ene desde uno hasta ene mayúscula, de los a sub ene; eso es menor o igual que el límite de la suma finita de las probabilidades, que es la serie de las probabilidades». La primera igualdad es la continuidad de \(\Ps\) (las uniones finitas crecen a la numerable).</div>
+</div>
+
+<div class="blk ej" id="hl-1-5-2" data-id="hl-1-5-2" data-titulo="Ejercicio 1.5.2">
+<span class="hd">Ejercicio 1.5.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\Ps\Bigl(\bigcap_{n=1}^{\infty}\bigcup_{k=n}^{\infty}\cj{A_k}\Bigr)\le\Ps\Bigl(\bigcup_{k=n}^{\infty}\cj{A_k}\Bigr)\le\sum_{k=n}^{\infty}\Ps(\cj{A_k})\xrightarrow[n\to\infty]{}0\] si \(\sum_{k=1}^{\infty}\Ps(\cj{A_k})&lt;\infty\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-5-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-5-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad del límite superior de los a sub ka es menor o igual que la probabilidad de la unión, para ka desde ene hasta infinito, de los a sub ka, que a su vez es menor o igual que la cola de la serie, la suma para ka desde ene hasta infinito de las probabilidades de a sub ka, y esa cola tiende a cero cuando ene tiende a infinito, si la serie de las probabilidades converge». Es el lema de Borel–Cantelli.</div>
+</div>
+
+<div class="blk ej" id="hl-1-5-3" data-id="hl-1-5-3" data-titulo="Ejercicio 1.5.3">
+<span class="hd">Ejercicio 1.5.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «si a está contenido en be, la probabilidad de be menos a es la probabilidad de be menos la probabilidad de a». Decir cuál «menos» es diferencia de conjuntos y cuál es resta de números.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-1-5-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-1-5-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\cj{A}\subset\cj{B}\Rightarrow\Ps(\cj{B}-\cj{A})=\Ps(\cj{B})-\Ps(\cj{A})\). El primer «menos» (adentro de \(\Ps\)) es diferencia de conjuntos; el segundo es resta de números reales.</div>
+</div>
+
+<h2 class="capi" id="cap-h-2"><span class="n">2</span>Variables aleatorias</h2>
+
+<h2 id="s-h-2-1"><span class="n">2.1</span>Variable aleatoria y preimagen</h2>
+
+<p>Una variable aleatoria es una <em>función</em>, no un número: \(\va{X}(\omega)\) es un número, \(\va{X}\) es la función. La escritura \([\va{X}\le x]\) es un <em>conjunto</em> de resultados (un evento), y \(\Ps(\va{X}\le x)\) es un <em>número</em>. Leer bien es decir en cada momento cuál de las tres cosas se nombra.</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Variable aleatoria)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\va{X}:\cj{\Omega}\to\R\)</td><td>equis es una función de omega en los reales</td><td></td></tr><tr><td>\(\va{X}(\omega)\)</td><td>equis de omega; el valor de equis en el resultado omega</td><td>Es un número.</td></tr><tr><td>\(\va{X}^{-1}(\cj{B})\)</td><td>la preimagen del boreliano be por equis</td><td>Es un subconjunto de \(\cj{\Omega}\).</td></tr><tr><td>\([\va{X}\in\cj{B}]\)</td><td>el evento equis pertenece a be</td><td>Abreviatura de \(\{\omega\in\cj{\Omega} : \va{X}(\omega)\in\cj{B}\}\).</td></tr><tr><td>\([\va{X}\le x]\)</td><td>el evento equis menor o igual que equis minúscula</td><td>Con corchetes es un conjunto.</td></tr><tr><td>\(\{\omega : \va{X}(\omega)\le x\}\)</td><td>el conjunto de los omega tales que equis de omega es menor o igual que equis</td><td></td></tr><tr><td>\(\va{X}^{-1}(\cj{B})\in\F\) para todo \(\cj{B}\in\B\)</td><td>la preimagen de todo boreliano es un evento</td><td>Definición de variable aleatoria: «equis es medible».</td></tr><tr><td>\(g:\R\to\R\) medible Borel</td><td>ge es medible Borel</td><td>Preimagen de borelianos es boreliano.</td></tr><tr><td>\(g(\va{X})\), \(g\circ\va{X}\)</td><td>ge de equis</td><td>Es otra variable aleatoria.</td></tr><tr><td>\(\ind_{\cj{A}}(\omega)\)</td><td>la indicadora de a evaluada en omega</td><td>Vale 1 si \(\omega\in\cj{A}\) y 0 si no.</td></tr><tr><td>\(c\) constante</td><td>la variable aleatoria constante ce</td><td>Es variable aleatoria con cualquier \(\F\).</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-2-1-1" data-id="hl-2-1-1" data-titulo="Ejercicio 2.1.1">
+<span class="hd">Ejercicio 2.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[[\va{X}\le x]=\{\omega\in\cj{\Omega} : \va{X}(\omega)\le x\}=\va{X}^{-1}\bigl((-\infty,x]\bigr)\in\F.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El evento equis menor o igual que equis minúscula es el conjunto de los omega de omega mayúscula tales que equis de omega es menor o igual que equis minúscula, que es la preimagen por equis del intervalo de menos infinito a equis, cerrado en equis, y pertenece a efe».</div>
+</div>
+
+<div class="blk ej" id="hl-2-1-2" data-id="hl-2-1-2" data-titulo="Ejercicio 2.1.2">
+<span class="hd">Ejercicio 2.1.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «equis menor o igual que equis es un número entre cero y uno».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-2-1-2">Pista 1</button>
+  <button type="button" data-sol="hl-2-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-1-2"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> ¿Se habla del evento o de su probabilidad?</div>
+<div class="sol"><span class="hd">Solución.</span> \([\va{X}\le x]\) es un evento, un subconjunto de \(\cj{\Omega}\). El número entre cero y uno es su probabilidad: «la probabilidad de que equis sea menor o igual que equis minúscula», \(\Ps(\va{X}\le x)=\pr{F_X}(x)\).</div>
+</div>
+
+<div class="blk ej" id="hl-2-1-3" data-id="hl-2-1-3" data-titulo="Ejercicio 2.1.3">
+<span class="hd">Ejercicio 2.1.3 <i>(Pertenece o contenido)</i>.</span>
+<p>Con \(\va{X}\) variable aleatoria sobre \((\cj{\Omega},\F,\Ps)\) y \(\cj{B}\) boreliano, completar con \(\in\) o \(\subset\): a) \(\va{X}^{-1}(\cj{B})\ \square\ \F\); b) \(\va{X}^{-1}(\cj{B})\ \square\ \cj{\Omega}\); c) \(\cj{B}\ \square\ \B\); d) \(\cj{B}\ \square\ \R\); e) \(\va{X}(\omega)\ \square\ \R\); f) \(\omega\ \square\ [\va{X}\in\cj{B}]\), si \(\va{X}(\omega)\in\cj{B}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> a) \(\in\): «la preimagen de be pertenece a efe». b) \(\subset\): «está contenida en omega». c) \(\in\): «be pertenece a los borelianos». d) \(\subset\): «be está contenido en los reales». e) \(\in\): «equis de omega pertenece a los reales». f) \(\in\): «omega pertenece al evento equis pertenece a be».</div>
+</div>
+
+<div class="blk ej" id="hl-2-1-4" data-id="hl-2-1-4" data-titulo="Ejercicio 2.1.4">
+<span class="hd">Ejercicio 2.1.4 <i>(De corrido)</i>.</span>
+<p>Leer en voz alta la prueba de que \(g(\va{X})\) es variable aleatoria si \(g\) es medible Borel: para \(\cj{B}\in\B\), \((g\circ\va{X})^{-1}(\cj{B})=\va{X}^{-1}\bigl(g^{-1}(\cj{B})\bigr)\); como \(g^{-1}(\cj{B})\in\B\), resulta \(\va{X}^{-1}\bigl(g^{-1}(\cj{B})\bigr)\in\F\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-1-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-1-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Sea be un boreliano. La preimagen de be por ge compuesta con equis es la preimagen por equis de la preimagen de be por ge. Como ge es medible Borel, la preimagen de be por ge es un boreliano; y como equis es variable aleatoria, la preimagen por equis de ese boreliano pertenece a efe. Entonces la preimagen de cualquier boreliano por ge de equis es un evento, y ge de equis es variable aleatoria».</div>
+</div>
+
+<h2 id="s-h-2-2"><span class="n">2.2</span>Probabilidad inducida y función de distribución</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Distribución)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\pr{P_X}(\cj{B})=\Ps\bigl(\va{X}^{-1}(\cj{B})\bigr)\)</td><td>pe sub equis de be es la probabilidad de la preimagen de be por equis</td><td>Probabilidad inducida.</td></tr><tr><td>\((\R,\B,\pr{P_X})\)</td><td>el espacio probabilístico inducido</td><td></td></tr><tr><td>\(\pr{F_X}(x)=\Ps(\va{X}\le x)\)</td><td>efe sub equis de equis; la función de distribución de equis evaluada en equis</td><td>Mayúscula: distribución acumulada.</td></tr><tr><td>\(\pr{F}(x^{-})\), \(\pr{F}(x-0)\)</td><td>el límite por izquierda de efe en equis</td><td></td></tr><tr><td>\(\Ps(\va{X}=x)=\pr{F}(x)-\pr{F}(x^{-})\)</td><td>la probabilidad de que equis valga equis es el salto de efe en equis</td><td></td></tr><tr><td>\(\lim_{x\to-\infty}\pr{F}(x)=0\)</td><td>el límite de efe cuando equis tiende a menos infinito es cero</td><td></td></tr><tr><td>\(\pr{F}\) continua a derecha</td><td>efe es continua a derecha</td><td>\(\lim_{h\to0^+}\pr{F}(x+h)=\pr{F}(x)\).</td></tr><tr><td>\(\va{X}\sim\pr{F}\)</td><td>equis tiene distribución efe; equis se distribuye según efe</td><td>La virgulilla se lee «tiene distribución».</td></tr><tr><td>\(\va{X}\overset{d}{=}\va{Y}\)</td><td>equis e ye tienen la misma distribución</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-2-2-1" data-id="hl-2-2-1" data-titulo="Ejercicio 2.2.1">
+<span class="hd">Ejercicio 2.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\Ps(a&lt;\va{X}\le b)=\pr{F_X}(b)-\pr{F_X}(a)\) y \(\Ps(a\le\va{X}\le b)=\pr{F_X}(b)-\pr{F_X}(a^{-})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de que equis esté entre a y be, abierto en a y cerrado en be, es efe sub equis de be menos efe sub equis de a»; «la probabilidad de que equis esté entre a y be, cerrado en los dos extremos, es efe sub equis de be menos el límite por izquierda de efe sub equis en a».</div>
+</div>
+
+<div class="blk ej" id="hl-2-2-2" data-id="hl-2-2-2" data-titulo="Ejercicio 2.2.2">
+<span class="hd">Ejercicio 2.2.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer la prueba de que \(\pr{P_X}\) es \(\sigma\)-aditiva: si \(\cj{B_n}\in\B\) son disjuntos, \[\begin{aligned}\pr{P_X}\Bigl(\bigcup_{n=1}^{\infty}\cj{B_n}\Bigr)&amp;=\Ps\Bigl(\va{X}^{-1}\Bigl(\bigcup_{n=1}^{\infty}\cj{B_n}\Bigr)\Bigr)=\Ps\Bigl(\bigcup_{n=1}^{\infty}\va{X}^{-1}(\cj{B_n})\Bigr)\\&amp;=\sum_{n=1}^{\infty}\Ps\bigl(\va{X}^{-1}(\cj{B_n})\bigr)=\sum_{n=1}^{\infty}\pr{P_X}(\cj{B_n}).\end{aligned}\]</p>
+<div class="tools">
+  <button type="button" data-hint="hl-2-2-2">Pista 1</button>
+  <button type="button" data-sol="hl-2-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-2-2"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Decir en cada igualdad qué propiedad se usa.</div>
+<div class="sol"><span class="hd">Solución.</span> «Pe sub equis de la unión numerable de los be sub ene es, por definición, la probabilidad de la preimagen por equis de esa unión; la preimagen de una unión es la unión de las preimágenes, así que es la probabilidad de la unión, para ene desde uno hasta infinito, de las preimágenes de los be sub ene; esas preimágenes son disjuntas porque los be sub ene lo son, entonces por sigma aditividad de pe es la suma de sus probabilidades, que por definición es la suma, para ene desde uno hasta infinito, de pe sub equis de be sub ene».</div>
+</div>
+
+<div class="blk ej" id="hl-2-2-3" data-id="hl-2-2-3" data-titulo="Ejercicio 2.2.3">
+<span class="hd">Ejercicio 2.2.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «el límite, cuando ene tiende a infinito, de efe de equis más uno sobre ene es efe de equis». Decir qué propiedad expresa.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\lim_{n\to\infty}\pr{F}\bigl(x+\tfrac1n\bigr)=\pr{F}(x)\): continuidad a derecha. Se prueba con \([\va{X}\le x+\tfrac1n]\downarrow[\va{X}\le x]\) y la continuidad de \(\Ps\).</div>
+</div>
+
+<h2 id="s-h-2-3"><span class="n">2.3</span>Variables discretas y continuas</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Densidad y modelos)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\pr{p_X}(x)=\Ps(\va{X}=x)\)</td><td>pe sub equis de equis; la función de probabilidad de equis</td><td>Caso discreto.</td></tr><tr><td>\(\pr{f_X}(x)\)</td><td>efe minúscula sub equis de equis; la densidad de equis</td><td>Caso continuo. No es una probabilidad.</td></tr><tr><td>\(\pr{F}(x)=\int_{-\infty}^{x}\pr{f}(t)\,dt\)</td><td>efe de equis es la integral, de menos infinito a equis, de efe de te, de te</td><td>La variable de integración es muda: se nombra una vez.</td></tr><tr><td>\(\pr{F}'(x)=\pr{f}(x)\)</td><td>la derivada de efe es efe minúscula</td><td>En los puntos de continuidad de \(\pr{f}\).</td></tr><tr><td>soporte</td><td>el soporte de equis</td><td>Donde la densidad (o la función de probabilidad) es positiva.</td></tr><tr><td>\(\va{X}\sim\Bin(n,p)\)</td><td>equis tiene distribución binomial de parámetros ene y pe</td><td></td></tr><tr><td>\(\va{X}\sim\Po(\pa\lambda)\)</td><td>equis es Poisson de parámetro lambda</td><td></td></tr><tr><td>\(\va{X}\sim\Unif(a,b)\)</td><td>equis es uniforme en el intervalo a, be</td><td></td></tr><tr><td>\(\va{X}\sim\Exp(\pa\lambda)\)</td><td>equis es exponencial de parámetro lambda</td><td>Aclarar si \(\pa\lambda\) es tasa o media.</td></tr><tr><td>\(\va{X}\sim\Norm(\pa\mu,\pa\sigma^2)\)</td><td>equis es normal de media mu y varianza sigma cuadrado</td><td></td></tr><tr><td>\(\va{X}\sim\GammaD(\alpha,\beta)\)</td><td>equis tiene distribución gamma de parámetros alfa y beta</td><td></td></tr><tr><td>\(\Gamma(\alpha)=\int_0^\infty x^{\alpha-1}e^{-x}\,dx\)</td><td>gamma de alfa es la integral, de cero a infinito, de equis a la alfa menos uno por e a la menos equis, de equis</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-2-3-1" data-id="hl-2-3-1" data-titulo="Ejercicio 2.3.1">
+<span class="hd">Ejercicio 2.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\pr{f}(x)=\frac{1}{\pa\sigma\sqrt{2\pi}}\exp\Bigl\{-\frac{(x-\pa\mu)^2}{2\pa\sigma^2}\Bigr\},\quad x\in\R.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Efe de equis es igual a uno sobre sigma por raíz de dos pi, por la exponencial de menos equis menos mu al cuadrado sobre dos sigma cuadrado, para equis real». El paréntesis: es \((x-\pa\mu)^2\), «equis menos mu, todo al cuadrado».</div>
+</div>
+
+<div class="blk ej" id="hl-2-3-2" data-id="hl-2-3-2" data-titulo="Ejercicio 2.3.2">
+<span class="hd">Ejercicio 2.3.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\pr{p}(x)=\binom{n}{x}p^{x}(1-p)^{n-x}\,\ind_{\{0,1,\ldots,n\}}(x).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Pe de equis es igual al combinatorio ene equis, por pe a la equis, por uno menos pe a la ene menos equis, por la indicadora del conjunto cero, uno, hasta ene, evaluada en equis».</div>
+</div>
+
+<div class="blk ej" id="hl-2-3-3" data-id="hl-2-3-3" data-titulo="Ejercicio 2.3.3">
+<span class="hd">Ejercicio 2.3.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «gamma de equis más uno es igual a equis por gamma de equis», y «gamma de un medio es raíz de pi».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-3-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-3-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\Gamma(x+1)=x\,\Gamma(x)\) y \(\Gamma\bigl(\tfrac12\bigr)=\sqrt{\pi}\).</div>
+</div>
+
+<div class="blk ej" id="hl-2-3-4" data-id="hl-2-3-4" data-titulo="Ejercicio 2.3.4">
+<span class="hd">Ejercicio 2.3.4 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «efe de equis es la probabilidad de que equis valga equis», dicho de una densidad continua.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-3-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-3-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> En el caso continuo \(\Ps(\va{X}=x)=0\) para todo \(x\). La densidad no es una probabilidad: \(\pr{f}(x)\,dx\) aproxima la probabilidad de un intervalo chico alrededor de \(x\). Se dice «efe de equis es la densidad de equis en el punto equis».</div>
+</div>
+
+<h2 id="s-h-2-4"><span class="n">2.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-2-4-1" data-id="hl-2-4-1" data-titulo="Ejercicio 2.4.1">
+<span class="hd">Ejercicio 2.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer y explicar: \([\va{X}&lt;x]=\bigcup_{n=1}^{\infty}\bigl[\va{X}\le x-\tfrac1n\bigr]\), y por lo tanto \(\Ps(\va{X}&lt;x)=\lim_{n\to\infty}\pr{F}\bigl(x-\tfrac1n\bigr)=\pr{F}(x^{-})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El evento equis menor estricto que equis minúscula es la unión, para ene desde uno hasta infinito, de los eventos equis menor o igual que equis menos uno sobre ene; por lo tanto la probabilidad de que equis sea menor que equis minúscula es el límite, cuando ene tiende a infinito, de efe de equis menos uno sobre ene, que es el límite por izquierda de efe en equis». La sucesión de eventos es expansiva, y se usa la continuidad de \(\Ps\).</div>
+</div>
+
+<div class="blk ej" id="hl-2-4-2" data-id="hl-2-4-2" data-titulo="Ejercicio 2.4.2">
+<span class="hd">Ejercicio 2.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \(\va{Y}=g(\va{X})\), con \(g\) estrictamente creciente y derivable, tiene densidad \[\pr{f_Y}(y)=\pr{f_X}\bigl(g^{-1}(y)\bigr)\,\Bigl|\frac{d}{dy}g^{-1}(y)\Bigr|.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si ye es ge de equis, con ge estrictamente creciente y derivable, la densidad de ye evaluada en ye minúscula es la densidad de equis evaluada en la inversa de ge en ye, por el valor absoluto de la derivada, respecto de ye, de la inversa de ge en ye». Acá \(g^{-1}\) sí es la función inversa, porque \(g\) es biyectiva sobre su imagen.</div>
+</div>
+
+<div class="blk ej" id="hl-2-4-3" data-id="hl-2-4-3" data-titulo="Ejercicio 2.4.3">
+<span class="hd">Ejercicio 2.4.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la preimagen por equis de la unión, para i en i mayúscula, de los be sub i es la unión de las preimágenes, y la preimagen del complemento es el complemento de la preimagen».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-2-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-2-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\va{X}^{-1}\bigl(\bigcup_{i\in I}\cj{B_i}\bigr)=\bigcup_{i\in I}\va{X}^{-1}(\cj{B_i})\) y \(\va{X}^{-1}(\cj{B}^{c})=\bigl(\va{X}^{-1}(\cj{B})\bigr)^{c}\).</div>
+</div>
+
+<h2 class="capi" id="cap-h-3"><span class="n">3</span>Vectores aleatorios</h2>
+
+<h2 id="s-h-3-1"><span class="n">3.1</span>Vector aleatorio y distribución conjunta</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Vectores)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\va{\tilde X}=(\va{X_1},\ldots,\va{X_k})\)</td><td>el vector aleatorio equis tilde, de componentes equis sub uno hasta equis sub ka</td><td>La virgulilla arriba se lee «tilde».</td></tr><tr><td>\(\va{\tilde X}:\cj{\Omega}\to\R^{k}\)</td><td>equis tilde es una función de omega en erre ka</td><td></td></tr><tr><td>\(\cj{\B^{k}}\), \(\cj{\mathcal{B}(\R^k)}\)</td><td>los borelianos de erre ka</td><td></td></tr><tr><td>\((-\infty,x_1]\times\cdots\times(-\infty,x_k]\)</td><td>el hiperrectángulo de menos infinito a equis sub uno, cruz …, cruz de menos infinito a equis sub ka</td><td>Hugo los llama hiperrectángulos.</td></tr><tr><td>\(\pr{F_{\tilde X}}(\tilde x)=\Ps(\va{X_1}\le x_1,\ldots,\va{X_k}\le x_k)\)</td><td>la función de distribución conjunta de equis tilde evaluada en equis tilde minúscula</td><td>La coma dentro de \(\Ps\) se lee «y»: es una intersección.</td></tr><tr><td>\([\va{X}\le x,\ \va{Y}\le y]\)</td><td>el evento equis menor o igual que equis y ye menor o igual que ye</td><td>\(=[\va{X}\le x]\cap[\va{Y}\le y]\).</td></tr><tr><td>\(\pr{F_{X,Y}}(x,\infty)=\pr{F_X}(x)\)</td><td>efe de equis coma infinito es la marginal de equis</td><td>Abreviatura del límite cuando \(y\to\infty\).</td></tr><tr><td>\(\Delta_{h}\pr{F}\)</td><td>el incremento de efe en el rectángulo</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-3-1-1" data-id="hl-3-1-1" data-titulo="Ejercicio 3.1.1">
+<span class="hd">Ejercicio 3.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\Ps(a_1&lt;\va{X}\le b_1,\ a_2&lt;\va{Y}\le b_2)=\pr{F}(b_1,b_2)-\pr{F}(a_1,b_2)-\pr{F}(b_1,a_2)+\pr{F}(a_1,a_2).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de que equis esté entre a sub uno y be sub uno, e ye entre a sub dos y be sub dos, abiertos a izquierda y cerrados a derecha, es efe de be uno, be dos, menos efe de a uno, be dos, menos efe de be uno, a dos, más efe de a uno, a dos».</div>
+</div>
+
+<div class="blk ej" id="hl-3-1-2" data-id="hl-3-1-2" data-titulo="Ejercicio 3.1.2">
+<span class="hd">Ejercicio 3.1.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\va{\tilde X}^{-1}\bigl((-\infty,x_1]\times(-\infty,x_2]\bigr)=[\va{X_1}\le x_1]\cap[\va{X_2}\le x_2]\in\F.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La preimagen por equis tilde del rectángulo de menos infinito a equis uno cruz de menos infinito a equis dos es la intersección del evento equis sub uno menor o igual que equis uno con el evento equis sub dos menor o igual que equis dos, y pertenece a efe».</div>
+</div>
+
+<div class="blk ej" id="hl-3-1-3" data-id="hl-3-1-3" data-titulo="Ejercicio 3.1.3">
+<span class="hd">Ejercicio 3.1.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «el límite, cuando equis sub uno tiende a menos infinito, de la función de distribución conjunta es cero, para cualquier valor de equis sub dos».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\lim_{x_1\to-\infty}\pr{F_{X_1,X_2}}(x_1,x_2)=0\) para todo \(x_2\in\R\).</div>
+</div>
+
+<h2 id="s-h-3-2"><span class="n">3.2</span>Densidades conjuntas, marginales e independencia</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Conjunta, marginal, independencia)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\pr{p_{X,Y}}(x,y)\)</td><td>la función de probabilidad conjunta de equis e ye en equis, ye</td><td></td></tr><tr><td>\(\pr{f_{X,Y}}(x,y)\)</td><td>la densidad conjunta de equis e ye evaluada en equis, ye</td><td></td></tr><tr><td>\(\pr{f_X}(x)=\int_{-\infty}^{\infty}\pr{f_{X,Y}}(x,y)\,dy\)</td><td>la marginal de equis es la integral de la conjunta respecto de ye</td><td>«Se integra ye».</td></tr><tr><td>\(\displaystyle\iint_{\cj{B}}\pr{f}(x,y)\,dx\,dy\)</td><td>la integral doble sobre be de efe de equis, ye, de equis de ye</td><td></td></tr><tr><td>\(\Ps(\va{\tilde X}\in\cj{B})=\sum_{\tilde x\in\cj{B}}\pr{p}(\tilde x)\)</td><td>la probabilidad de que equis tilde pertenezca a be es la suma, sobre los equis tilde de be, de pe de equis tilde</td><td>Caso discreto.</td></tr><tr><td>\(\va{X}\perp\va{Y}\), \(\va{X}\perp\!\!\!\perp\va{Y}\)</td><td>equis e ye son independientes</td><td></td></tr><tr><td>\(\pr{F_{X,Y}}=\pr{F_X}\pr{F_Y}\)</td><td>la conjunta es el producto de las marginales</td><td>Criterio de independencia.</td></tr><tr><td>\(\va{X_1},\ldots,\va{X_n}\) i.i.d.</td><td>independientes e idénticamente distribuidas</td><td>Se dice entero.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-3-2-1" data-id="hl-3-2-1" data-titulo="Ejercicio 3.2.1">
+<span class="hd">Ejercicio 3.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\va{X}\) e \(\va{Y}\) son independientes si y solo si \(\Ps(\va{X}\in\cj{A},\ \va{Y}\in\cj{B})=\Ps(\va{X}\in\cj{A})\,\Ps(\va{Y}\in\cj{B})\) para todo \(\cj{A},\cj{B}\in\B\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Equis e ye son independientes si y solo si, para todo par de borelianos a y be, la probabilidad de que equis pertenezca a a y ye pertenezca a be es el producto de la probabilidad de que equis pertenezca a a por la probabilidad de que ye pertenezca a be».</div>
+</div>
+
+<div class="blk ej" id="hl-3-2-2" data-id="hl-3-2-2" data-titulo="Ejercicio 3.2.2">
+<span class="hd">Ejercicio 3.2.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\pr{f_{X_1,\ldots,X_n}}(x_1,\ldots,x_n)=\prod_{i=1}^{n}\pr{f}(x_i).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La densidad conjunta de equis sub uno hasta equis sub ene, evaluada en equis sub uno hasta equis sub ene, es la productoria, para i desde uno hasta ene, de efe de equis sub i». Es la densidad conjunta de una muestra aleatoria.</div>
+</div>
+
+<div class="blk ej" id="hl-3-2-3" data-id="hl-3-2-3" data-titulo="Ejercicio 3.2.3">
+<span class="hd">Ejercicio 3.2.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «la marginal de equis es la integral de la conjunta respecto de equis».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Para obtener la marginal de \(\va{X}\) se integra la otra variable: «la marginal de equis es la integral, de menos infinito a infinito, de la densidad conjunta respecto de ye».</div>
+</div>
+
+<div class="blk ej" id="hl-3-2-4" data-id="hl-3-2-4" data-titulo="Ejercicio 3.2.4">
+<span class="hd">Ejercicio 3.2.4 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la probabilidad de que equis sea menor que ye es la integral, de menos infinito a infinito, de la integral, de menos infinito a ye, de la densidad conjunta, de equis, de ye».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-2-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-2-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\Ps(\va{X}&lt;\va{Y})=\displaystyle\int_{-\infty}^{\infty}\int_{-\infty}^{y}\pr{f_{X,Y}}(x,y)\,dx\,dy\).</div>
+</div>
+
+<h2 id="s-h-3-3"><span class="n">3.3</span>Distribución condicionada</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Condicionales)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\pr{p_{Y|X}}(y\mid x)\)</td><td>la función de probabilidad condicional de ye dado equis igual a equis</td><td></td></tr><tr><td>\(\pr{f_{Y|X}}(y\mid x)=\dfrac{\pr{f_{X,Y}}(x,y)}{\pr{f_X}(x)}\)</td><td>la densidad condicional de ye dado equis igual a equis es la conjunta sobre la marginal de equis</td><td>Definida donde \(\pr{f_X}(x)&gt;0\).</td></tr><tr><td>\(\va{Y}\mid\va{X}=x\)</td><td>ye dado equis igual a equis</td><td></td></tr><tr><td>\(\pr{P_{Y|X}}(\cj{B}\mid x)\)</td><td>la probabilidad condicional de que ye pertenezca a be, dado equis igual a equis</td><td></td></tr><tr><td>\(\pr{F_{Y|X}}(y\mid x)\)</td><td>la función de distribución condicional de ye dado equis igual a equis</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-3-3-1" data-id="hl-3-3-1" data-titulo="Ejercicio 3.3.1">
+<span class="hd">Ejercicio 3.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\pr{P_{Y|X}}(\cj{B}\mid x)=\displaystyle\int_{\cj{B}}\pr{f_{Y|X}}(y\mid x)\,dy\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad condicional de que ye pertenezca a be, dado que equis vale equis, es la integral sobre be de la densidad condicional de ye dado equis igual a equis, de ye».</div>
+</div>
+
+<div class="blk ej" id="hl-3-3-2" data-id="hl-3-3-2" data-titulo="Ejercicio 3.3.2">
+<span class="hd">Ejercicio 3.3.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «efe de ye dado equis es la densidad conjunta de equis e ye».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> La condicional es la conjunta dividida por la marginal de la variable que se condiciona: «efe de ye dado equis es la densidad conjunta de equis e ye sobre la densidad marginal de equis».</div>
+</div>
+
+<h2 id="s-h-3-4"><span class="n">3.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-3-4-1" data-id="hl-3-4-1" data-titulo="Ejercicio 3.4.1">
+<span class="hd">Ejercicio 3.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\pr{F_{X_1,X_2}}(x_1,x_2)=\int_{-\infty}^{x_1}\int_{-\infty}^{x_2}\pr{f_{X_1}}(t_1)\,\pr{f_{X_2}}(t_2)\,dt_2\,dt_1=\pr{F_{X_1}}(x_1)\,\pr{F_{X_2}}(x_2).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La distribución conjunta de equis uno y equis dos, en equis uno, equis dos, es la integral, de menos infinito a equis uno, de la integral, de menos infinito a equis dos, de la densidad de equis uno en te uno por la densidad de equis dos en te dos, de te dos de te uno; y eso es el producto de las distribuciones marginales». Es la vuelta del criterio de independencia en el caso continuo.</div>
+</div>
+
+<div class="blk ej" id="hl-3-4-2" data-id="hl-3-4-2" data-titulo="Ejercicio 3.4.2">
+<span class="hd">Ejercicio 3.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\Ps\bigl((\va{X},\va{Y})\in\cj{B}\bigr)=\int_{-\infty}^{\infty}\pr{P_{Y|X}}(\cj{B_x}\mid x)\,\pr{f_X}(x)\,dx,\quad\text{con }\cj{B_x}=\{y : (x,y)\in\cj{B}\}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad de que el par equis, ye pertenezca a be es la integral, de menos infinito a infinito, de la probabilidad condicional de be sub equis dado equis igual a equis, por la densidad de equis, de equis; donde be sub equis es el conjunto de los ye tales que el par equis, ye pertenece a be». \(\cj{B_x}\) es la sección de \(\cj{B}\) en \(x\).</div>
+</div>
+
+<div class="blk ej" id="hl-3-4-3" data-id="hl-3-4-3" data-titulo="Ejercicio 3.4.3">
+<span class="hd">Ejercicio 3.4.3 <i>(Pertenece o contenido)</i>.</span>
+<p>Completar con \(\in\) o \(\subset\): a) \((x,y)\ \square\ \R^2\); b) \((-\infty,1]\times(2,\infty)\ \square\ \cj{\B^{2}}\); c) \([\va{X}\le1,\ \va{Y}&gt;2]\ \square\ \F\); d) \([\va{X}\le1,\ \va{Y}&gt;2]\ \square\ [\va{X}\le1]\); e) \(\cj{B_x}\ \square\ \R\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-3-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-3-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> a) \(\in\): un par es un elemento de \(\R^2\). b) \(\in\): el rectángulo es un boreliano de \(\R^2\). c) \(\in\): es un evento. d) \(\subset\): «el evento equis menor o igual que uno y ye mayor que dos está contenido en el evento equis menor o igual que uno». e) \(\subset\): la sección es un subconjunto de \(\R\).</div>
+</div>
+
+<h2 class="capi" id="cap-h-4"><span class="n">4</span>Distribución de funciones de variables y vectores aleatorios</h2>
+
+<h2 id="s-h-4-1"><span class="n">4.1</span>Cambio de variables y jacobiano</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Transformaciones)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\va{\tilde Y}=g(\va{\tilde X})\)</td><td>ye tilde es ge de equis tilde</td><td></td></tr><tr><td>\(g^{-1}\), \(h=g^{-1}\)</td><td>la inversa de ge</td><td>Solo si \(g\) es biyectiva en el soporte.</td></tr><tr><td>\(J=\dfrac{\partial(x_1,x_2)}{\partial(y_1,y_2)}\)</td><td>el jacobiano de la transformación inversa; jota</td><td></td></tr><tr><td>\(\dfrac{\partial x_1}{\partial y_2}\)</td><td>la derivada parcial de equis uno respecto de ye dos</td><td>«Derivada parcial», no «de equis uno sobre de ye dos».</td></tr><tr><td>\(|J|\)</td><td>el valor absoluto del jacobiano</td><td>No es el determinante: el determinante es \(J\).</td></tr><tr><td>\(\det(\cdot)\)</td><td>el determinante de</td><td></td></tr><tr><td>\(\pr{f_{\tilde Y}}(\tilde y)=\pr{f_{\tilde X}}\bigl(h(\tilde y)\bigr)\,|J|\)</td><td>la densidad de ye tilde es la densidad de equis tilde evaluada en hache de ye tilde, por el valor absoluto del jacobiano</td><td></td></tr><tr><td>variable auxiliar</td><td>se completa la transformación con una variable auxiliar</td><td>Para pasar de una función de dos variables a un cambio de variables de dos en dos.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-4-1-1" data-id="hl-4-1-1" data-titulo="Ejercicio 4.1.1">
+<span class="hd">Ejercicio 4.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[J=\det\begin{pmatrix}\dfrac{\partial x_1}{\partial y_1}&amp;\dfrac{\partial x_1}{\partial y_2}\\[8pt]\dfrac{\partial x_2}{\partial y_1}&amp;\dfrac{\partial x_2}{\partial y_2}\end{pmatrix}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Jota es el determinante de la matriz que tiene en la primera fila la derivada parcial de equis uno respecto de ye uno y la derivada parcial de equis uno respecto de ye dos, y en la segunda fila la derivada parcial de equis dos respecto de ye uno y la derivada parcial de equis dos respecto de ye dos».</div>
+</div>
+
+<div class="blk ej" id="hl-4-1-2" data-id="hl-4-1-2" data-titulo="Ejercicio 4.1.2">
+<span class="hd">Ejercicio 4.1.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «la densidad de ye es la densidad de equis evaluada en ye por el jacobiano».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-4-1-2">Pista 1</button>
+  <button type="button" data-sol="hl-4-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-1-2"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Faltan dos cosas: dónde se evalúa la densidad de \(\va{X}\) y el valor absoluto.</div>
+<div class="sol"><span class="hd">Solución.</span> «La densidad de ye evaluada en ye es la densidad de equis evaluada en la inversa de la transformación en ye, por el valor absoluto del jacobiano». La densidad de \(\va{X}\) se evalúa en \(h(y)=g^{-1}(y)\), no en \(y\).</div>
+</div>
+
+<h2 id="s-h-4-2"><span class="n">4.2</span>Muestra aleatoria y distribuciones en el muestreo</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Muestreo)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\va{X_1},\ldots,\va{X_n}\) m.a. de \(\pr{F}\)</td><td>equis sub uno hasta equis sub ene es una muestra aleatoria de efe</td><td>Variables i.i.d. con distribución \(\pr{F}\).</td></tr><tr><td>\(\es{\bar X}=\dfrac1n\sum_{i=1}^{n}\va{X_i}\)</td><td>equis barra; la media muestral</td><td></td></tr><tr><td>\(\es{\bar X_n}\)</td><td>equis barra sub ene</td><td>Media de las primeras \(n\).</td></tr><tr><td>\(\es{S^2}=\dfrac{1}{n-1}\sum_{i=1}^{n}(\va{X_i}-\es{\bar X})^2\)</td><td>ese cuadrado; la varianza muestral</td><td>Aclarar si divide por \(n\) o por \(n-1\).</td></tr><tr><td>\(\chi^2_n\)</td><td>ji cuadrado con ene grados de libertad</td><td></td></tr><tr><td>\(t_n\)</td><td>te de Student con ene grados de libertad</td><td></td></tr><tr><td>\(F_{m,n}\)</td><td>efe de Snedecor con eme y ene grados de libertad</td><td>No confundir con una función de distribución.</td></tr><tr><td>\(Z\sim\Norm(0,1)\)</td><td>zeta es normal estándar</td><td></td></tr><tr><td>\(\dfrac{(n-1)\es{S^2}}{\pa\sigma^2}\sim\chi^2_{n-1}\)</td><td>ene menos uno por ese cuadrado sobre sigma cuadrado tiene distribución ji cuadrado con ene menos uno grados de libertad</td><td></td></tr><tr><td>\(\es{\bar X}\perp\es{S^2}\)</td><td>equis barra y ese cuadrado son independientes</td><td>En muestras normales.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-4-2-1" data-id="hl-4-2-1" data-titulo="Ejercicio 4.2.1">
+<span class="hd">Ejercicio 4.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: si \(Z\sim\Norm(0,1)\) y \(V\sim\chi^2_n\) son independientes, entonces \(T=\dfrac{Z}{\sqrt{V/n}}\sim t_n\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si zeta es normal estándar y ve es ji cuadrado con ene grados de libertad, independientes, entonces te, igual a zeta sobre la raíz cuadrada de ve sobre ene, tiene distribución te de Student con ene grados de libertad».</div>
+</div>
+
+<div class="blk ej" id="hl-4-2-2" data-id="hl-4-2-2" data-titulo="Ejercicio 4.2.2">
+<span class="hd">Ejercicio 4.2.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\dfrac{\es{\bar X}-\pa\mu}{\es{S}/\sqrt n}\sim t_{n-1}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Equis barra menos mu, sobre ese sobre raíz de ene, tiene distribución te de Student con ene menos uno grados de libertad». Para que no haya ambigüedad: «el cociente entre equis barra menos mu y ese sobre raíz de ene».</div>
+</div>
+
+<div class="blk ej" id="hl-4-2-3" data-id="hl-4-2-3" data-titulo="Ejercicio 4.2.3">
+<span class="hd">Ejercicio 4.2.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «el cociente entre u sobre eme y ve sobre ene, con u ji cuadrado con eme grados, ve ji cuadrado con ene grados, independientes, tiene distribución efe con eme y ene grados de libertad».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\dfrac{U/m}{V/n}\sim F_{m,n}\), con \(U\sim\chi^2_m\) y \(V\sim\chi^2_n\) independientes.</div>
+</div>
+
+<div class="blk ej" id="hl-4-2-4" data-id="hl-4-2-4" data-titulo="Ejercicio 4.2.4">
+<span class="hd">Ejercicio 4.2.4 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\sum_{i=1}^{n}(\va{X_i}-\es{\bar X})^2\) se lee «la sumatoria de equis sub i menos equis barra al cuadrado».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-2-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-2-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Así dicho, se entiende \(\va{X_i}-\es{\bar X}^2\). El cuadrado es del paréntesis: «la sumatoria, para i desde uno hasta ene, de equis sub i menos equis barra, todo al cuadrado» o «de los cuadrados de los desvíos de cada equis sub i respecto de equis barra».</div>
+</div>
+
+<h2 id="s-h-4-3"><span class="n">4.3</span>Estadísticos de orden</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Estadísticos de orden)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\es{X_{(k)}}\)</td><td>equis sub ka entre paréntesis; el ka-ésimo estadístico de orden</td><td>Distinto de \(\va{X_k}\), la ka-ésima observación.</td></tr><tr><td>\(\es{X_{(1)}}=\min_i\va{X_i}\)</td><td>equis sub uno entre paréntesis es el mínimo de la muestra</td><td></td></tr><tr><td>\(\es{X_{(n)}}=\max_i\va{X_i}\)</td><td>el máximo de la muestra</td><td></td></tr><tr><td>\(\es{R}=\es{X_{(n)}}-\es{X_{(1)}}\)</td><td>el rango muestral</td><td></td></tr><tr><td>\(\pr{F_{X_{(n)}}}(x)=\pr{F}(x)^{n}\)</td><td>la distribución del máximo es efe de equis a la ene</td><td></td></tr><tr><td>\(1-\bigl(1-\pr{F}(x)\bigr)^{n}\)</td><td>uno menos, uno menos efe de equis, a la ene</td><td>Distribución del mínimo.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-4-3-1" data-id="hl-4-3-1" data-titulo="Ejercicio 4.3.1">
+<span class="hd">Ejercicio 4.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\pr{F_{X_{(k)}}}(x)=\sum_{i=k}^{n}\binom{n}{i}\pr{F}(x)^{i}\bigl(1-\pr{F}(x)\bigr)^{n-i}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La función de distribución del ka-ésimo estadístico de orden, evaluada en equis, es la sumatoria, para i desde ka hasta ene, del combinatorio ene i, por efe de equis a la i, por uno menos efe de equis, todo a la ene menos i». En palabras: la probabilidad de que al menos \(k\) observaciones sean menores o iguales que \(x\).</div>
+</div>
+
+<div class="blk ej" id="hl-4-3-2" data-id="hl-4-3-2" data-titulo="Ejercicio 4.3.2">
+<span class="hd">Ejercicio 4.3.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\pr{f_{X_{(k)}}}(x)=\frac{n!}{(k-1)!\,(n-k)!}\,\pr{F}(x)^{k-1}\bigl(1-\pr{F}(x)\bigr)^{n-k}\pr{f}(x).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La densidad del ka-ésimo estadístico de orden es ene factorial sobre ka menos uno factorial por ene menos ka factorial, por efe de equis a la ka menos uno, por uno menos efe de equis a la ene menos ka, por efe minúscula de equis». Interpretación: \(k-1\) observaciones por debajo de \(x\), una en \(x\) y \(n-k\) por encima.</div>
+</div>
+
+<div class="blk ej" id="hl-4-3-3" data-id="hl-4-3-3" data-titulo="Ejercicio 4.3.3">
+<span class="hd">Ejercicio 4.3.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «equis sub ka entre paréntesis es la observación número ka de la muestra».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-3-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-3-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Esa es \(\va{X_k}\). \(\es{X_{(k)}}\) es la observación que queda en el lugar \(k\) al ordenar la muestra de menor a mayor: «el ka-ésimo estadístico de orden».</div>
+</div>
+
+<div class="blk ej" id="hl-4-3-4" data-id="hl-4-3-4" data-titulo="Ejercicio 4.3.4">
+<span class="hd">Ejercicio 4.3.4 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «el evento máximo menor o igual que equis es la intersección, para i desde uno hasta ene, de los eventos equis sub i menor o igual que equis», y su consecuencia para la distribución del máximo.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-4-3-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-4-3-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \([\es{X_{(n)}}\le x]=\bigcap_{i=1}^{n}[\va{X_i}\le x]\), y por independencia \(\pr{F_{X_{(n)}}}(x)=\prod_{i=1}^{n}\Ps(\va{X_i}\le x)=\pr{F}(x)^{n}\).</div>
+</div>
+
+<h2 class="capi" id="cap-h-5"><span class="n">5</span>Momentos de variables aleatorias</h2>
+
+<h2 id="s-h-5-1"><span class="n">5.1</span>Esperanza e integral de Stieltjes</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Esperanza)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\E(\va{X})\), \(\E\va{X}\)</td><td>la esperanza de equis; e de equis</td><td>Es un número.</td></tr><tr><td>\(\displaystyle\int_{-\infty}^{\infty}x\,d\pr{F}(x)\)</td><td>la integral de Stieltjes, de menos infinito a infinito, de equis respecto de efe; integral de equis de efe de equis</td><td>«De efe de equis»: se integra respecto de \(\pr{F}\), no de \(x\).</td></tr><tr><td>\(\displaystyle\sum_{x}x\,\pr{p}(x)\)</td><td>la suma, sobre los valores equis, de equis por pe de equis</td><td>Caso discreto.</td></tr><tr><td>\(\E\,g(\va{X})=\int g(x)\,d\pr{F}(x)\)</td><td>la esperanza de ge de equis es la integral de ge de equis respecto de efe</td><td></td></tr><tr><td>\(\E|\va{X}|&lt;\infty\)</td><td>la esperanza del valor absoluto de equis es finita; equis tiene esperanza finita</td><td>Condición para que exista \(\E\va{X}\).</td></tr><tr><td>\(\E(a\va{X}+b\va{Y})=a\E\va{X}+b\E\va{Y}\)</td><td>la esperanza es lineal</td><td></td></tr><tr><td>\(\varphi(\E\va{X})\le\E\,\varphi(\va{X})\)</td><td>fi de la esperanza de equis es menor o igual que la esperanza de fi de equis</td><td>Jensen, con \(\varphi\) convexa.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-5-1-1" data-id="hl-5-1-1" data-titulo="Ejercicio 5.1.1">
+<span class="hd">Ejercicio 5.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\E\va{X}=\displaystyle\int_{0}^{\infty}\bigl(1-\pr{F}(x)\bigr)\,dx-\int_{-\infty}^{0}\pr{F}(x)\,dx\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza de equis es la integral, de cero a infinito, de uno menos efe de equis, de equis, menos la integral, de menos infinito a cero, de efe de equis, de equis».</div>
+</div>
+
+<div class="blk ej" id="hl-5-1-2" data-id="hl-5-1-2" data-titulo="Ejercicio 5.1.2">
+<span class="hd">Ejercicio 5.1.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\int x\,d\pr{F}(x)\) se lee «la integral de equis por de efe por equis».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(d\pr{F}(x)\) no es un producto: indica respecto de qué se integra. «La integral de equis respecto de efe» o «integral de equis, de efe de equis». Si \(\pr{F}\) tiene densidad, \(d\pr{F}(x)=\pr{f}(x)\,dx\) y queda «la integral de equis por efe de equis, de equis».</div>
+</div>
+
+<div class="blk ej" id="hl-5-1-3" data-id="hl-5-1-3" data-titulo="Ejercicio 5.1.3">
+<span class="hd">Ejercicio 5.1.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «la esperanza de equis cuadrado es la esperanza de equis, al cuadrado».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Son dos cosas distintas: \(\E(\va{X}^2)\), «la esperanza de equis cuadrado», y \((\E\va{X})^2\), «el cuadrado de la esperanza de equis». Por Jensen, \((\E\va{X})^2\le\E(\va{X}^2)\); la diferencia es la varianza.</div>
+</div>
+
+<h2 id="s-h-5-2"><span class="n">5.2</span>Varianza, covarianza y funciones generatrices</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Momentos)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\E(\va{X}^{k})\), \(\pa\mu_k'\)</td><td>el momento de orden ka; el momento ka-ésimo respecto del origen</td><td></td></tr><tr><td>\(\E(\va{X}-\pa\mu)^{k}\)</td><td>el momento centrado de orden ka</td><td></td></tr><tr><td>\(\Var(\va{X})=\E(\va{X}-\E\va{X})^2\)</td><td>la varianza de equis</td><td></td></tr><tr><td>\(\pa\sigma_X\)</td><td>el desvío estándar de equis</td><td></td></tr><tr><td>\(\Cov(\va{X},\va{Y})\)</td><td>la covarianza entre equis e ye</td><td></td></tr><tr><td>\(\rho_{X,Y}\)</td><td>el coeficiente de correlación entre equis e ye</td><td></td></tr><tr><td>\(\pr{M_X}(t)=\E(e^{t\va{X}})\)</td><td>la función generadora de momentos de equis evaluada en te</td><td></td></tr><tr><td>\(\pr{M_X}^{(k)}(0)\)</td><td>la derivada ka-ésima de la generadora de momentos evaluada en cero</td><td>Da \(\E\va{X}^k\).</td></tr><tr><td>\(\pr{\varphi_X}(t)=\E(e^{it\va{X}})\)</td><td>la función característica de equis evaluada en te</td><td>\(i\) es la unidad imaginaria: «e a la i te equis».</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-5-2-1" data-id="hl-5-2-1" data-titulo="Ejercicio 5.2.1">
+<span class="hd">Ejercicio 5.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\Cov(a\va{X}+b,\ c\va{Y}+d)=ac\,\Cov(\va{X},\va{Y})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La covarianza entre a equis más be y ce ye más de es igual a a por ce por la covarianza entre equis e ye».</div>
+</div>
+
+<div class="blk ej" id="hl-5-2-2" data-id="hl-5-2-2" data-titulo="Ejercicio 5.2.2">
+<span class="hd">Ejercicio 5.2.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\Var\Bigl(\sum_{i=1}^{n}\va{X_i}\Bigr)=\sum_{i=1}^{n}\Var(\va{X_i})+2\sum_{i&lt;j}\Cov(\va{X_i},\va{X_j}).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La varianza de la suma, para i desde uno hasta ene, de los equis sub i es la suma de las varianzas más dos veces la suma, sobre los pares i menor que jota, de las covarianzas entre equis sub i y equis sub jota».</div>
+</div>
+
+<div class="blk ej" id="hl-5-2-3" data-id="hl-5-2-3" data-titulo="Ejercicio 5.2.3">
+<span class="hd">Ejercicio 5.2.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la función característica de equis evaluada en te es la integral, de menos infinito a infinito, de e a la i te equis, de efe de equis».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\pr{\varphi_X}(t)=\displaystyle\int_{-\infty}^{\infty}e^{itx}\,d\pr{F}(x)\).</div>
+</div>
+
+<div class="blk ej" id="hl-5-2-4" data-id="hl-5-2-4" data-titulo="Ejercicio 5.2.4">
+<span class="hd">Ejercicio 5.2.4 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: si \(\va{X}\sim\Unif(-1,1)\), entonces \(\pr{\varphi_X}(t)=\dfrac{\sen t}{t}\) para \(t\neq0\) y \(\pr{\varphi_X}(0)=1\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-2-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-2-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si equis es uniforme en el intervalo menos uno, uno, su función característica evaluada en te es seno de te sobre te, para te distinto de cero, y vale uno en cero».</div>
+</div>
+
+<h2 id="s-h-5-3"><span class="n">5.3</span>Momentos condicionados</h2>
+
+<p>En esta sección la lectura distingue dos objetos: \(\E(\va{Y}\mid\va{X}=x)\) es un <em>número</em> que depende de \(x\), y \(\E(\va{Y}\mid\va{X})\) es una <em>variable aleatoria</em>, función de \(\va{X}\).</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Condicionados)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\E(\va{Y}\mid\va{X}=x)\)</td><td>la esperanza condicional de ye dado equis igual a equis</td><td>Un número; función de \(x\): \(m(x)\).</td></tr><tr><td>\(\E(\va{Y}\mid\va{X})\)</td><td>la esperanza condicional de ye dado equis</td><td>Una variable aleatoria: \(m(\va{X})\).</td></tr><tr><td>\(\E\bigl[\E(\va{Y}\mid\va{X})\bigr]=\E\va{Y}\)</td><td>la esperanza de la esperanza condicional de ye dado equis es la esperanza de ye</td><td>Esperanza iterada.</td></tr><tr><td>\(\Var(\va{Y}\mid\va{X})\)</td><td>la varianza condicional de ye dado equis</td><td></td></tr><tr><td>\(\Var\va{Y}=\E\Var(\va{Y}\mid\va{X})+\Var\E(\va{Y}\mid\va{X})\)</td><td>la varianza de ye es la esperanza de la varianza condicional más la varianza de la esperanza condicional</td><td></td></tr><tr><td>\(\E_{X}\), \(\E_{Y|X}\)</td><td>la esperanza respecto de la distribución de equis; respecto de la condicional de ye dado equis</td><td>El subíndice dice respecto de qué distribución se integra.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-5-3-1" data-id="hl-5-3-1" data-titulo="Ejercicio 5.3.1">
+<span class="hd">Ejercicio 5.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\E\bigl[\pr{P_{Y|X}}(\cj{B}\mid\va{X})\bigr]=\Ps(\va{Y}\in\cj{B})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza de la probabilidad condicional de que ye pertenezca a be dado equis es la probabilidad de que ye pertenezca a be». Adentro de la esperanza hay una variable aleatoria: la probabilidad condicional evaluada en \(\va{X}\).</div>
+</div>
+
+<div class="blk ej" id="hl-5-3-2" data-id="hl-5-3-2" data-titulo="Ejercicio 5.3.2">
+<span class="hd">Ejercicio 5.3.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «la esperanza de ye dado equis es un número, entonces su esperanza es ella misma».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\E(\va{Y}\mid\va{X})\) es una variable aleatoria (función de \(\va{X}\)), no un número. Su esperanza es \(\E\va{Y}\). El número es \(\E(\va{Y}\mid\va{X}=x)\), para un \(x\) fijo.</div>
+</div>
+
+<div class="blk ej" id="hl-5-3-3" data-id="hl-5-3-3" data-titulo="Ejercicio 5.3.3">
+<span class="hd">Ejercicio 5.3.3 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\E\bigl(\va{Y}-g(\va{X})\bigr)^2=\E\bigl(\va{Y}-\E(\va{Y}\mid\va{X})\bigr)^2+\E\bigl(\E(\va{Y}\mid\va{X})-g(\va{X})\bigr)^2\ \ge\ \E\bigl(\va{Y}-\E(\va{Y}\mid\va{X})\bigr)^2.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-3-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-3-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza de ye menos ge de equis, todo al cuadrado, es igual a la esperanza de ye menos la esperanza condicional de ye dado equis, al cuadrado, más la esperanza de la esperanza condicional de ye dado equis menos ge de equis, al cuadrado; y eso es mayor o igual que la esperanza de ye menos la esperanza condicional, al cuadrado». Conclusión: «la esperanza condicional es el mejor predictor de ye en función de equis, en error cuadrático medio».</div>
+</div>
+
+<h2 id="s-h-5-4"><span class="n">5.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-5-4-1" data-id="hl-5-4-1" data-titulo="Ejercicio 5.4.1">
+<span class="hd">Ejercicio 5.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\E\bigl(\va{Y}^2\mid\va{X}\bigr)\ \ge\ \bigl(\E(\va{Y}\mid\va{X})\bigr)^2\quad\text{casi seguramente}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza condicional de ye cuadrado dado equis es mayor o igual que el cuadrado de la esperanza condicional de ye dado equis, casi seguramente». Es Jensen condicional con \(\varphi(y)=y^2\).</div>
+</div>
+
+<div class="blk ej" id="hl-5-4-2" data-id="hl-5-4-2" data-titulo="Ejercicio 5.4.2">
+<span class="hd">Ejercicio 5.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\E\va{X}=\int_{-\infty}^{\infty}x\,d\pr{F}(x)=\lim_{\substack{a\to-\infty\\ b\to\infty}}\ \lim_{\|\mathcal{P}\|\to0}\ \sum_{i=1}^{n}x_i^{*}\bigl(\pr{F}(x_i)-\pr{F}(x_{i-1})\bigr).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza de equis es la integral de Stieltjes de equis respecto de efe, que es el límite, cuando a tiende a menos infinito y be a infinito, del límite, cuando la norma de la partición tiende a cero, de la suma, para i desde uno hasta ene, de equis sub i estrella por la diferencia entre efe de equis sub i y efe de equis sub i menos uno». \(x_i^*\) es un punto del subintervalo \([x_{i-1},x_i]\) y \(\|\mathcal{P}\|\) es la longitud del subintervalo más largo.</div>
+</div>
+
+<div class="blk ej" id="hl-5-4-3" data-id="hl-5-4-3" data-titulo="Ejercicio 5.4.3">
+<span class="hd">Ejercicio 5.4.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la generadora de momentos de la suma de ene variables independientes es el producto de las generadoras».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-5-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-5-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\pr{M_{\sum_{i=1}^{n}X_i}}(t)=\prod_{i=1}^{n}\pr{M_{X_i}}(t)\), si \(\va{X_1},\ldots,\va{X_n}\) son independientes.</div>
+</div>
+
+<h2 class="capi" id="cap-h-6"><span class="n">6</span>Teoría asintótica</h2>
+
+<h2 id="s-h-6-1"><span class="n">6.1</span>Modos de convergencia</h2>
+
+<p>Cada flecha se lee con su modo: nunca «tiende» a secas. La convergencia casi segura habla de la probabilidad de un conjunto de \(\omega\); la convergencia en probabilidad, de un límite de probabilidades; la convergencia en distribución, de un límite de funciones de distribución.</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Convergencias)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\va{X_n}\ccs\va{X}\)</td><td>equis sub ene converge casi seguramente a equis</td><td>También «casi ciertamente».</td></tr><tr><td>\(\va{X_n}\cp\va{X}\)</td><td>equis sub ene converge en probabilidad a equis</td><td></td></tr><tr><td>\(\va{X_n}\xrightarrow{\;m.c.\;}\va{X}\), \(\xrightarrow{L^2}\)</td><td>converge en media cuadrática</td><td></td></tr><tr><td>\(\va{X_n}\cd\va{X}\)</td><td>equis sub ene converge en distribución a equis</td><td>En rigor convergen las distribuciones.</td></tr><tr><td>\(\va{X_n}\cd\Norm(0,1)\)</td><td>converge en distribución a una normal estándar</td><td></td></tr><tr><td>\(\va{X_n}\cd\delta(c)\)</td><td>converge en distribución a la degenerada en ce</td><td></td></tr><tr><td>\(\operatorname{plim}\va{X_n}=c\)</td><td>el límite en probabilidad de equis sub ene es ce</td><td></td></tr><tr><td>\(\Ps\bigl(|\va{X_n}-\va{X}|&gt;\varepsilon\bigr)\to0\)</td><td>la probabilidad de que equis sub ene se aleje de equis más que épsilon tiende a cero</td><td></td></tr><tr><td>punto de continuidad</td><td>para todo equis punto de continuidad de efe</td><td>La convergencia en distribución solo se pide ahí.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-6-1-1" data-id="hl-6-1-1" data-titulo="Ejercicio 6.1.1">
+<span class="hd">Ejercicio 6.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\va{X_n}\ccs\va{X}\) si \(\Ps\bigl(\{\omega : \lim_{n\to\infty}\va{X_n}(\omega)=\va{X}(\omega)\}\bigr)=1\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Equis sub ene converge casi seguramente a equis si la probabilidad del conjunto de los omega tales que el límite, cuando ene tiende a infinito, de equis sub ene de omega es igual a equis de omega, es uno».</div>
+</div>
+
+<div class="blk ej" id="hl-6-1-2" data-id="hl-6-1-2" data-titulo="Ejercicio 6.1.2">
+<span class="hd">Ejercicio 6.1.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\va{X_n}\cp\va{X}\) si \(\lim_{n\to\infty}\Ps\bigl(|\va{X_n}-\va{X}|&gt;\varepsilon\bigr)=0\) para todo \(\varepsilon&gt;0\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Equis sub ene converge en probabilidad a equis si, para todo épsilon mayor que cero, el límite, cuando ene tiende a infinito, de la probabilidad de que el valor absoluto de equis sub ene menos equis sea mayor que épsilon, es cero».</div>
+</div>
+
+<div class="blk ej" id="hl-6-1-3" data-id="hl-6-1-3" data-titulo="Ejercicio 6.1.3">
+<span class="hd">Ejercicio 6.1.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: para \(\va{X_n}\cp\va{X}\) se lee «equis sub ene tiende a equis».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Falta el modo. «Equis sub ene converge en probabilidad a equis». «Tiende» a secas sugiere convergencia puntual de números.</div>
+</div>
+
+<div class="blk ej" id="hl-6-1-4" data-id="hl-6-1-4" data-titulo="Ejercicio 6.1.4">
+<span class="hd">Ejercicio 6.1.4 <i>(Leer en voz alta)</i>.</span>
+<p>Leer la cadena de implicaciones: \(\ccs\ \Rightarrow\ \cp\ \Rightarrow\ \cd\), y \(\xrightarrow{\;m.c.\;}\ \Rightarrow\ \cp\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-1-4">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-1-4"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La convergencia casi segura implica la convergencia en probabilidad, que implica la convergencia en distribución; y la convergencia en media cuadrática implica la convergencia en probabilidad». Las recíprocas no valen en general; sí vale \(\cd c\Rightarrow\cp c\) cuando el límite es una constante.</div>
+</div>
+
+<h2 id="s-h-6-2"><span class="n">6.2</span>Desigualdades, leyes de grandes números y teorema central</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Teoremas límite)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\Ps(\va{X}\ge a)\le\dfrac{\E\va{X}}{a}\)</td><td>la probabilidad de que equis sea mayor o igual que a es menor o igual que la esperanza de equis sobre a</td><td>Markov, con \(\va{X}\ge0\) y \(a&gt;0\).</td></tr><tr><td>\(\Ps\bigl(|\va{X}-\pa\mu|\ge\varepsilon\bigr)\le\dfrac{\pa\sigma^2}{\varepsilon^2}\)</td><td>la probabilidad de que equis se aleje de mu en épsilon o más es menor o igual que sigma cuadrado sobre épsilon cuadrado</td><td>Chebyshev.</td></tr><tr><td>LDGN</td><td>ley débil de los grandes números</td><td>\(\es{\bar X_n}\cp\pa\mu\).</td></tr><tr><td>LFGN</td><td>ley fuerte de los grandes números</td><td>\(\es{\bar X_n}\ccs\pa\mu\).</td></tr><tr><td>TCL</td><td>teorema central del límite</td><td>Se dice entero.</td></tr><tr><td>\(\dfrac{\sqrt n(\es{\bar X_n}-\pa\mu)}{\pa\sigma}\) \(\cd\Norm(0,1)\)</td><td>raíz de ene por equis barra sub ene menos mu, sobre sigma, converge en distribución a una normal estándar</td><td></td></tr><tr><td>\(\es{\bar X_n}\overset{a}{\sim}\Norm\bigl(\pa\mu,\tfrac{\pa\sigma^2}{n}\bigr)\)</td><td>equis barra sub ene tiene distribución aproximadamente normal de media mu y varianza sigma cuadrado sobre ene</td><td>La \(a\) arriba: «asintóticamente».</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-6-2-1" data-id="hl-6-2-1" data-titulo="Ejercicio 6.2.1">
+<span class="hd">Ejercicio 6.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer el teorema central del límite: si \(\va{X_1},\va{X_2},\ldots\) son i.i.d. con \(\E\va{X_1}=\pa\mu\) y \(\Var\va{X_1}=\pa\sigma^2\in(0,\infty)\), entonces \[\frac{\sum_{i=1}^{n}\va{X_i}-n\pa\mu}{\pa\sigma\sqrt n}\cd\Norm(0,1).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si equis sub uno, equis sub dos, etcétera son independientes e idénticamente distribuidas, con esperanza mu y varianza sigma cuadrado positiva y finita, entonces la suma, para i desde uno hasta ene, de los equis sub i, menos ene mu, todo sobre sigma por raíz de ene, converge en distribución a una normal estándar».</div>
+</div>
+
+<div class="blk ej" id="hl-6-2-2" data-id="hl-6-2-2" data-titulo="Ejercicio 6.2.2">
+<span class="hd">Ejercicio 6.2.2 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la probabilidad de que el valor absoluto de equis barra sub ene menos mu sea mayor o igual que épsilon es menor o igual que sigma cuadrado sobre ene épsilon cuadrado, que tiende a cero».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\Ps\bigl(|\es{\bar X_n}-\pa\mu|\ge\varepsilon\bigr)\le\dfrac{\pa\sigma^2}{n\varepsilon^2}\xrightarrow[n\to\infty]{}0\). Es la prueba de la ley débil con Chebyshev.</div>
+</div>
+
+<div class="blk ej" id="hl-6-2-3" data-id="hl-6-2-3" data-titulo="Ejercicio 6.2.3">
+<span class="hd">Ejercicio 6.2.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «por el teorema central del límite, equis barra converge en distribución a una normal de media mu y varianza sigma cuadrado sobre ene».</p>
+<div class="tools">
+  <button type="button" data-hint="hl-6-2-3">Pista 1</button>
+  <button type="button" data-sol="hl-6-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-2-3"> Hecho</label>
+</div>
+<div class="hint"><span class="hd">Pista 1.</span> Un límite cuando \(n\to\infty\) no puede depender de \(n\).</div>
+<div class="sol"><span class="hd">Solución.</span> El límite no puede depender de \(n\); además \(\es{\bar X_n}\cp\pa\mu\), así que su límite en distribución es degenerado. Lo correcto: «raíz de ene por equis barra menos mu converge en distribución a una normal de media cero y varianza sigma cuadrado», o «equis barra tiene distribución aproximadamente normal de media mu y varianza sigma cuadrado sobre ene, para ene grande».</div>
+</div>
+
+<h2 id="s-h-6-3"><span class="n">6.3</span>Slutsky, método delta y funciones continuas</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Resultados de paso al límite)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(g(\va{X_n})\cp g(c)\)</td><td>ge de equis sub ene converge en probabilidad a ge de ce</td><td>Con \(g\) continua en \(c\).</td></tr><tr><td>\(\va{X_n}+\va{Y_n}\cd\va{X}+c\)</td><td>la suma converge en distribución a equis más ce</td><td>Slutsky, con \(\va{X_n}\cd\va{X}\) e \(\va{Y_n}\cp c\).</td></tr><tr><td>\(\va{Y_n}\va{X_n}\cd c\va{X}\)</td><td>el producto converge en distribución a ce por equis</td><td></td></tr><tr><td>\(\sqrt n\bigl(g(\va{T_n})-g(\pa\theta)\bigr)\) \(\cd\Norm\bigl(0,\pa\sigma^2g'(\pa\theta)^2\bigr)\)</td><td>raíz de ene por ge de te sub ene menos ge de tita converge en distribución a una normal de media cero y varianza sigma cuadrado por ge prima de tita al cuadrado</td><td>Método delta.</td></tr><tr><td>\(g'(\pa\theta)\)</td><td>ge prima de tita; la derivada de ge evaluada en tita</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-6-3-1" data-id="hl-6-3-1" data-titulo="Ejercicio 6.3.1">
+<span class="hd">Ejercicio 6.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: si \(\sqrt n(\va{T_n}-\pa\theta)\cd\Norm(0,\pa\sigma^2)\) y \(g\) es derivable en \(\pa\theta\) con \(g'(\pa\theta)\neq0\), entonces \(\sqrt n\bigl(g(\va{T_n})-g(\pa\theta)\bigr)\cd\Norm\bigl(0,\pa\sigma^2[g'(\pa\theta)]^2\bigr)\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si raíz de ene por te sub ene menos tita converge en distribución a una normal de media cero y varianza sigma cuadrado, y ge es derivable en tita con derivada distinta de cero, entonces raíz de ene por ge de te sub ene menos ge de tita converge en distribución a una normal de media cero y varianza sigma cuadrado por el cuadrado de ge prima de tita».</div>
+</div>
+
+<div class="blk ej" id="hl-6-3-2" data-id="hl-6-3-2" data-titulo="Ejercicio 6.3.2">
+<span class="hd">Ejercicio 6.3.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\frac{\sqrt n(\es{\bar X_n}-\pa\mu)}{\es{S_n}}=\frac{\pa\sigma}{\es{S_n}}\cdot\frac{\sqrt n(\es{\bar X_n}-\pa\mu)}{\pa\sigma}\cd1\cdot Z\sim\Norm(0,1).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Raíz de ene por equis barra sub ene menos mu, sobre ese sub ene, es igual a sigma sobre ese sub ene por raíz de ene por equis barra sub ene menos mu sobre sigma; el primer factor converge en probabilidad a uno y el segundo en distribución a una normal estándar, así que por Slutsky el producto converge en distribución a una normal estándar».</div>
+</div>
+
+<h2 id="s-h-6-4"><span class="n">6.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-6-4-1" data-id="hl-6-4-1" data-titulo="Ejercicio 6.4.1">
+<span class="hd">Ejercicio 6.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \(\va{X_n}\cd\delta(c)\iff\va{X_n}\cp c\), y en la prueba: \[\Ps(|\va{X_n}-c|&gt;\varepsilon)\le\pr{F_n}(c-\varepsilon)+1-\pr{F_n}(c+\varepsilon)\to0+1-1=0.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Equis sub ene converge en distribución a la degenerada en ce si y solo si converge en probabilidad a ce». Y la cuenta: «la probabilidad de que equis sub ene se aleje de ce más que épsilon es menor o igual que efe sub ene de ce menos épsilon más uno menos efe sub ene de ce más épsilon, que tiende a cero más uno menos uno, o sea a cero», porque \(c-\varepsilon\) y \(c+\varepsilon\) son puntos de continuidad de la distribución degenerada.</div>
+</div>
+
+<div class="blk ej" id="hl-6-4-2" data-id="hl-6-4-2" data-titulo="Ejercicio 6.4.2">
+<span class="hd">Ejercicio 6.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\lim_{n\to\infty}\pr{\varphi_{\bar X_n}}(t)=\lim_{n\to\infty}\Bigl[\pr{\varphi_X}\Bigl(\dfrac tn\Bigr)\Bigr]^{n}=\lim_{n\to\infty}\Bigl[1+\dfrac{i\pa\mu t}{n}+o\Bigl(\dfrac1n\Bigr)\Bigr]^{n}=e^{i\pa\mu t}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El límite de la función característica de equis barra sub ene en te es el límite de la función característica de equis en te sobre ene, todo a la ene, que es el límite de uno más i mu te sobre ene más un o chiquita de uno sobre ene, todo a la ene, que es e a la i mu te». \(o(1/n)\) se lee «o chiquita de uno sobre ene»: algo que, dividido por \(1/n\), tiende a cero. \(e^{i\pa\mu t}\) es la característica de la degenerada en \(\pa\mu\): es la ley débil sin varianza finita.</div>
+</div>
+
+<div class="blk ej" id="hl-6-4-3" data-id="hl-6-4-3" data-titulo="Ejercicio 6.4.3">
+<span class="hd">Ejercicio 6.4.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «ene por uno menos el máximo converge en distribución a una exponencial de parámetro uno», para una muestra uniforme en cero uno.</p>
+<div class="tools">
+  <button type="button" data-sol="hl-6-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-6-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(n\bigl(1-\es{X_{(n)}}\bigr)\cd\Exp(1)\), con \(\va{X_i}\sim\Unif(0,1)\).</div>
+</div>
+
+<h2 class="capi" id="cap-h-7"><span class="n">7</span>Estimación puntual</h2>
+
+<h2 id="s-h-7-1"><span class="n">7.1</span>Estimadores, sesgo y error cuadrático medio</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Estimación)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\{\pr{f}(x;\pa\theta) : \pa\theta\in\cj{\Theta}\}\)</td><td>la familia de densidades efe de equis, punto y coma tita, con tita en el espacio paramétrico</td><td>El punto y coma separa la variable del parámetro.</td></tr><tr><td>\(\pa{\theta}\in\cj{\Theta}\)</td><td>tita pertenece a tita mayúscula; tita pertenece al espacio paramétrico</td><td></td></tr><tr><td>\(\pa{q(\pa\theta)}\)</td><td>cu de tita; la función del parámetro a estimar</td><td></td></tr><tr><td>\(\es{\hat\theta}\), \(\es{\hat\theta_n}\)</td><td>tita sombrero; tita sombrero sub ene</td><td>El sombrero indica estimador.</td></tr><tr><td>\(\es{\tilde\theta}\)</td><td>tita tilde</td><td>Otro estimador.</td></tr><tr><td>\(\es{T}=t(\va{X_1},\ldots,\va{X_n})\)</td><td>te es un estadístico: una función de la muestra que no depende de tita</td><td></td></tr><tr><td>\(\E_{\pa\theta}\es{T}\)</td><td>la esperanza de te bajo tita; cuando el verdadero valor del parámetro es tita</td><td>El subíndice indica con qué distribución se calcula.</td></tr><tr><td>\(\E_{\pa\theta}\es{T}=\pa{q(\pa\theta)}\ \forall\pa\theta\)</td><td>te es insesgado para cu de tita</td><td>Para todo \(\pa\theta\), no para uno.</td></tr><tr><td>\(b(\pa\theta)=\E_{\pa\theta}\es{T}-\pa{q(\pa\theta)}\)</td><td>el sesgo de te</td><td></td></tr><tr><td>\(\ECM_{\pa\theta}(\es{T})=\E_{\pa\theta}\bigl(\es{T}-\pa{q(\pa\theta)}\bigr)^2\)</td><td>el error cuadrático medio de te</td><td></td></tr><tr><td>IMVU</td><td>insesgado de mínima varianza uniformemente</td><td>«Uniformemente»: para todo \(\pa\theta\).</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-7-1-1" data-id="hl-7-1-1" data-titulo="Ejercicio 7.1.1">
+<span class="hd">Ejercicio 7.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\ECM_{\pa\theta}(\es{T})=\Var_{\pa\theta}(\es{T})+\bigl(b(\pa\theta)\bigr)^2\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El error cuadrático medio de te bajo tita es la varianza de te bajo tita más el sesgo al cuadrado».</div>
+</div>
+
+<div class="blk ej" id="hl-7-1-2" data-id="hl-7-1-2" data-titulo="Ejercicio 7.1.2">
+<span class="hd">Ejercicio 7.1.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «te es insesgado porque la esperanza de te es tita para tita igual a dos».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Insesgado exige \(\E_{\pa\theta}\es{T}=\pa\theta\) <em>para todo</em> \(\pa\theta\in\cj{\Theta}\). Se lee «te es insesgado para tita si, para todo tita del espacio paramétrico, la esperanza de te bajo tita es tita».</div>
+</div>
+
+<div class="blk ej" id="hl-7-1-3" data-id="hl-7-1-3" data-titulo="Ejercicio 7.1.3">
+<span class="hd">Ejercicio 7.1.3 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\pr{f}(x;\pa\theta)=\pa\theta e^{-\pa\theta x}\,\ind_{(0,\infty)}(x)\), \(\pa\theta&gt;0\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Efe de equis punto y coma tita es igual a tita por e a la menos tita equis, por la indicadora del intervalo abierto de cero a infinito evaluada en equis, con tita positivo».</div>
+</div>
+
+<h2 id="s-h-7-2"><span class="n">7.2</span>Suficiencia, completitud y teoremas</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Suficiencia y completitud)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\Ps_{\pa\theta}(\va{\tilde X}=\tilde x\mid\es{T}=t)\)</td><td>la probabilidad bajo tita de que la muestra valga equis tilde, dado que te vale te</td><td>Si no depende de \(\pa\theta\), \(\es{T}\) es suficiente.</td></tr><tr><td>\(\pr{f}(\tilde x;\pa\theta)=g\bigl(t(\tilde x);\pa\theta\bigr)\,h(\tilde x)\)</td><td>la conjunta factoriza en ge de te de equis tilde y tita, por hache de equis tilde</td><td>Neyman–Fisher.</td></tr><tr><td>\(\E_{\pa\theta}\,u(\es{T})=0\ \forall\pa\theta\Rightarrow\Ps_{\pa\theta}\bigl(u(\es{T})=0\bigr)=1\ \forall\pa\theta\)</td><td>te es completo</td><td></td></tr><tr><td>\(\E(\es{U}\mid\es{T})\)</td><td>la esperanza condicional de u dado te</td><td>Rao–Blackwell: mejora a \(\es{U}\).</td></tr><tr><td>\(\es{T^{*}}\)</td><td>te estrella</td><td></td></tr><tr><td>suficiente minimal</td><td>estadístico suficiente minimal</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-7-2-1" data-id="hl-7-2-1" data-titulo="Ejercicio 7.2.1">
+<span class="hd">Ejercicio 7.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer Rao–Blackwell: si \(\es{T}\) es suficiente y \(\es{U}\) es insesgado para \(\pa{q(\pa\theta)}\), entonces \(\es{U^*}=\E(\es{U}\mid\es{T})\) es insesgado y \(\Var_{\pa\theta}(\es{U^*})\le\Var_{\pa\theta}(\es{U})\) para todo \(\pa\theta\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Si te es suficiente y u es insesgado para cu de tita, entonces u estrella, la esperanza condicional de u dado te, es insesgado, y su varianza es menor o igual que la de u para todo tita». La suficiencia hace que \(\es{U^*}\) no dependa de \(\pa\theta\) y sea un estadístico.</div>
+</div>
+
+<div class="blk ej" id="hl-7-2-2" data-id="hl-7-2-2" data-titulo="Ejercicio 7.2.2">
+<span class="hd">Ejercicio 7.2.2 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \[\pr{f}(\tilde x;\pa\theta)=\prod_{i=1}^{n}\dfrac{e^{-\pa\theta}\pa\theta^{x_i}}{x_i!}=e^{-n\pa\theta}\pa\theta^{\sum x_i}\cdot\dfrac{1}{\prod_{i=1}^{n}x_i!}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La conjunta es la productoria, para i desde uno hasta ene, de e a la menos tita por tita a la equis sub i sobre equis sub i factorial; y eso es e a la menos ene tita por tita a la suma de los equis sub i, por uno sobre la productoria de los equis sub i factorial». El primer factor depende de la muestra solo a través de \(\sum x_i\): la suma es suficiente.</div>
+</div>
+
+<div class="blk ej" id="hl-7-2-3" data-id="hl-7-2-3" data-titulo="Ejercicio 7.2.3">
+<span class="hd">Ejercicio 7.2.3 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «te es completo si la esperanza de u de te es cero».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> Faltan los dos «para todo» y la conclusión: «te es completo si, para toda función u, que la esperanza bajo tita de u de te sea cero para todo tita implica que u de te es cero con probabilidad uno, para todo tita».</div>
+</div>
+
+<h2 id="s-h-7-3"><span class="n">7.3</span>Consistencia, clase CAN y familia exponencial</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Propiedades asintóticas y familia exponencial)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(\es{\delta_n}\cp\pa{q(\pa\theta)}\ \forall\pa\theta\)</td><td>delta sub ene es consistente para cu de tita</td><td></td></tr><tr><td>CAN</td><td>consistente y asintóticamente normal</td><td>Se dice entero.</td></tr><tr><td>\(\pa\sigma^2_\delta(\pa\theta)\)</td><td>la varianza asintótica de delta</td><td></td></tr><tr><td>\(\pr{f}(x;\pa\theta)=\exp\bigl\{c(\pa\theta)T(x)+d(\pa\theta)+S(x)\bigr\}\ind_{A}(x)\)</td><td>la densidad pertenece a la clase exponencial</td><td></td></tr><tr><td>CER</td><td>clase exponencial regular</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-7-3-1" data-id="hl-7-3-1" data-titulo="Ejercicio 7.3.1">
+<span class="hd">Ejercicio 7.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\sqrt n\bigl(\es{\delta_n}-\pa{q(\pa\theta)}\bigr)\cd\Norm\bigl(0,\pa\sigma^2_\delta(\pa\theta)\bigr)\) con \(\pa\sigma^2_\delta(\pa\theta)&gt;0\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Raíz de ene por delta sub ene menos cu de tita converge en distribución a una normal de media cero y varianza sigma cuadrado sub delta de tita, que es positiva». Junto con la consistencia, define la clase CAN.</div>
+</div>
+
+<div class="blk ej" id="hl-7-3-2" data-id="hl-7-3-2" data-titulo="Ejercicio 7.3.2">
+<span class="hd">Ejercicio 7.3.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\pr{f}(\tilde x;\pa\theta)=\exp\Bigl\{c(\pa\theta)\sum_{i=1}^{n}T(x_i)+n\,d(\pa\theta)+\sum_{i=1}^{n}S(x_i)\Bigr\}\prod_{i=1}^{n}\ind_{A}(x_i).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-3-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-3-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La densidad conjunta de la muestra es la exponencial de ce de tita por la suma, para i desde uno hasta ene, de te de equis sub i, más ene por de de tita, más la suma de ese de equis sub i; todo por la productoria de las indicadoras de a evaluadas en cada equis sub i». Por factorización, \(\sum_{i=1}^{n}T(\va{X_i})\) es suficiente.</div>
+</div>
+
+<h2 id="s-h-7-4"><span class="n">7.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-7-4-1" data-id="hl-7-4-1" data-titulo="Ejercicio 7.4.1">
+<span class="hd">Ejercicio 7.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\E_{\pa\theta}\bigl(\es{U}-\pa{q(\pa\theta)}\bigr)^2=\E_{\pa\theta}\bigl(\es{U}-\es{U^*}\bigr)^2+\E_{\pa\theta}\bigl(\es{U^*}-\pa{q(\pa\theta)}\bigr)^2\ \ge\ \E_{\pa\theta}\bigl(\es{U^*}-\pa{q(\pa\theta)}\bigr)^2.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «El error cuadrático medio de u es igual a la esperanza bajo tita de u menos u estrella al cuadrado, más el error cuadrático medio de u estrella; por lo tanto el error cuadrático medio de u es mayor o igual que el de u estrella». El término cruzado se anula condicionando en \(\es{T}\).</div>
+</div>
+
+<div class="blk ej" id="hl-7-4-2" data-id="hl-7-4-2" data-titulo="Ejercicio 7.4.2">
+<span class="hd">Ejercicio 7.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\Ps_{\pa\theta}\bigl(\va{X_1}=x_1,\ldots,\va{X_n}=x_n\mid\es{T}=t\bigr)=\dfrac{\Ps_{\pa\theta}\bigl(\va{X_1}=x_1,\ldots,\va{X_n}=x_n\bigr)}{\Ps_{\pa\theta}(\es{T}=t)}\,\ind_{\{t(\tilde x)=t\}}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La probabilidad bajo tita de que la muestra tome los valores equis sub uno hasta equis sub ene, dado que te vale te, es la probabilidad bajo tita de esos valores sobre la probabilidad bajo tita de que te valga te, por la indicadora de que te de equis tilde sea igual a te». Si \(t(\tilde x)\neq t\) la condicional es cero; si es igual, el evento \([\va{\tilde X}=\tilde x]\) está contenido en \([\es{T}=t]\) y la intersección es el primero.</div>
+</div>
+
+<div class="blk ej" id="hl-7-4-3" data-id="hl-7-4-3" data-titulo="Ejercicio 7.4.3">
+<span class="hd">Ejercicio 7.4.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «cu de tita es igual a uno más tita, todo por e a la menos tita, que es la probabilidad bajo tita de que equis sea menor o igual que uno», para \(\va{X}\sim\Po(\pa\theta)\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-7-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-7-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\pa{q(\pa\theta)}=(1+\pa\theta)e^{-\pa\theta}=\Ps_{\pa\theta}(\va{X}\le1)\). Es la función del parámetro que se estima en el final de diciembre de 2023.</div>
+</div>
+
+<h2 class="capi" id="cap-h-8"><span class="n">8</span>Métodos de estimación</h2>
+
+<h2 id="s-h-8-1"><span class="n">8.1</span>Verosimilitud y estimador máximo verosímil</h2>
+
+<p>La verosimilitud es la misma fórmula que la densidad conjunta, leída al revés: la muestra queda fija y lo que varía es el parámetro. La lectura tiene que dejar claro cuál es la variable.</p>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Verosimilitud)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(L(\pa\theta;\tilde x)=\prod_{i=1}^{n}\pr{f}(x_i;\pa\theta)\)</td><td>la verosimilitud de tita dada la muestra equis tilde</td><td>Función de \(\pa\theta\).</td></tr><tr><td>\(\ell(\pa\theta)=\ln L(\pa\theta;\tilde x)\)</td><td>la log-verosimilitud; ele de tita</td><td></td></tr><tr><td>\(\ell'(\pa\theta)=\dfrac{\partial}{\partial\pa\theta}\ln L\)</td><td>la función score; la derivada de la log-verosimilitud respecto de tita</td><td></td></tr><tr><td>\(\es{\hat\theta}_{MV}\), \(\es{\hat\theta}_{EMV}\)</td><td>el estimador máximo verosímil de tita; tita sombrero máximo verosímil</td><td></td></tr><tr><td>\(\es{\hat\theta}=\argmax_{\pa\theta\in\cj\Theta}L(\pa\theta;\tilde x)\)</td><td>tita sombrero es el arg max, sobre tita en el espacio paramétrico, de la verosimilitud</td><td>«El valor de tita que maximiza».</td></tr><tr><td>\(\ell'(\es{\hat\theta})=0\)</td><td>la ecuación de verosimilitud; el score se anula en tita sombrero</td><td></td></tr><tr><td>\(\ell''(\pa\theta)&lt;0\)</td><td>la derivada segunda de la log-verosimilitud es negativa</td><td>Condición de máximo.</td></tr><tr><td>invarianza</td><td>el estimador máximo verosímil de ge de tita es ge de tita sombrero</td><td>\(\widehat{g(\theta)}=g(\es{\hat\theta})\): «ge de tita, sombrero».</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-8-1-1" data-id="hl-8-1-1" data-titulo="Ejercicio 8.1.1">
+<span class="hd">Ejercicio 8.1.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\ell(\pa\theta)=n\ln\pa\theta-\pa\theta\sum_{i=1}^{n}x_i\), \(\ell'(\pa\theta)=\dfrac{n}{\pa\theta}-\sum_{i=1}^{n}x_i=0\iff\pa\theta=\dfrac{1}{\bar x}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-1-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-1-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La log-verosimilitud es ene por logaritmo de tita menos tita por la suma de los equis sub i; su derivada es ene sobre tita menos la suma de los equis sub i, y se anula si y solo si tita es uno sobre equis barra». Es el caso exponencial.</div>
+</div>
+
+<div class="blk ej" id="hl-8-1-2" data-id="hl-8-1-2" data-titulo="Ejercicio 8.1.2">
+<span class="hd">Ejercicio 8.1.2 <i>(Corregir la lectura)</i>.</span>
+<p>Corregir: «la verosimilitud es la probabilidad de tita dada la muestra».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-1-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-1-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(\pa\theta\) no es aleatorio y la verosimilitud no es una probabilidad sobre \(\pa\theta\) (no integra uno en \(\pa\theta\)). Se dice «la verosimilitud de tita dada la muestra»: la densidad conjunta de la muestra observada, vista como función de \(\pa\theta\).</div>
+</div>
+
+<div class="blk ej" id="hl-8-1-3" data-id="hl-8-1-3" data-titulo="Ejercicio 8.1.3">
+<span class="hd">Ejercicio 8.1.3 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: para \(\va{X_i}\sim\Unif(0,\pa\theta)\), \(L(\pa\theta;\tilde x)=\pa\theta^{-n}\,\ind_{[x_{(n)},\infty)}(\pa\theta)\), y \(\es{\hat\theta}=\es{X_{(n)}}\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-1-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-1-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Para una muestra uniforme en cero tita, la verosimilitud es tita a la menos ene por la indicadora del intervalo de equis sub ene entre paréntesis a infinito, cerrado en equis sub ene entre paréntesis, evaluada en tita; el estimador máximo verosímil es el máximo de la muestra». La indicadora ahora es función de \(\pa\theta\): la verosimilitud es cero si \(\pa\theta\) es menor que la observación más grande.</div>
+</div>
+
+<h2 id="s-h-8-2"><span class="n">8.2</span>Información de Fisher, Cramér–Rao y distribución asintótica</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Información y cotas)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(I(\pa\theta)=\E_{\pa\theta}\bigl[\ell'(\va{X};\pa\theta)^2\bigr]\)</td><td>la información de Fisher por unidad de muestra</td><td></td></tr><tr><td>\(I(\pa\theta)=-\E_{\pa\theta}\,\ell''(\va{X};\pa\theta)\)</td><td>menos la esperanza de la derivada segunda de la log-densidad</td><td>Bajo regularidad.</td></tr><tr><td>\(I_n(\pa\theta)=nI(\pa\theta)\)</td><td>la información de la muestra</td><td></td></tr><tr><td>\(\Var_{\pa\theta}(\es{T})\ge\dfrac{[q'(\pa\theta)]^2}{nI(\pa\theta)}\)</td><td>la varianza de te es mayor o igual que cu prima de tita al cuadrado sobre ene por la información</td><td>Cota de Cramér–Rao.</td></tr><tr><td>eficiente</td><td>te alcanza la cota de Cramér–Rao</td><td></td></tr><tr><td>\(\sqrt n(\es{\hat\theta_n}-\pa\theta)\cd\Norm\bigl(0,1/I(\pa\theta)\bigr)\)</td><td>el estimador máximo verosímil es asintóticamente normal con varianza inversa de la información</td><td></td></tr><tr><td>(A1)–(A4), (R1)–(R5)</td><td>supuestos de regularidad</td><td>Se nombran por su contenido, no por el número.</td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-8-2-1" data-id="hl-8-2-1" data-titulo="Ejercicio 8.2.1">
+<span class="hd">Ejercicio 8.2.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\E_{\pa\theta}\,\ell'(\va{X};\pa\theta)=0\) y \(\Var_{\pa\theta}\,\ell'(\va{X};\pa\theta)=I(\pa\theta)&gt;0\) para todo \(\pa\theta\in\cj\Theta\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-2-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-2-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La esperanza bajo tita del score es cero, y su varianza bajo tita es la información de Fisher, que es positiva, para todo tita del espacio paramétrico».</div>
+</div>
+
+<div class="blk ej" id="hl-8-2-2" data-id="hl-8-2-2" data-titulo="Ejercicio 8.2.2">
+<span class="hd">Ejercicio 8.2.2 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «la información de Fisher es menos la esperanza bajo tita de la derivada segunda, respecto de tita, del logaritmo de efe de equis punto y coma tita».</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-2-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-2-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \(I(\pa\theta)=-\E_{\pa\theta}\Bigl[\dfrac{\partial^2}{\partial\pa\theta^2}\ln\pr{f}(\va{X};\pa\theta)\Bigr]\).</div>
+</div>
+
+<div class="blk ej" id="hl-8-2-3" data-id="hl-8-2-3" data-titulo="Ejercicio 8.2.3">
+<span class="hd">Ejercicio 8.2.3 <i>(Lectura difícil)</i>.</span>
+<p>Leer la idea de la prueba de normalidad asintótica: \[0=\ell_n'(\es{\hat\theta_n})=\ell_n'(\pa\theta)+(\es{\hat\theta_n}-\pa\theta)\,\ell_n''(\pa\theta^{*}),\qquad \sqrt n(\es{\hat\theta_n}-\pa\theta)=\frac{\frac{1}{\sqrt n}\ell_n'(\pa\theta)}{-\frac1n\ell_n''(\pa\theta^{*})}.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-2-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-2-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Cero es el score de la muestra evaluado en tita sombrero, que por el teorema del valor medio es el score en tita más tita sombrero menos tita por la derivada segunda en un tita estrella intermedio. Despejando, raíz de ene por tita sombrero menos tita es el cociente entre uno sobre raíz de ene por el score en tita, y menos uno sobre ene por la derivada segunda en tita estrella». El numerador converge en distribución a \(\Norm(0,I(\pa\theta))\) por el teorema central; el denominador, en probabilidad a \(I(\pa\theta)\); por Slutsky, el cociente converge a \(\Norm(0,1/I(\pa\theta))\).</div>
+</div>
+
+<h2 id="s-h-8-3"><span class="n">8.3</span>Método de los momentos</h2>
+
+<p class="glt"><span class="sc">Glosario</span> <i>(Momentos muestrales)</i></p>
+<div class="scroll"><table class="tb0 gl"><thead><tr><th>Escritura</th><th>Lectura</th><th>Observación</th></tr></thead><tbody><tr><td>\(m_k=\dfrac1n\sum_{i=1}^{n}\va{X_i}^{k}\)</td><td>el momento muestral de orden ka</td><td></td></tr><tr><td>\(\pa\mu_k(\pa\theta)=\E_{\pa\theta}\va{X}^{k}\)</td><td>el momento poblacional de orden ka</td><td>Depende de \(\pa\theta\).</td></tr><tr><td>\(\es{\hat\theta}_M\)</td><td>tita sombrero de momentos; el estimador de los momentos</td><td></td></tr></tbody></table></div>
+
+<div class="blk ej" id="hl-8-3-1" data-id="hl-8-3-1" data-titulo="Ejercicio 8.3.1">
+<span class="hd">Ejercicio 8.3.1 <i>(Leer en voz alta)</i>.</span>
+<p>Leer: \(\es{\hat\theta}_M\) es la solución de \(\pa\mu_k(\pa\theta)=m_k\), \(k=1,\ldots,p\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-3-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-3-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Tita sombrero de momentos es la solución del sistema que iguala, para ka desde uno hasta pe, el momento poblacional de orden ka, que depende de tita, con el momento muestral de orden ka».</div>
+</div>
+
+<h2 id="s-h-8-4"><span class="n">8.4</span>Lecturas difíciles</h2>
+
+<div class="blk ej" id="hl-8-4-1" data-id="hl-8-4-1" data-titulo="Ejercicio 8.4.1">
+<span class="hd">Ejercicio 8.4.1 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\bigl[q'(\pa\theta)\bigr]^2=\Bigl[\Cov_{\pa\theta}\bigl(\es{T},\ell_n'(\pa\theta)\bigr)\Bigr]^2\le\Var_{\pa\theta}(\es{T})\,\Var_{\pa\theta}\bigl(\ell_n'(\pa\theta)\bigr)=\Var_{\pa\theta}(\es{T})\,nI(\pa\theta).\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-4-1">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-4-1"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «Cu prima de tita al cuadrado es el cuadrado de la covarianza bajo tita entre te y el score de la muestra; por Cauchy–Schwarz, eso es menor o igual que la varianza de te por la varianza del score, que es la varianza de te por ene por la información de Fisher». Despejando sale la cota de Cramér–Rao.</div>
+</div>
+
+<div class="blk ej" id="hl-8-4-2" data-id="hl-8-4-2" data-titulo="Ejercicio 8.4.2">
+<span class="hd">Ejercicio 8.4.2 <i>(Lectura difícil)</i>.</span>
+<p>Leer: \[\frac{\partial}{\partial\pa\theta}\int t(\tilde x)\,\prod_{i=1}^{n}\pr{f}(x_i;\pa\theta)\,d\tilde x=\int t(\tilde x)\,\frac{\partial}{\partial\pa\theta}\prod_{i=1}^{n}\pr{f}(x_i;\pa\theta)\,d\tilde x.\]</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-4-2">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-4-2"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> «La derivada, respecto de tita, de la integral de te de equis tilde por la productoria de las densidades, de equis tilde, es igual a la integral de te de equis tilde por la derivada respecto de tita de la productoria, de equis tilde». Es el supuesto de regularidad que permite derivar bajo el signo integral; falla, por ejemplo, en la uniforme en \((0,\pa\theta)\), porque el soporte depende de \(\pa\theta\).</div>
+</div>
+
+<div class="blk ej" id="hl-8-4-3" data-id="hl-8-4-3" data-titulo="Ejercicio 8.4.3">
+<span class="hd">Ejercicio 8.4.3 <i>(Dictado)</i>.</span>
+<p>Escribir en símbolos: «raíz de ene por tita sombrero sub ene menos tita converge en distribución a una normal de media cero y varianza uno sobre la información de Fisher», y su consecuencia para \(g(\es{\hat\theta_n})\).</p>
+<div class="tools">
+  <button type="button" data-sol="hl-8-4-3">Solución</button>
+  <label class="done"><input type="checkbox" data-done="hl-8-4-3"> Hecho</label>
+</div>
+<div class="sol"><span class="hd">Solución.</span> \[\sqrt n(\es{\hat\theta_n}-\pa\theta)\cd\Norm\bigl(0,1/I(\pa\theta)\bigr)\] y, por el método delta, \[\sqrt n\bigl(g(\es{\hat\theta_n})-g(\pa\theta)\bigr)\cd\Norm\bigl(0,[g'(\pa\theta)]^2/I(\pa\theta)\bigr).\]</div>
+</div>
+</section>
 </main>
 <div id="fly"></div><div id="toast" aria-live="polite"></div>
 <div id="pfoot"><span id="pleft"></span><span id="pnum"></span></div><div id="ribbon"></div>
@@ -6806,7 +8498,7 @@ $$("[data-sol]").forEach(b=>b.addEventListener("click",()=>{
     s.classList.toggle("on");b.textContent=s.classList.contains("on")?"Ocultar solución":"Solución"}));
 
 // 5: hecho y progreso (se guarda en este dispositivo)
-const BN=b=>b==0?"Capítulo 0":b==9?"Guía de prácticos":"Unidad "+b;const KEY="est3-cuadernillo-hecho";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(_){}
+const BN=b=>b==0?"Capítulo 0":b==9?"Guía de prácticos":b==10?"Cómo se lee":"Unidad "+b;const KEY="est3-cuadernillo-hecho";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(_){}
 const boxes=$$("[data-done]");
 const prog=(anim)=>{const n=boxes.filter(b=>b.checked).length;window.__ach&&setTimeout(window.__ach,0);$("#ptxt").textContent=Math.round(100*n/boxes.length)+" %";$("#pfill").style.width=(100*n/boxes.length)+'%';
   boxes.forEach(b=>{const o=$(`[data-ok="${b.dataset.done}"]`);if(o)o.closest('li')?.classList.toggle('dn',b.checked)});
@@ -6817,7 +8509,7 @@ const SVG='<svg class="ck" viewBox="0 0 20 20" aria-hidden="true"><circle class=
 boxes.forEach(b=>{const l=b.closest(".done");[...l.childNodes].forEach(n=>{if(n.nodeType===3&&n.data.trim()){const sp=document.createElement("span");sp.className="lbl";sp.textContent=n.data.trim();n.replaceWith(sp)}});b.insertAdjacentHTML("afterend",SVG);
   b.checked=!!st[b.dataset.done];l.classList.toggle("on",b.checked);
   b.addEventListener("change",()=>{st[b.dataset.done]=b.checked;l.classList.toggle("on",b.checked);l.classList.remove("pop");if(b.checked){void l.offsetWidth;l.classList.add("pop");navigator.vibrate?.(8)}
-    try{localStorage.setItem(KEY,JSON.stringify(st))}catch(_){}prog();if(b.checked){const sec=b.closest(".book"),bb=[...sec.querySelectorAll("[data-done]")];if(bb.every(x=>x.checked))setTimeout(()=>say(sec.dataset.b==0?"Capítulo terminado":sec.dataset.b==9?"Guía terminada":`Unidad ${sec.dataset.b} terminada`,`${bb.length} de ${bb.length} ejercicios`),450)}})});requestAnimationFrame(()=>requestAnimationFrame(prog));
+    try{localStorage.setItem(KEY,JSON.stringify(st))}catch(_){}prog();if(b.checked){const sec=b.closest(".book"),bb=[...sec.querySelectorAll("[data-done]")];if(bb.every(x=>x.checked))setTimeout(()=>say(sec.dataset.b==0?"Capítulo terminado":sec.dataset.b==9?"Guía terminada":sec.dataset.b==10?"Libro terminado":`Unidad ${sec.dataset.b} terminada`,`${bb.length} de ${bb.length} ejercicios`),450)}})});requestAnimationFrame(()=>requestAnimationFrame(prog));
 
 // 10: biblioteca, seguir leyendo, objetivo diario
 const RK="est3-cuadernillo-lectura",FK="est3-cuadernillo-letra",TK="est3-cuadernillo-tiempo",GK="est3-cuadernillo-objetivo";
@@ -6830,7 +8522,7 @@ const openBook=(n,id,from)=>{const sec=$(`.book[data-b="${n}"]`);if(!sec)return;
   const cv=from?.querySelector(".cv");
   if(!cv||matchMedia("(prefers-reduced-motion:reduce)").matches){go();return}
   flyOpen(cv,go)};
-const closeBook=()=>{const n=curB;try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}const before=$$(".bk .bp i").map(i=>i.style.width);
+const closeBook=()=>{const n=curB;try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}try{const p=curPos();if(p)localStorage.setItem(RK,JSON.stringify({b:n,id:p.id}))}catch(_){}const before=$$(".bk .bp i").map(i=>i.style.width);
   document.body.classList.remove("reading");curB=null;$$(".book").forEach(x=>x.classList.remove("cur"));hide();back.classList.remove("on");
   const k=$(`.bk[data-b="${n}"]`);scrollTo(0,0);
   const cv=k?.querySelector(".cv");
@@ -7367,6 +9059,10 @@ $("#libbtn").addEventListener("pointerdown",()=>{const m=$("main");m.animate([{o
 
 }
 </script>
+
+
+
+
 
 
 
