@@ -424,7 +424,20 @@ ul.it{list-style:none;margin:.3em 0 .6em;padding-left:1.2em}ul.it li{margin:0 0 
 /*rev20*/details.aux{margin:1.1em 0}details.aux>summary{list-style:none;cursor:pointer;display:inline-block;font-variant:small-caps;letter-spacing:.02em;font-size:.95rem;text-decoration:underline;text-decoration-thickness:.5px;text-underline-offset:3px;padding:6px 0;min-height:36px;-webkit-tap-highlight-color:transparent}details.aux>summary::-webkit-details-marker{display:none}details.aux>summary::before{content:none}details.aux>summary .cnt{font-variant:normal;color:#7a7a7a}details.aux .auxin{overflow:hidden;padding-left:1em;border-left:.5px solid #bbb;margin-top:.4em}details.aux[open]{animation:none}.blk.xa{margin:1.1em 0}.blk.xa .hd{font-variant:small-caps}.blk.xa .hd i{font-variant:normal}html[class*="t-"] details.aux .auxin{border-color:currentColor}
 /*rev21*/h2.capi{font-variant:small-caps;font-size:1.6rem;border-bottom:none;margin-top:2.6em}h2.capi .n{font-variant:normal}.glt{margin:1.2em 0 .3em}.glt .sc{font-variant:small-caps}.tb0.gl td:first-child{white-space:nowrap}.tb0.gl td{font-size:.86rem}@media(max-width:520px){.tb0.gl td:first-child{white-space:normal}}
 </style>
-</head>
+<style id="anim-u1">
+.anm{margin:1.1em 0}.anm>p{margin:.25em 0}
+.anm-st{display:none;margin:.5em 0 .2em}.anm.on .anm-st{display:block;break-inside:avoid}
+.anm-svg{display:block;width:100%;max-width:540px;height:auto;margin:.3em auto 0;overflow:visible;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;touch-action:pan-y}
+.anm-svg text{pointer-events:none;font-family:"CMU Serif",serif;font-size:13px;fill:currentColor;font-kerning:normal}
+.anm-svg *{transition:opacity .55s cubic-bezier(.65,0,.35,1),fill .55s cubic-bezier(.65,0,.35,1),stroke .55s cubic-bezier(.65,0,.35,1),transform .7s cubic-bezier(.65,0,.35,1),stroke-dashoffset .9s cubic-bezier(.65,0,.35,1),r .6s cubic-bezier(.65,0,.35,1)}
+.anm-svg.q *,.anm-svg .anm-nt{transition:none!important}
+.anm-svg .anm-gy{transform-box:fill-box;transform-origin:50% 100%}
+.anm-drag{cursor:grab;touch-action:none}.anm-tap{cursor:pointer}
+.anm-cap{min-height:3.4em;margin:.6em 0 0;text-align:justify;hyphens:auto}
+.anm-ctl{gap:1.1em!important;flex-wrap:nowrap!important}.anm-ctl button:disabled{opacity:.35;cursor:default}
+.anm-k{font-size:.85rem;color:#7a7a7a;margin-left:auto;font-variant:normal}
+@media (prefers-reduced-motion:reduce){.anm-svg *{transition:none!important}}
+</style></head>
 <body>
 <div class="bar"><div class="bi">
   <button class="tb ib" id="libbtn" type="button" aria-label="Volver a la biblioteca"><svg viewBox="0 0 12 20" width="10" height="17"><path d="M10 2 2 10l8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -541,6 +554,21 @@ ul.it{list-style:none;margin:.3em 0 .6em;padding-left:1.2em}ul.it li{margin:0 0 
 <ul class="it"><li><span class="lb">(F1)</span> \(\cj{\Omega}\in\F\);</li><li><span class="lb">(F2)</span> si \(\cj{A}\in\F\), entonces \(\cj{A}^c\in\F\);</li><li><span class="lb">(F3)</span> si \(\cj{A_n}\in\F\) para \(n=1,2,\ldots\), entonces \(\bigcup_{n=1}^{\infty}\cj{A_n}\in\F\).</li></ul>
 Si en (F3) solo se pide la unión de dos conjuntos, la clase se llama <em>álgebra</em>. Toda \(\sigma\)-álgebra es un álgebra.</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
+<div class="anm" data-anim="venn" id="an-venn">
+<span class="hd">Animación <i>(Operaciones con conjuntos)</i>.</span>
+<p>Complemento, unión, intersección y diferencia dentro de una \(\sigma\)-álgebra.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="alg" id="an-alg">
+<span class="hd">Animación <i>(Álgebra y \(\sigma\)-álgebra)</i>.</span>
+<p>Una clase cerrada por uniones finitas puede no serlo por uniones numerables.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <details class="aux"><summary>Demostraciones auxiliares <span class="cnt" data-n="6">(6)</span></summary><div class="auxin">
 <div class="blk xa" id="ax-1-1-a" data-id="ax-1-1-a" data-titulo="Auxiliar 1.1.a">
@@ -632,6 +660,75 @@ Si en (F3) solo se pide la unión de dos conjuntos, la clase se llama <em>álgeb
 \[\B=\cj{\sigma\bigl(\{(-\infty,x] : x\in\R\}\bigr)},\]
 y sus elementos se llaman <em>borelianos</em>.</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="11">(11)</span></summary><div class="auxin">
+<div class="anm" data-anim="sA" id="an-sA">
+<span class="hd">Animación <i>(\(\sigma(\cj{A})\) paso a paso)</i>.</span>
+<p>Construcción de \(\sigma(\cj{A})\) cerrando la clase \(\{\cj{A}\}\) por complementos y uniones.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="sAB" id="an-sAB">
+<span class="hd">Animación <i>(Átomos de \(\sigma(\cj{A},\cj{B})\))</i>.</span>
+<p>Los cuatro átomos que determinan \(\cj{A}\) y \(\cj{B}\), y los 16 eventos de \(\sigma(\cj{A},\cj{B})\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="part" id="an-part">
+<span class="hd">Animación <i>(Partición que se refina)</i>.</span>
+<p>Cada generador nuevo parte en dos a los átomos anteriores.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="hasse" id="an-hasse">
+<span class="hd">Animación <i>(Retícula de inclusión)</i>.</span>
+<p>Los 16 eventos de \(\sigma(\cj{A},\cj{B})\) ordenados por inclusión.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="nest" id="an-nest">
+<span class="hd">Animación <i>(\(\sigma\)-álgebras anidadas)</i>.</span>
+<p>\(\{\varnothing,\cj{\Omega}\}\subset\sigma(\cj{A})\subset\sigma(\cj{A},\cj{B})\subset\cj{\mathcal{P}(\Omega)}\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="inter" id="an-inter">
+<span class="hd">Animación <i>(Intersección de \(\sigma\)-álgebras)</i>.</span>
+<p>\(\sigma(\mathcal{C})\) como intersección de todas las \(\sigma\)-álgebras que contienen a \(\mathcal{C}\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="union" id="an-union">
+<span class="hd">Animación <i>(Unión que no es \(\sigma\)-álgebra)</i>.</span>
+<p>La unión de dos \(\sigma\)-álgebras no tiene por qué ser una \(\sigma\)-álgebra.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="card" id="an-card">
+<span class="hd">Animación <i>(Cantidad de eventos)</i>.</span>
+<p>Átomos y eventos de la \(\sigma\)-álgebra generada según la cantidad de generadores.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="preim" id="an-preim">
+<span class="hd">Animación <i>(Imagen inversa)</i>.</span>
+<p>Preimagen de un boreliano por una variable aleatoria y \(\sigma(\va{X})\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="sX" id="an-sX">
+<span class="hd">Animación <i>(\(\sigma(\va{X})\) para \(\va{X}\) discreta)</i>.</span>
+<p>Los átomos \(\{\va{X}=x_i\}\) de una variable discreta generan \(\sigma(\va{X})\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="borel" id="an-borel">
+<span class="hd">Animación <i>(Borelianos de la recta)</i>.</span>
+<p>Intervalos, puntos y abiertos a partir de las semirrectas \((-\infty,x]\).</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <div class="blk" id="her-demorgan" data-titulo="Herramienta 1.1.3">
 <span class="hd">Herramienta 1.1.3 <i>(Leyes de De Morgan)</i>.</span>
@@ -840,6 +937,21 @@ y \(\bigcup\cj{F_n}\in\F\) por (F3) aplicado a \(\F\). Luego la unión está en
 <ul class="it"><li><span class="lb">(A1)</span> \(\Ps(\cj{A})\ge 0\) para todo \(\cj{A}\in\F\);</li><li><span class="lb">(A2)</span> \(\Ps(\cj{\Omega})=1\);</li><li><span class="lb">(A3\('\))</span> si \(\cj{A_1},\cj{A_2},\ldots\in\F\) son disjuntos dos a dos, entonces \(\Ps\bigl(\bigcup_{i=1}^{\infty}\cj{A_i}\bigr)=\sum_{i=1}^{\infty}\Ps(\cj{A_i})\) (\(\sigma\)-aditividad).</li></ul>
 Si en lugar de (A3\('\)) solo se pide la aditividad para uniones finitas (A3), \(\Ps\) se llama <em>probabilidad finitamente aditiva</em>. La terna \((\cj{\Omega},\F,\Ps)\) es un <em>espacio de probabilidad</em>.</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
+<div class="anm" data-anim="area" id="an-area">
+<span class="hd">Animación <i>(Probabilidad como área)</i>.</span>
+<p>La probabilidad como área y la probabilidad condicional como proporción.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="dice" id="an-dice">
+<span class="hd">Animación <i>(Frecuencia relativa)</i>.</span>
+<p>Frecuencia relativa de un evento en muchas tiradas de un dado.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <details class="aux"><summary>Demostraciones auxiliares <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
 <div class="blk xa" id="ax-1-2-a" data-id="ax-1-2-a" data-titulo="Auxiliar 1.2.a">
@@ -881,6 +993,15 @@ Entonces los \(\cj{B_n}\) son disjuntos dos a dos, \(\cj{B_n}\subset\cj{A_n}\), 
 <p>Si \(i&lt;n\), entonces \(\cj{B_i}\subset\cj{A_i}\) y \(\cj{B_n}\) no tiene puntos de \(\cj{A_i}\), de modo que \(\cj{B_i}\cap\cj{B_n}=\varnothing\). Para la igualdad de uniones, la inclusión \(\subset\) sale de \(\cj{B_i}\subset\cj{A_i}\). Si \(\omega\in\bigcup_{i\le n}\cj{A_i}\), sea \(k\) el menor índice con \(\omega\in\cj{A_k}\); entonces \(\omega\in\cj{B_k}\).</p>
 <span class="qed">□</span>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="1">(1)</span></summary><div class="auxin">
+<div class="anm" data-anim="ie" id="an-ie">
+<span class="hd">Animación <i>(Inclusión-exclusión)</i>.</span>
+<p>Inclusión-exclusión para tres eventos, contando capas de pintura.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <details class="aux"><summary>Demostraciones auxiliares <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
 <div class="blk xa" id="ax-1-2-c" data-id="ax-1-2-c" data-titulo="Auxiliar 1.2.c">
@@ -1018,6 +1139,21 @@ donde la desigualdad vale término a término (si la serie de la derecha diverge
 <span class="hd">Definición 1.3.1 <i>(Sucesiones monótonas de conjuntos)</i>.</span>
 <p>Se escribe \(\cj{A_n}\downarrow\cj{A}\) si \(\cj{A_n}\supset\cj{A_{n+1}}\) para todo \(n\) y \(\bigcap_{n\ge1}\cj{A_n}=\cj{A}\); en particular, \(\cj{A_n}\downarrow\varnothing\) si la intersección es vacía. Se escribe \(\cj{A_n}\uparrow\cj{A}\) si \(\cj{A_n}\subset\cj{A_{n+1}}\) para todo \(n\) y \(\bigcup_{n\ge1}\cj{A_n}=\cj{A}\).</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
+<div class="anm" data-anim="mono" id="an-mono">
+<span class="hd">Animación <i>(Sucesiones monótonas)</i>.</span>
+<p>Sucesiones crecientes y decrecientes de eventos y continuidad de la probabilidad.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="lims" id="an-lims">
+<span class="hd">Animación <i>(Límite superior e inferior)</i>.</span>
+<p>Límite superior e inferior de una sucesión de eventos.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <div class="blk" id="def-axioma4" data-titulo="Definición 1.3.2">
 <span class="hd">Definición 1.3.2 <i>(Continuidad en el vacío, axioma 4)</i>.</span>
@@ -1200,6 +1336,15 @@ Por los <a class="ref" href="#ax-1-3-d">auxiliares 1.3.d</a> <a class="ref" hre
 \[\Ps(\cj{A}\mid\cj{B})=\frac{\Ps(\cj{A}\cap\cj{B})}{\Ps(\cj{B})},\qquad \cj{A}\in\F .\]
 Si \(\Ps(\cj{B})=0\) se conviene \(\Ps(\cj{A}\mid\cj{B})=\Ps(\cj{A})\). Con esa convención, \(\Ps(\cj{A}\cap\cj{B})=\Ps(\cj{B})\,\Ps(\cj{A}\mid\cj{B})\) vale siempre.</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="1">(1)</span></summary><div class="auxin">
+<div class="anm" data-anim="tree" id="an-tree">
+<span class="hd">Animación <i>(Árbol de probabilidades)</i>.</span>
+<p>Árbol de dos etapas y regla del producto.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <div class="blk" id="teo-total" data-titulo="Teorema 1.4.2">
 <span class="hd">Teorema 1.4.2 <i>(Probabilidad total y Bayes)</i>.</span>
@@ -1209,6 +1354,21 @@ Si \(\Ps(\cj{B})=0\) se conviene \(\Ps(\cj{A}\mid\cj{B})=\Ps(\cj{A})\). Con esa 
   \Ps(\cj{A_i}\mid\cj{B})=\frac{\Ps(\cj{A_i})\,\Ps(\cj{B}\mid\cj{A_i})}{\sum_j\Ps(\cj{A_j})\,\Ps(\cj{B}\mid\cj{A_j})}\quad(\Ps(\cj{B})&gt;0).
   \end{gathered}\]</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="2">(2)</span></summary><div class="auxin">
+<div class="anm" data-anim="total" id="an-total">
+<span class="hd">Animación <i>(Probabilidad total)</i>.</span>
+<p>Un evento repartido entre los elementos de una partición.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+<div class="anm" data-anim="bayes" id="an-bayes">
+<span class="hd">Animación <i>(Bayes)</i>.</span>
+<p>La fórmula de Bayes como reordenamiento del árbol.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <details class="aux"><summary>Demostraciones auxiliares <span class="cnt" data-n="6">(6)</span></summary><div class="auxin">
 <div class="blk xa" id="ax-1-4-a" data-id="ax-1-4-a" data-titulo="Auxiliar 1.4.a">
@@ -1376,6 +1536,15 @@ que es la fórmula para \(n\) (con la convención de que el primer factor es \(
 \[\Ps(\cj{A_{i_1}}\cap\cdots\cap\cj{A_{i_m}})=\Ps(\cj{A_{i_1}})\cdots\Ps(\cj{A_{i_m}})\]
 para todo \(1\le i_1&lt;\cdots&lt;i_m\le n\) y todo \(m=2,\ldots,n\).</p>
 </div>
+<details class="aux anmx"><summary>Animaciones <span class="cnt" data-n="1">(1)</span></summary><div class="auxin">
+<div class="anm" data-anim="indep" id="an-indep">
+<span class="hd">Animación <i>(Independencia y eventos disjuntos)</i>.</span>
+<p>Independencia y disjuntez son cosas distintas.</p>
+<div class="tools"><button type="button" data-a="v">Ver animado</button></div>
+<div class="anm-st"><p class="anm-cap"></p><div class="tools anm-ctl"><button type="button" data-a="p">Anterior</button><button type="button" data-a="r">Reproducir</button><button type="button" data-a="n">Siguiente</button><span class="anm-k"></span></div></div>
+</div>
+</div></details>
+
 
 <details class="aux"><summary>Demostraciones auxiliares <span class="cnt" data-n="5">(5)</span></summary><div class="auxin">
 <div class="blk xa" id="ax-1-5-a" data-id="ax-1-5-a" data-titulo="Auxiliar 1.5.a">
@@ -8790,7 +8959,7 @@ convergen en distribución. En caso afirmativo, halle la distribución límite.<
 const M={"\\va":"\\htmlClass{va}{#1}","\\pa":"\\htmlClass{pa}{#1}","\\es":"\\htmlClass{es}{#1}","\\pr":"\\htmlClass{pr}{#1}","\\op":"\\htmlClass{op}{#1}","\\cj":"\\htmlClass{cj}{#1}",
 "\\Xu":"\\va{X_1}","\\T":"\\pa{\\theta}","\\Th":"\\cj{\\Theta}","\\E":"\\op{\\mathrm{E}}","\\Ps":"\\pr{P}","\\dl":"\\es{\\delta}","\\Var":"\\op{\\operatorname{Var}}","\\Cov":"\\op{\\operatorname{Cov}}","\\ind":"\\mathbf{1}","\\R":"\\mathbb{R}","\\N":"\\mathbb{N}","\\F":"\\cj{\\mathcal{F}}","\\B":"\\cj{\\mathcal{B}}","\\cp":"\\op{\\xrightarrow{\\;P\\;}}","\\cd":"\\op{\\xrightarrow{\\;d\\;}}","\\ccs":"\\op{\\xrightarrow{\\;\\mathrm{c.s.}\\;}}","\\Po":"\\operatorname{Po}","\\Ber":"\\operatorname{Ber}","\\Bin":"\\operatorname{Bin}","\\Unif":"\\operatorname{U}","\\Exp":"\\operatorname{Exp}","\\GammaD":"\\operatorname{Gamma}","\\Norm":"\\operatorname{N}","\\ECM":"\\operatorname{ECM}","\\sen":"\\operatorname{sen}","\\Bet":"\\operatorname{Beta}","\\argmax":"\\operatorname*{arg\\,max}"};
 const opts={delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],macros:M,trust:c=>c.command==="\\htmlClass",strict:false,throwOnError:false};
-try{renderMathInElement(document.body,opts)}catch(_){}
+window.__KO=opts;try{renderMathInElement(document.body,opts)}catch(_){}
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const pop=$("#pop"),popc=$("#popc"),back=$("#back");
@@ -9421,5 +9590,408 @@ $$("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{const blk=docu
   const o=b.textContent;b.textContent=ok?"Copiado":"No se pudo copiar";setTimeout(()=>b.textContent=o,1400)}));
 document.addEventListener("click",e=>{const g=e.target.closest("[data-go],a.ref");if(!g)return;const id=g.dataset.go||(g.getAttribute("href")||"").replace("#","");const t=id&&document.getElementById(id);const d=t&&t.closest("details.aux");if(d&&!d.open){d.open=true;re()}},true);
 })();</script>
+<script id="anim-u1">/*anim-u1*/
+(()=>{
+const NS="http://www.w3.org/2000/svg",R=String.raw;
+const RM=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+const eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+let UID=0;
+const SP={fill:1,stroke:1,opacity:1};
+const el=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a){const v=a[k];if(v==null)continue;if(k==="text")e.textContent=v;else if(SP[k])e.style[k]=v;else if(k==="tf")e.style.transform=v;else if(k==="cls")e.setAttribute("class",v);else e.setAttribute(k,v)}if(p)p.appendChild(e);return e};
+const op=(e,v)=>{if(!e)return;if(Array.isArray(e))e.forEach(x=>op(x,v));else e.style.opacity=v};
+const C={va:"var(--va)",pa:"var(--pa)",es:"var(--es)",pr:"var(--pr)",op:"var(--op)",cj:"var(--cj)",fg:"currentColor",gr:"#8a8a8a"};
+const AT=[C.va,C.pa,C.es,C.pr,C.cj,C.op,"#7f8a6a","#6a7f86"];
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const fmt=(x,d=2)=>x.toFixed(d).replace(".",",");const tf=x=>x.toFixed(2).replace(".","{,}");
+const isIt=ch=>/[A-Za-zα-ωϵ]/.test(ch);
+/* etiqueta matemática en SVG: A^c, A_n, A_{12}; letras latinas y griegas minúsculas en cursiva */
+const lab=(p,x,y,s,o={})=>{const fs0=o.fs||13;const t=el("text",{x,y,"text-anchor":o.a||"middle",cls:o.cls},p);
+  if(o.c)t.style.fill=o.c;if(o.fs)t.style.fontSize=fs0+"px";
+  let i=0,pend=0;const sp=(str,it,sz,dy)=>{const ts=el("tspan",{},t);ts.textContent=str;if(it)ts.style.fontStyle="italic";if(sz)ts.style.fontSize=sz+"px";if(dy)ts.setAttribute("dy",dy+"px");return ts};
+  while(i<s.length){const ch=s[i];
+    if(ch==="^"||ch==="_"){i++;let tok;if(s[i]==="{"){const j=s.indexOf("}",i);tok=s.slice(i+1,j);i=j+1}else{tok=s[i];i++}
+      const dy=(ch==="^"?-.42:.28)*fs0;sp(tok,!o.rm&&isIt(tok[0]),fs0*.7,dy+pend);pend=-dy;continue}
+    let j=i;const it=!o.rm&&isIt(ch);while(j<s.length&&s[j]!=="^"&&s[j]!=="_"&&(!o.rm&&isIt(s[j]))===it)j++;
+    sp(s.slice(i,j),it,null,pend||null);pend=0;i=j}
+  return t};
+/* diagramas de Venn con recortes y máscaras reutilizables (sirven también dentro de grupos escalados) */
+const venn=(c,circ,om)=>{const u="an"+(++UID),d=c.defs;om=om||{x:10,y:10,width:300,height:180};
+  for(const k in circ){const [x,y,r]=circ[k];const cp=el("clipPath",{id:u+"c"+k},d);el("circle",{cx:x,cy:y,r},cp);
+    const m=el("mask",{id:u+"m"+k,maskUnits:"userSpaceOnUse",x:-60,y:-60,width:500,height:400},d);
+    el("rect",{x:-60,y:-60,width:500,height:400,fill:"#fff"},m);el("circle",{cx:x,cy:y,r,fill:"#000"},m)}
+  const reg=(inc,exc,fill,p)=>{let n;if(inc.length){const [x,y,r]=circ[inc[0]];n=el("circle",{cx:x,cy:y,r,fill})}else n=el("rect",{...om,fill});
+    for(const k of inc.slice(1)){const g=el("g",{"clip-path":`url(#${u}c${k})`});g.appendChild(n);n=g}
+    for(const k of exc){const g=el("g",{mask:`url(#${u}m${k})`});g.appendChild(n);n=g}
+    const w=el("g",{},p);w.appendChild(n);return w};
+  const ring=(k,p,o={})=>{const [x,y,r]=circ[k];return el("circle",{cx:x,cy:y,r,fill:"none",stroke:o.c||C.cj,"stroke-width":o.w||1.4},p)};
+  const frame=(p,lbl=true)=>{const g=el("g",{},p);el("rect",{...om,fill:"none",stroke:C.fg,"stroke-width":.8},g);if(lbl)lab(g,om.x+13,om.y+19,"Ω",{c:C.cj});return g};
+  return {reg,ring,frame,circ,om}};
+const pt=(svg,e)=>{const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())};
+const drag=(c,node,mv)=>{node.classList.add("anm-drag");let on=0;
+  node.addEventListener("pointerdown",e=>{on=1;c.stop();node.setPointerCapture(e.pointerId);mv(pt(c.svg,e),1);e.preventDefault()});
+  node.addEventListener("pointermove",e=>{if(on)mv(pt(c.svg,e))});
+  const up=()=>{on=0};node.addEventListener("pointerup",up);node.addEventListener("pointercancel",up)};
+const chip=(p,x,y,s,o={})=>{const g=el("g",{tf:`translate(${x}px,${y}px)`},p);lab(g,0,4.5,s,{c:o.c||C.cj,fs:o.fs||14,rm:o.rm});return g};
+const mv=(g,x,y,s)=>{g.style.transform=`translate(${x}px,${y}px)`+(s?` scale(${s})`:"")};
+
+const A={};
+/* 1 · Venn que se arma solo */
+A.venn={vb:"0 0 320 200",mk(c){const V=venn(c,{A:[125,100,62],B:[195,100,62]});const g=c.svg;
+  const R1={Ac:V.reg([],["A"],C.cj,g),U:el("g",{},g),I:V.reg(["A","B"],[],C.cj,g),D:V.reg(["A"],["B"],C.cj,g)};
+  V.reg(["A"],[],C.cj,R1.U);V.reg(["B"],[],C.cj,R1.U);
+  V.frame(g);const rg=el("g",{},g);V.ring("A",rg);V.ring("B",rg);lab(rg,70,45,"A",{c:C.cj});lab(rg,250,45,"B",{c:C.cj});
+  const map=[null,null,"Ac","U","I","D",null];
+  return{caps:[R`Un conjunto \(\cj{\Omega}\) no vacío.`,R`Dos eventos \(\cj{A}\) y \(\cj{B}\) de una \(\sigma\)-álgebra \(\F\).`,
+   R`\(\cj{A}^c\in\F\) por (F2).`,R`\(\cj{A}\cup\cj{B}\in\F\) por (F3), con \(\cj{A_1}=\cj{A}\), \(\cj{A_2}=\cj{B}\) y \(\cj{A_n}=\varnothing\) para \(n\ge3\).`,
+   R`\(\cj{A}\cap\cj{B}=(\cj{A}^c\cup\cj{B}^c)^c\in\F\), por De Morgan, usando solo (F2) y (F3).`,R`\(\cj{A}\setminus\cj{B}=\cj{A}\cap\cj{B}^c\in\F\).`,
+   R`Complementos, uniones, intersecciones y diferencias, finitas o numerables, no salen de \(\F\).`],
+   go(k){op(rg,k>=1?1:0);for(const n in R1)op(R1[n],map[k]===n?.38:0);if(k===6){op(R1.I,.38);op(R1.D,.2);op(R1.Ac,.12)}}}}};
+/* 2 · σ(A) paso a paso */
+A.sA={vb:"0 0 320 200",mk(c){const om={x:10,y:15,width:165,height:170};const V=venn(c,{A:[92,100,48]},om);const g=c.svg;
+  const H={A:V.reg(["A"],[],C.cj,g),Ac:V.reg([],["A"],C.cj,g),O:V.reg([],[],C.cj,g)};V.frame(g);V.ring("A",g);lab(g,92,105,"A",{c:C.cj});
+  const ys=[45,80,115,150],nm=["A","A^c","Ω","∅"];const ch=nm.map((s,i)=>chip(g,240,ys[i],s,{fs:16}));
+  const brace=el("path",{d:"M205 30 q-8 0 -8 10 v40 q0 10 -7 10 q7 0 7 10 v40 q0 10 8 10",fill:"none",stroke:C.fg,"stroke-width":.8},g);
+  const ttl=lab(g,240,22,"σ(A)",{c:C.cj,fs:14});const em=el("circle",{cx:92,cy:100,r:3,fill:"none",stroke:C.op,"stroke-width":1.2},g);
+  const hl=[["A"],["Ac"],["O"],[]];
+  return{caps:[R`La clase \(\mathcal{C}=\{\cj{A}\}\). Se cierra por (F1)–(F3) hasta que no aparezca nada nuevo.`,
+   R`(F2): \(\cj{A}^c\) tiene que estar.`,R`(F3): \(\cj{A}\cup\cj{A}^c=\cj{\Omega}\) tiene que estar.`,R`(F2): \(\cj{\Omega}^c=\varnothing\) tiene que estar.`,
+   R`Complementos y uniones de \(\varnothing,\cj{A},\cj{A}^c,\cj{\Omega}\) vuelven a dar uno de los cuatro: \(\sigma(\cj{A})=\{\varnothing,\cj{A},\cj{A}^c,\cj{\Omega}\}\).`],
+   go(k){ch.forEach((x,i)=>{op(x,i<=Math.min(k,3)?1:0);mv(x,i<=k?240:262,ys[i])});for(const n in H)op(H[n],k<4&&hl[k].includes(n)?.38:0);
+     op(em,k===3?1:0);op(brace,k===4?1:0);op(ttl,k===4?1:0)}}}};
+/* atomos de σ(A,B): bits 0:A∩B 1:A∩Bᶜ 2:Aᶜ∩B 3:Aᶜ∩Bᶜ */
+const ATOMS=[[["A","B"],[]],[["A"],["B"]],[["B"],["A"]],[[],["A","B"]]];
+const miniV=(V,p,x,y,s,bits,col)=>{const g=el("g",{transform:`translate(${x} ${y}) scale(${s})`},p);
+  const fg=el("g",{opacity:.6},g);ATOMS.forEach((a,i)=>{if(bits>>i&1)V.reg(a[0],a[1],col?col[i]:AT[i],fg)});
+  el("rect",{...V.om,fill:"none",stroke:C.fg,"stroke-width":.8/s*.9},g);V.ring("A",g,{w:1/s,c:C.fg});V.ring("B",g,{w:1/s,c:C.fg});return g};
+const NM16=[R`\varnothing`,R`\cj{A}\cap\cj{B}`,R`\cj{A}\cap\cj{B}^c`,R`\cj{A}`,R`\cj{A}^c\cap\cj{B}`,R`\cj{B}`,R`(\cj{A}\cap\cj{B}^c)\cup(\cj{A}^c\cap\cj{B})`,R`\cj{A}\cup\cj{B}`,
+  R`\cj{A}^c\cap\cj{B}^c`,R`(\cj{A}\cap\cj{B})\cup(\cj{A}^c\cap\cj{B}^c)`,R`\cj{B}^c`,R`\cj{A}\cup\cj{B}^c`,R`\cj{A}^c`,R`\cj{A}^c\cup\cj{B}`,R`\cj{A}^c\cup\cj{B}^c`,R`\cj{\Omega}`];
+const pc=b=>(b&1)+(b>>1&1)+(b>>2&1)+(b>>3&1);
+const ORD16=[...Array(16).keys()].sort((a,b)=>pc(a)-pc(b)||a-b);
+/* 3 · σ(A,B) con átomos */
+A.sAB={vb:"0 0 320 200",mk(c){const V=venn(c,{A:[125,100,62],B:[195,100,62]});const g=c.svg;const big=el("g",{},g);
+  const at=ATOMS.map((a,i)=>V.reg(a[0],a[1],AT[i],big));V.frame(big);V.ring("A",big,{c:C.fg});V.ring("B",big,{c:C.fg});
+  const L=[[160,104,"A∩B"],[100,104,"A∩B^c"],[220,104,"A^c∩B"],[262,180,"A^c∩B^c"]].map(([x,y,s])=>lab(big,x,y,s,{fs:11}));
+  lab(big,70,45,"A",{c:C.cj});lab(big,250,45,"B",{c:C.cj});
+  const grid=el("g",{},g);const minis=ORD16.map((b,i)=>{const m=miniV(V,grid,8+(i%4)*78,6+Math.floor(i/4)*48,.24,b);m.style.transitionDelay=(i*40)+"ms";return m});
+  return{caps:[R`Dos eventos \(\cj{A}\) y \(\cj{B}\) cortan a \(\cj{\Omega}\) en cuatro <em>átomos</em>.`,R`\(\cj{A}\cap\cj{B}\).`,R`\(\cj{A}\cap\cj{B}^c\).`,R`\(\cj{A}^c\cap\cj{B}\).`,R`\(\cj{A}^c\cap\cj{B}^c\). Los cuatro son disjuntos y su unión es \(\cj{\Omega}\).`,
+   R`Todo evento de \(\sigma(\cj{A},\cj{B})\) es unión de algunos átomos: hay \(2^4=16\) elecciones, de \(\varnothing\) (ninguno) a \(\cj{\Omega}\) (todos).`],
+   go(k){op(big,k<5?1:0);op(grid,k===5?1:0);at.forEach((a,i)=>op(a,k>=i+1?.55:k===0?.12:0));L.forEach((l,i)=>op(l,k>=i+1?1:0))}}}};
+/* 4 · Retícula de inclusión */
+A.hasse={vb:"0 0 320 262",mk(c){const V=venn(c,{A:[125,100,62],B:[195,100,62]});const g=c.svg;const eg=el("g",{},g),ng=el("g",{},g);
+  const pos={};const rk=[0,0,0,0,0];[0,1,2,3,4].forEach(r=>{const m=ORD16.filter(b=>pc(b)===r);m.forEach((b,i)=>{pos[b]=[160+(i-(m.length-1)/2)*54,232-r*54]})});
+  const E=[];for(let a=0;a<16;a++)for(let j=0;j<4;j++){const b=a|1<<j;if(b!==a){const l=el("line",{x1:pos[a][0],y1:pos[a][1],x2:pos[b][0],y2:pos[b][1],stroke:C.fg,"stroke-width":.6,opacity:.3},eg);E.push([a,b,l])}}
+  const N={};for(let b=0;b<16;b++){const [x,y]=pos[b];const w=el("g",{cls:"anm-tap"},ng);el("rect",{x:x-24,y:y-16,width:48,height:32,fill:"transparent"},w);
+    const bg=el("rect",{x:x-22,y:y-14,width:44,height:28,rx:3,fill:"var(--bg,#fff)",stroke:"none"},w);miniV(V,w,x-22.4,y-14,.14,b);N[b]=w;
+    w.addEventListener("click",()=>{c.stop();sel(b,1)})}
+  const sel=(b,man)=>{for(let x=0;x<16;x++){const sub=(x&b)===x,sup=(x&b)===b;op(N[x],b<0||sub||sup?1:.22)}
+    E.forEach(([a,x,l])=>{const on=b>=0&&(((x&b)===x)||((a&b)===b));l.style.opacity=b<0?.3:on?.85:.08;l.style.stroke=on?C.cj:C.fg});
+    if(man)c.cap(b<0?"":R`Seleccionado \(${NM16[b]}\). Abajo, los eventos de \(\sigma(\cj{A},\cj{B})\) contenidos en él; arriba, los que lo contienen.`)};
+  const S=[-1,3,1,12,7];
+  return{caps:[R`Los 16 eventos de \(\sigma(\cj{A},\cj{B})\) ordenados por inclusión: \(\varnothing\) abajo, \(\cj{\Omega}\) arriba; cada línea agrega un átomo. Cada nodo se puede seleccionar.`,
+   R`\(\cj{A}\): contiene a \(\varnothing\), \(\cj{A}\cap\cj{B}\) y \(\cj{A}\cap\cj{B}^c\); está contenido en \(\cj{A}\cup\cj{B}\), \(\cj{A}\cup\cj{B}^c\) y \(\cj{\Omega}\).`,
+   R`\(\cj{A}\cap\cj{B}\): un átomo, solo contiene a \(\varnothing\).`,R`\(\cj{A}^c\) y sus relaciones de inclusión.`,R`\(\cj{A}\cup\cj{B}\): tres átomos; debajo quedan ocho eventos.`],
+   go(k){sel(S[k])}}}};
+/* 5 · σ-álgebras anidadas */
+A.nest={vb:"0 0 320 210",mk(c){const g=c.svg;const R5=[[118,85,84,40,"{∅,Ω}","2"],[78,58,164,94,"σ(A)","4"],[42,32,236,146,"σ(A,B)","16"],[10,8,300,194,"𝒫(Ω)","2^{|Ω|}"]];
+  const B=R5.map(([x,y,w,h,s,n],i)=>{const q=el("g",{cls:"anm-sc"},g);q.style.transformOrigin="160px 105px";
+    el("rect",{x,y,width:w,height:h,rx:10,fill:C.cj,opacity:.07+.03*(3-i),stroke:C.cj,"stroke-width":1},q);
+    lab(q,x+10,y+18,s,{a:"start",c:C.cj,fs:13});lab(q,x+w-10,y+18,n,{a:"end",fs:12,rm:true});return q});
+  const fA=el("g",{},g);el("rect",{x:66,y:53,width:194,height:110,rx:12,fill:"none",stroke:C.op,"stroke-width":1,"stroke-dasharray":"4 3"},fA);lab(fA,254,158,"ℱ",{a:"end",c:C.op,fs:13});
+  return{caps:[R`La \(\sigma\)-álgebra trivial \(\{\varnothing,\cj{\Omega}\}\) está contenida en cualquier otra.`,R`\(\sigma(\cj{A})\) agrega \(\cj{A}\) y \(\cj{A}^c\).`,R`\(\sigma(\cj{A},\cj{B})\): 16 eventos, uniones de los 4 átomos.`,
+   R`\(\cj{\mathcal{P}(\Omega)}\), la más grande.`,R`Toda \(\sigma\)-álgebra \(\F\) que contiene a \(\cj{A}\) contiene a \(\sigma(\cj{A})\): por eso \(\sigma(\cj{A})\) es la más chica que contiene a \(\cj{A}\).`],
+   go(k){B.forEach((q,i)=>{op(q,i<=k?1:0);q.style.transform=i<=k?"scale(1)":"scale(.92)"});op(fA,k===4?1:0)}}}};
+/* 6 · Intersección de σ-álgebras */
+A.inter={vb:"0 0 320 232",mk(c){const om={x:4,y:4,width:312,height:224};const V=venn(c,{F1:[122,88,72],F2:[198,88,72],F3:[160,146,72]},om);const g=c.svg;
+  const cols=[C.va,C.es,C.pa];const ks=["F1","F2","F3"];
+  const fill=ks.map((k,i)=>V.reg([k],[],cols[i],g));const mid=V.reg(ks,[],C.cj,g);
+  const rings=ks.map((k,i)=>V.ring(k,g,{c:cols[i]}));
+  const tl=[[48,24,"ℱ_1 = σ(A,B)"],[272,24,"ℱ_2 = σ(A,C)"],[160,229,"ℱ_3 = σ(A,D)"]].map(([x,y,s],i)=>lab(g,x,y,s,{c:cols[i],fs:12}));
+  const own=[[[92,72,"B"],[92,92,"A∩B"]],[[228,72,"C"],[228,92,"A∪C"]],[[160,182,"D"],[160,202,"D^c"]]].map(a=>{const q=el("g",{},g);a.forEach(([x,y,s])=>lab(q,x,y,s,{c:C.cj,fs:12}));return q});
+  const cm=el("g",{},g);lab(cm,160,110,"∅  A",{c:C.cj,fs:12});lab(cm,160,127,"A^c  Ω",{c:C.cj,fs:12});
+  return{caps:[R`Una \(\sigma\)-álgebra que contiene a \(\cj{A}\).`,R`Otra.`,R`Otra más. Las tres contienen a \(\varnothing,\cj{A},\cj{A}^c,\cj{\Omega}\).`,
+   R`Lo común a todas es \(\sigma(\cj{A})\). En general, \(\sigma(\mathcal{C})=\bigcap\{\F:\F\text{ es }\sigma\text{-álgebra y }\mathcal{C}\subset\F\}\).`],
+   go(k){ks.forEach((_,i)=>{const on=i<=k;op(rings[i],on?1:0);op(tl[i],on?(k===3?.45:1):0);op(fill[i],on&&k<3?.13:0);op(own[i],on?(k===3?.25:1):0)});op(cm,1);op(mid,k===3?.45:0)}}}};
+/* 7 · Unión que no es σ-álgebra */
+A.union={vb:"0 0 320 222",mk(c){const g=c.svg;const yy=i=>44+24*i;
+  const hA=lab(g,55,22,"σ(A)",{c:C.cj}),hB=lab(g,150,22,"σ(B)",{c:C.cj}),hU=lab(g,258,22,"σ(A)∪σ(B)",{c:C.cj});
+  lab(g,160,212,"Ω = {1,2,3},  A = {1},  B = {2}",{fs:11});
+  const U=["∅","{1}","{2}","{2,3}","{1,3}","Ω"];
+  const a=["∅","{1}","{2,3}","Ω"].map((s,i)=>({g:chip(g,55,yy(i),s,{rm:true}),i,u:U.indexOf(s)}));
+  const b=["∅","{2}","{1,3}","Ω"].map((s,i)=>({g:chip(g,150,yy(i),s,{rm:true}),i,u:U.indexOf(s)}));
+  const bad=chip(g,258,yy(6),"{1,2}",{rm:true,c:C.op});const no=lab(g,300,yy(6)+4.5,"∉",{c:C.op,fs:14});
+  const ring=U.map((_,i)=>el("rect",{x:226,y:yy(i)-10,width:64,height:20,rx:4,fill:"none",stroke:C.op,"stroke-width":1},g));
+  return{caps:[R`\(\sigma(\cj{A})=\{\varnothing,\{1\},\{2,3\},\cj{\Omega}\}\).`,R`\(\sigma(\cj{B})=\{\varnothing,\{2\},\{1,3\},\cj{\Omega}\}\).`,R`La unión de las dos clases tiene seis eventos.`,
+   R`\(\{1\}\cup\{2\}=\{1,2\}\) no está en la unión: \(\sigma(\cj{A})\cup\sigma(\cj{B})\) no cumple (F3), no es \(\sigma\)-álgebra.`],
+   go(k){op(hB,k>=1?1:0);op(hU,k>=2?1:0);a.forEach(o=>{mv(o.g,k>=2?258:55,yy(k>=2?o.u:o.i));op(o.g,1)});
+     b.forEach(o=>{mv(o.g,k>=2?258:150,yy(k>=2?o.u:o.i));op(o.g,k<1?0:(k>=2&&(o.i===0||o.i===3))?0:1)});
+     op(bad,k===3?1:0);op(no,k===3?1:0);ring.forEach((r,i)=>op(r,k===3&&(i===1||i===2)?1:0))}}}};
+/* 8 · Partición que se refina */
+A.part={vb:"0 0 320 170",mk(c){const g=c.svg;const X=v=>20+280*v;
+  const G=[["A",[[.1,.55]]],["B",[[.35,.8]]],["C",[[.2,.45],[.7,.92]]]];
+  const bp=[...new Set([0,1,...G.flatMap(x=>x[1].flat())])].sort((a,b)=>a-b);
+  const seg=bp.slice(0,-1).map((a,i)=>({a,b:bp[i+1],m:(a+bp[i+1])/2}));
+  const lines=G.map(([n,iv],j)=>{const q=el("g",{},g);const y=22+j*22;iv.forEach(([a,b])=>{el("line",{x1:X(a),y1:y,x2:X(b),y2:y,stroke:C.cj,"stroke-width":2.2},q);
+      el("line",{x1:X(a),y1:y-4,x2:X(a),y2:y+4,stroke:C.cj,"stroke-width":1},q);el("line",{x1:X(b),y1:y-4,x2:X(b),y2:y+4,stroke:C.cj,"stroke-width":1},q)});lab(q,12,y+4,n,{c:C.cj});return q});
+  const rects=seg.map(s=>el("rect",{x:X(s.a),y:96,width:X(s.b)-X(s.a),height:26,fill:C.gr,opacity:.5},g));
+  el("rect",{x:20,y:96,width:280,height:26,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,12,114,"Ω",{c:C.cj});
+  const dv=seg.slice(1).map(s=>el("line",{x1:X(s.a),y1:96,x2:X(s.a),y2:122,stroke:C.fg,"stroke-width":.8},g));
+  const info=lab(g,160,150,"",{fs:12,rm:true});let cnt=[1];
+  const st=k=>{const code=s=>G.slice(0,k).reduce((t,[n,iv],j)=>t|((iv.some(([a,b])=>s.m>a&&s.m<b))?1<<j:0),0);const codes=seg.map(code);const u=[...new Set(codes)];return{codes,u}};
+  return{caps:[R`Sin generadores, la partición es \(\{\cj{\Omega}\}\): un solo átomo.`,R`\(\cj{A}\) corta a \(\cj{\Omega}\) en dos átomos, \(\cj{A}\) y \(\cj{A}^c\).`,R`Con \(\cj{B}\), cada átomo se parte en su parte dentro y fuera de \(\cj{B}\).`,
+   R`Con \(\cj{C}\) se llega a 8 átomos (los que no son vacíos). Un átomo puede tener varios pedazos: lo define a qué generadores pertenece, no la forma.`],
+   go(k){lines.forEach((l,j)=>op(l,j<k?1:0));const {codes,u}=st(k);rects.forEach((r,i)=>{r.style.fill=k?AT[u.indexOf(codes[i])]:C.gr;r.style.opacity=k?.6:.35});
+     dv.forEach((d,i)=>op(d,codes[i]!==codes[i+1]?1:0));const n=u.length;info.textContent=`${n} ${n>1?"átomos":"átomo"}  →  2${"⁰¹²³⁴⁵⁶⁷⁸⁹"[n]} = ${2**n} eventos`}}}};
+/* 9 · Borel en la recta */
+A.borel={vb:"0 0 320 190",mk(c){const g=c.svg;const Y0=165,a=110,b=215,u=48;
+  el("line",{x1:8,y1:Y0,x2:312,y2:Y0,stroke:C.fg,"stroke-width":.8},g);[[a,"a"],[b,"b"]].forEach(([x,s])=>{el("line",{x1:x,y1:Y0-4,x2:x,y2:Y0+4,stroke:C.fg,"stroke-width":.8},g);lab(g,x,Y0+18,s)});lab(g,306,Y0+18,"ℝ",{});
+  const iv=(y,col)=>{const q=el("g",{},g);const L=el("line",{y1:y,y2:y,stroke:col,"stroke-width":3,"stroke-linecap":"butt"},q);const l=el("circle",{cy:y,r:3.6,"stroke-width":1.4,stroke:col},q);const r=el("circle",{cy:y,r:3.6,"stroke-width":1.4,stroke:col},q);
+    const ar=el("path",{fill:col},q);const t=lab(q,0,y-9,"",{c:col,fs:12});
+    q.set=(x1,x2,lo,ro,txt,tx)=>{L.setAttribute("x1",x1<0?12:x1);L.setAttribute("x2",x2);l.setAttribute("cx",x1);r.setAttribute("cx",x2);l.style.opacity=x1<0?0:1;l.style.fill=lo?"var(--bg,#fff)":col;r.style.fill=ro?"var(--bg,#fff)":col;
+      ar.setAttribute("d",x1<0?`M8 ${y} l8 -4.5 v9 z`:"");t.setAttribute("x",tx??(Math.max(x1,30)+x2)/2);while(t.firstChild)t.firstChild.remove();fill(t,txt)};return q};
+  const fill=(t,s)=>{const tmp=lab(g,0,0,s,{fs:12});[...tmp.childNodes].forEach(n=>t.appendChild(n));tmp.remove()};
+  const I1=iv(38,C.cj),I2=iv(66,C.cj),I3=iv(104,C.cj),I4=iv(132,C.cj);const nt=lab(g,300,106,"",{a:"end",fs:11,rm:true});
+  const T=[];const opens=[[22,60],[75,100],[135,150],[230,290]];const OP=opens.map(([x1,x2])=>{const q=iv(104,C.cj);q.set(x1,x2,1,1,"");return q});
+  return{caps:[R`Las semirrectas \((-\infty,x]\) generan a \(\mathcal{B}(\mathbb{R})\).`,R`Otra semirrecta, \((-\infty,a]\).`,R`Diferencia: \((a,b]=(-\infty,b]\setminus(-\infty,a]=(-\infty,b]\cap(-\infty,a]^c\).`,
+   R`Intersección numerable: \(\{b\}=\bigcap_{n\ge1}\,(b-\tfrac1n,\,b]\).`,R`Unión numerable: \((a,b)=\bigcup_{n\ge1}\,(a,\,b-\tfrac1n]\).`,
+   R`Todo abierto de \(\mathbb{R}\) es unión numerable de intervalos abiertos, así que está en \(\mathcal{B}(\mathbb{R})\).`],
+   go(k){I1.set(-1,b,0,0,"(-∞, b]",60);I2.set(-1,a,0,0,"(-∞, a]",60);op(I1,k<5?(k>=2?.35:1):0);op(I2,k>=1&&k<5?(k>=2?.35:1):0);op(I3,k>=2&&k<5?1:0);op(I4,k===4?1:0);OP.forEach(o=>op(o,k===5?1:0));nt.textContent="";
+     if(k>=2)I3.set(a,b,1,0,"(a, b]");
+     if(k===3){op(I3,1);let n=1;return c.tween(3600,p=>{n=Math.max(1,Math.round(1+p*p*39));const x1=b-u/n;I3.set(x1,b,1,0,n<6?`(b-1/${n}, b]`:"",b);nt.textContent=`n = ${n}`},()=>{I3.set(b,b,0,0,"{b}",b);nt.textContent="n → ∞"})}
+     if(k===4){I3.set(a,b,1,0,"(a, b]");op(I3,.25);let n=1;return c.tween(3600,p=>{n=Math.max(1,Math.round(1+p*p*39));I4.set(a,b-u/n,1,0,n<6?`(a, b-1/${n}]`:"",(a+b)/2);nt.textContent=`n = ${n}`},()=>{I4.set(a,b,1,1,"(a, b)");nt.textContent="n → ∞"})}}}}};
+/* 10 · Sucesiones monótonas */
+A.mono={vb:"0 0 320 200",mk(c){const g=c.svg;const cx=82,cy=104;const N=6;const up=n=>68-42*Math.pow(.6,n-1),dn=n=>26+42*Math.pow(.6,n-1);
+  el("rect",{x:6,y:20,width:152,height:170,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,19,38,"Ω",{c:C.cj});
+  const lim=el("circle",{cx,cy,fill:"none",stroke:C.cj,"stroke-width":1,"stroke-dasharray":"3 3"},g);const limT=lab(g,cx,cy+4,"A",{c:C.cj,fs:12});
+  const cs=[...Array(N)].map(()=>el("circle",{cx,cy,fill:C.cj,stroke:C.cj,"stroke-width":.8},g));
+  el("line",{x1:196,y1:180,x2:316,y2:180,stroke:C.fg,"stroke-width":.8},g);const H=v=>140*v;
+  const bars=[...Array(N)].map((_,i)=>el("rect",{x:200+i*19,width:12,fill:C.pr,opacity:.7,cls:"anm-gy"},g));
+  [...Array(N)].forEach((_,i)=>lab(g,206+i*19,193,String(i+1),{fs:10}));
+  const pl=el("line",{x1:196,x2:316,stroke:C.pr,"stroke-width":1,"stroke-dasharray":"4 3"},g);const plT=lab(g,194,0,"P(A)",{a:"end",c:C.pr,fs:11});lab(g,198,14,"P(A_n)",{a:"start",c:C.pr,fs:11});
+  const P=r=>.75*(r/68)**2;
+  return{caps:[...Array(12)].map((_,k)=>k<6?(k<5?R`Sucesión creciente: \(\cj{A_1}\subset\cj{A_2}\subset\cdots\), con \(\cj{A}=\bigcup_n\cj{A_n}\). Va \(n=${k+1}\).`:R`\(\cj{A_n}\uparrow\cj{A}\) implica \(\pr{P}(\cj{A_n})\uparrow\pr{P}(\cj{A})\): la probabilidad es continua.`)
+     :(k<11?R`Sucesión decreciente: \(\cj{A_1}\supset\cj{A_2}\supset\cdots\), con \(\cj{A}=\bigcap_n\cj{A_n}\). Va \(n=${k-5}\).`:R`\(\cj{A_n}\downarrow\cj{A}\) implica \(\pr{P}(\cj{A_n})\downarrow\pr{P}(\cj{A})\). Con \(\cj{A}=\varnothing\) es el axioma 4.`)),
+   go(k){const d=k>=6,n=d?k-5:k+1,f=d?dn:up,L=d?26:68;lim.setAttribute("r",L);limT.setAttribute("y",d?cy+4:cy-L+16);
+     cs.forEach((q,i)=>{q.setAttribute("r",f(i+1));op(q,i<n?(d?.16:.12):0)});
+     bars.forEach((q,i)=>{const h=H(P(f(i+1)));q.setAttribute("y",180-h);q.setAttribute("height",h);op(q,i<n?.7:0)});
+     const y=180-H(P(L));pl.setAttribute("y1",y);pl.setAttribute("y2",y);plT.setAttribute("y",y+4)}}}};
+/* 11 · Inclusión-exclusión */
+A.ie={vb:"0 0 320 225",mk(c){const om={x:10,y:8,width:300,height:209};const V=venn(c,{A:[125,85,62],B:[195,85,62],C:[160,145,62]},om);const g=c.svg;
+  const RG=[[1,[95,72]],[2,[225,72]],[4,[160,185]],[3,[160,58]],[5,[120,132]],[6,[200,132]],[7,[160,108]]];
+  const nm=["A","B","C"];const regs=RG.map(([b])=>V.reg(nm.filter((_,i)=>b>>i&1),nm.filter((_,i)=>!(b>>i&1)),C.cj,g));
+  V.frame(g);nm.forEach(k=>V.ring(k,g,{c:C.fg,w:1}));lab(g,76,32,"A",{c:C.cj});lab(g,244,32,"B",{c:C.cj});lab(g,236,206,"C",{c:C.cj});
+  const nums=RG.map(([b,[x,y]])=>lab(g,x,y+5,"0",{fs:14,rm:true}));
+  const T=[[1,1],[2,1],[4,1],[3,-1],[5,-1],[6,-1],[7,1]];const TX=["+P(A)","+P(B)","+P(C)","−P(A∩B)","−P(A∩C)","−P(B∩C)","+P(A∩B∩C)"];
+  const TT=[R`+\pr{P}(\cj{A})`,R`+\pr{P}(\cj{B})`,R`+\pr{P}(\cj{C})`,R`-\pr{P}(\cj{A}\cap\cj{B})`,R`-\pr{P}(\cj{A}\cap\cj{C})`,R`-\pr{P}(\cj{B}\cap\cj{C})`,R`+\pr{P}(\cj{A}\cap\cj{B}\cap\cj{C})`];
+  const cap=k=>{const s=TT.slice(0,k).join("").replace(/^\+/,"");return k===0?R`Cada región lleva tantas capas de pintura como veces se la cuenta.`:
+     R`\(\pr{P}(\cj{A}\cup\cj{B}\cup\cj{C})\overset{?}{=}${s}\)`+(k===3?R`. Las zonas comunes quedaron contadas de más.`:k===6?R`. El centro quedó sin contar.`:k===7?R`. Cada región, una sola capa: la igualdad vale.`:"")};
+  return{caps:[...Array(8)].map((_,k)=>cap(k)),
+   go(k){RG.forEach(([b],i)=>{const n=T.slice(0,k).reduce((t,[s,sg])=>t+((s&b)===s?sg:0),0);op(regs[i],Math.max(0,n)*.2);nums[i].textContent=String(n);nums[i].style.fill=k===0?"":n===1?"":C.op;op(nums[i],k===0?0:1)})}}}};
+/* 12 · Probabilidad como área */
+A.area={vb:"0 0 320 214",mk(c){const g=c.svg;const S=200,O=[8,8];const X=v=>O[0]+v*S,Y=v=>O[1]+v*S;
+  el("rect",{x:O[0],y:O[1],width:S,height:S,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,O[0]+13,O[1]+19,"Ω",{c:C.cj});
+  const b={x:.42,y:.38,w:.48,h:.5},a={x:.1,y:.12,w:.42,h:.48};
+  const rB=el("rect",{fill:C.va,opacity:.18,stroke:C.va,"stroke-width":1},g),rA=el("rect",{fill:C.pa,opacity:.18,stroke:C.pa,"stroke-width":1},g),rI=el("rect",{fill:C.cj,opacity:.55,cls:"anm-nt"},g);
+  const tA=lab(g,0,0,"A",{c:C.pa}),tB=lab(g,0,0,"B",{c:C.va});
+  const tx=[...Array(5)].map((_,i)=>lab(g,218,26+i*24,"",{a:"start",fs:12}));const ind=lab(g,218,150,"",{a:"start",fs:12,rm:true,c:C.es});
+  const bar=el("g",{},g);el("rect",{x:218,y:170,width:94,height:12,fill:"none",stroke:C.va,"stroke-width":.8},bar);const bI=el("rect",{x:218,y:170,height:12,fill:C.cj,opacity:.6,cls:"anm-nt"},bar);lab(bar,218,198,"B",{a:"start",c:C.va,fs:11});lab(bar,312,198,"A∩B dentro de B",{a:"end",fs:10,rm:true});
+  const set=(r,o)=>{r.setAttribute("x",X(o.x));r.setAttribute("y",Y(o.y));r.setAttribute("width",o.w*S);r.setAttribute("height",o.h*S)};
+  const put=(t,s,v)=>{t.textContent="";const tmp=lab(g,0,0,s,{fs:12});[...tmp.childNodes].forEach(n=>t.appendChild(n));tmp.remove();if(v!=null){const e=el("tspan",{},t);e.textContent=" = "+v}};
+  let K=0;const draw=()=>{set(rA,a);set(rB,b);tA.setAttribute("x",X(a.x)+10);tA.setAttribute("y",Y(a.y)+16);tB.setAttribute("x",X(b.x+b.w)-10);tB.setAttribute("y",Y(b.y+b.h)-8);
+    const ix=Math.max(a.x,b.x),iy=Math.max(a.y,b.y),iw=Math.max(0,Math.min(a.x+a.w,b.x+b.w)-ix),ih=Math.max(0,Math.min(a.y+a.h,b.y+b.h)-iy);
+    set(rI,{x:ix,y:iy,w:iw,h:ih});const pA=a.w*a.h,pB=b.w*b.h,pI=iw*ih,cd=pI/pB;
+    put(tx[0],"P(Ω)","1");put(tx[1],"P(A)",fmt(pA));put(tx[2],"P(B)",fmt(pB));put(tx[3],"P(A∩B)",fmt(pI));put(tx[4],"P(A | B)",fmt(cd));
+    bI.setAttribute("width",94*cd);ind.textContent=K>=3&&Math.abs(cd-pA)<.012?"independientes":"";
+    op(tx[1],K>=1?1:0);op([tx[2]],K>=2?1:0);op([tx[3],tx[4],bar],K>=3?1:0)};
+  drag(c,rA,(p,first)=>{if(first){rA._o=[p.x-X(a.x),p.y-Y(a.y)]}a.x=Math.min(1-a.w,Math.max(0,(p.x-rA._o[0]-O[0])/S));a.y=Math.min(1-a.h,Math.max(0,(p.y-rA._o[1]-O[1])/S));draw()});
+  return{caps:[R`\(\cj{\Omega}\) es un cuadrado de área 1 y la probabilidad de un evento es su área.`,R`\(\pr{P}(\cj{A})\) es el área de \(\cj{A}\). El rectángulo \(\cj{A}\) se puede arrastrar.`,R`Otro evento \(\cj{B}\).`,
+   R`\(\pr{P}(\cj{A}\mid\cj{B})=\pr{P}(\cj{A}\cap\cj{B})/\pr{P}(\cj{B})\): la fracción de \(\cj{B}\) ocupada por \(\cj{A}\). Condicionar es achicar el universo a \(\cj{B}\).`,
+   R`Al mover \(\cj{A}\) cambia \(\pr{P}(\cj{A}\mid\cj{B})\) aunque \(\pr{P}(\cj{A})\) no cambie. Cuando coinciden, \(\cj{A}\) y \(\cj{B}\) son independientes.`],
+   go(k){K=k;op(rA,k>=1?.18:0);op(tA,k>=1?1:0);op(rB,k>=2?.18:0);op(tB,k>=2?1:0);op(rI,k>=3?.55:0);a.x=.1;a.y=.12;draw();
+     if(k===4){const x0=.1,y0=.12;return c.tween(6000,p=>{const t=p*Math.PI*2;a.x=.29+.19*Math.cos(t+Math.PI);a.y=.3+.18*Math.sin(t+Math.PI);draw()},null,1)}}}}};
+/* 13 · Árbol de probabilidades */
+const tree=(g,o)=>{const q=el("g",{},g);const E=[];const ed=(x1,y1,x2,y2,t,ty)=>{const L=Math.hypot(x2-x1,y2-y1);const l=el("line",{x1,y1,x2,y2,stroke:C.fg,"stroke-width":1,"stroke-dasharray":L,"stroke-dashoffset":L,cls:"anm-dash"},q);
+  const tt=lab(q,(x1+x2)/2,(y1+y2)/2+(ty||-5),t,{fs:10.5,c:C.pr,rm:true});E.push({l,tt,L});return E.length-1};return{q,E,ed}};
+A.tree={vb:"0 0 320 220",mk(c){const g=c.svg;const T=tree(g);const R0=[18,110],L1=[[128,55,"A","0,3"],[128,165,"A^c","0,7"]],L2=[[238,28,"B","0,8",0],[238,82,"B^c","0,2",0],[238,138,"B","0,1",1],[238,192,"B^c","0,9",1]];
+  el("circle",{cx:R0[0],cy:R0[1],r:2.5,fill:C.fg},g);
+  const e1=L1.map(([x,y,s,p])=>T.ed(R0[0]+3,R0[1],x-14,y,p,y<110?-8:14));const n1=L1.map(([x,y,s])=>lab(g,x,y+4,s,{c:C.cj}));
+  const e2=L2.map(([x,y,s,p,j])=>T.ed(L1[j][0]+14,L1[j][1],x-12,y,p,y<L1[j][1]?-6:12));const n2=L2.map(([x,y,s])=>lab(g,x,y+4,s,{c:C.cj}));
+  const pr=["0,24","0,06","0,07","0,63"].map((s,i)=>lab(g,268,L2[i][1]+4,s,{a:"start",fs:12,c:C.pr,rm:true}));
+  const sh=(i,on)=>{const e=T.E[i];e.l.style.strokeDashoffset=on?0:e.L;op(e.tt,on?1:0)};
+  return{caps:[R`Primera etapa: ocurre \(\cj{A}\) o \(\cj{A}^c\).`,R`Cada rama lleva su probabilidad: \(\pr{P}(\cj{A})=0{,}3\) y \(\pr{P}(\cj{A}^c)=0{,}7\).`,
+   R`Segunda etapa: cada rama lleva una probabilidad condicional, \(\pr{P}(\cj{B}\mid\cj{A})=0{,}8\), \(\pr{P}(\cj{B}\mid\cj{A}^c)=0{,}1\), etcétera.`,
+   R`Al final de cada camino, el producto de sus ramas. Las cuatro hojas suman 1.`,R`Regla del producto: \(\pr{P}(\cj{A}\cap\cj{B})=\pr{P}(\cj{A})\,\pr{P}(\cj{B}\mid\cj{A})=0{,}3\cdot0{,}8=0{,}24\).`],
+   go(k){e1.forEach(i=>sh(i,k>=1));n1.forEach(n=>op(n,k>=1?1:0));e2.forEach(i=>sh(i,k>=2));n2.forEach(n=>op(n,k>=2?1:0));pr.forEach(n=>op(n,k>=3?1:0));
+     T.E.forEach((e,i)=>{const on=k===4&&(i===e1[0]||i===e2[0]);e.l.style.stroke=on?C.cj:C.fg;e.l.style.strokeWidth=on?2.4:1;if(k===4&&!on)op(e.l,.35);else op(e.l,1)});
+     pr.forEach((p,i)=>{if(k===4)op(p,i===0?1:.35)})}}}};
+/* 14 · Bayes dando vuelta el árbol */
+A.bayes={vb:"0 0 360 232",mk(c){const g=c.svg;const Ys=[30,86,146,202];const R0=[14,116],L1=[[100,58],[100,174]];
+  const lv=[["A∩B",.24],["A∩B^c",.06],["A^c∩B",.07],["A^c∩B^c",.63]];
+  const mkT=(n1,p1,p2,ord)=>{const T=tree(g);[0,1].forEach(j=>{T.ed(R0[0]+3,R0[1],L1[j][0]-14,L1[j][1],p1[j],j?14:-8);lab(T.q,L1[j][0],L1[j][1]+4,n1[j],{c:C.cj,fs:12})});
+     [0,1,2,3].forEach(i=>{const j=i>>1;T.ed(L1[j][0]+14,L1[j][1],198,Ys[i],p2[i],Ys[i]<L1[j][1]?-6:12)});T.E.forEach(e=>{e.l.style.strokeDashoffset=0});return T};
+  el("circle",{cx:R0[0],cy:R0[1],r:2.5,fill:C.fg},g);
+  const T1=mkT(["A","A^c"],["0,3","0,7"],["0,8","0,2","0,1","0,9"]);const T2=mkT(["B","B^c"],["0,31","0,69"],["0,77","0,23","0,09","0,91"]);
+  const bx=lv.map(([s,p])=>{const q=el("g",{},g);const sd=78*Math.sqrt(p);el("rect",{x:280-sd/2,y:-sd/2,width:sd,height:sd,fill:C.cj,opacity:.5,stroke:C.cj,"stroke-width":.8},q);
+     lab(q,204,4,s,{a:"start",c:C.cj,fs:11});lab(q,346,4,fmt(p),{a:"end",fs:11,c:C.pr,rm:true});return q});
+  const o1=[0,1,2,3],o2=[0,2,1,3];
+  return{caps:[R`El árbol de antes. Cada hoja es un cuadrado de área proporcional a su probabilidad.`,R`Las hojas donde ocurre \(\cj{B}\): \(\pr{P}(\cj{B})=0{,}24+0{,}07=0{,}31\) (probabilidad total).`,
+   R`Se reordenan las hojas para que la primera etapa sea \(\cj{B}\). Las probabilidades de las hojas no cambian.`,
+   R`Bayes: \(\pr{P}(\cj{A}\mid\cj{B})=\dfrac{\pr{P}(\cj{A}\cap\cj{B})}{\pr{P}(\cj{B})}=\dfrac{0{,}24}{0{,}31}\approx0{,}77\).`],
+   go(k){const fl=k>=2;op(T1.q,fl?0:1);op(T2.q,fl?1:0);bx.forEach((b,i)=>{mv(b,0,Ys[(fl?o2:o1).indexOf(i)]);op(b,k===1||k===3?(i===0||i===2?1:.3):1)});
+     T2.E.forEach((e,i)=>{const on=k===3&&(i===0||i===2);e.l.style.stroke=on?C.cj:C.fg;e.l.style.strokeWidth=on?2.4:1});
+     if(k===3)op(bx[2],.3)}}}};
+/* 15 · Probabilidad total */
+A.total={vb:"0 0 320 210",mk(c){const g=c.svg;const O={x:10,y:10,w:200,h:190};const ws=[40,60,50,50];const xs=ws.map((w,i)=>O.x+ws.slice(0,i).reduce((a,b)=>a+b,0));
+  const E={cx:112,cy:104,rx:82,ry:56};const u="an"+(++UID);
+  const cps=xs.map((x,i)=>{const cp=el("clipPath",{id:u+i},c.defs);el("rect",{x,y:O.y,width:ws[i],height:O.h},cp);return u+i});
+  const pcs=cps.map((id,i)=>{const q=el("g",{"clip-path":`url(#${id})`},g);const w=el("g",{},g);w.appendChild(q);el("ellipse",{...E,fill:AT[i],opacity:.6},q);return w});
+  el("rect",{x:O.x,y:O.y,width:O.w,height:O.h,fill:"none",stroke:C.fg,"stroke-width":.8},g);xs.slice(1).forEach(x=>el("line",{x1:x,y1:O.y,x2:x,y2:O.y+O.h,stroke:C.fg,"stroke-width":.8},g));
+  xs.forEach((x,i)=>lab(g,x+ws[i]/2,O.y+O.h-8,`B_${i+1}`,{c:C.cj,fs:12}));
+  const eo=el("ellipse",{...E,fill:"none",stroke:C.cj,"stroke-width":1.4},g);const eT=lab(g,E.cx-44,E.cy-E.ry+2,"A",{c:C.cj});
+  const ar=xs.map((x,i)=>{let n=0,t=0;for(let px=x+.5;px<x+ws[i];px+=1)for(let py=O.y+.5;py<O.y+O.h;py+=1){t++;if(((px-E.cx)/E.rx)**2+((py-E.cy)/E.ry)**2<=1)n++}return n/(O.w*O.h)});
+  const tot=ar.reduce((a,b)=>a+b,0);const sc=150/.4;el("line",{x1:236,y1:200,x2:296,y2:200,stroke:C.fg,"stroke-width":.8},g);
+  let acc=0;const seg=ar.map((p,i)=>{const h=p*sc;const r=el("rect",{x:250,y:200-acc-h,width:32,height:h,fill:AT[i],opacity:.6,cls:"anm-gy"},g);acc+=h;return r});
+  const tl=lab(g,266,200-acc-8,"",{fs:12});
+  return{caps:[R`Una partición \(\cj{B_1},\ldots,\cj{B_4}\) de \(\cj{\Omega}\): disjuntos y su unión es \(\cj{\Omega}\).`,R`Un evento \(\cj{A}\) que atraviesa la partición.`,R`\(\cj{A}\) queda cortado en los pedazos disjuntos \(\cj{A}\cap\cj{B_i}\).`,
+   R`Los pedazos se apilan: \(\pr{P}(\cj{A})=\sum_i\pr{P}(\cj{A}\cap\cj{B_i})\) por aditividad.`,
+   R`Probabilidad total: \(\pr{P}(\cj{A})=\sum_{i}\pr{P}(\cj{A}\mid\cj{B_i})\,\pr{P}(\cj{B_i})\approx${tf(ar[0])}+${tf(ar[1])}+${tf(ar[2])}+${tf(ar[3])}=${tf(tot)}\).`],
+   go(k){op(eo,k>=1?1:0);op(eT,k>=1?1:0);pcs.forEach((p,i)=>{op(p,k>=2?1:0);mv(p,0,k>=3?(i%2?7:-7):0)});seg.forEach((s,i)=>{s.style.transitionDelay=k>=3?(i*260)+"ms":"0ms";s.style.transform=k>=3?"scaleY(1)":"scaleY(0)"});
+     tl.textContent="";if(k>=3){const t=lab(g,0,0,"P(A)",{fs:12});[...t.childNodes].forEach(n=>tl.appendChild(n));t.remove();if(k===4){const e=el("tspan",{},tl);e.textContent=" = "+fmt(tot)}}op(tl,k>=3?1:0)}}}};
+/* 16 · Imagen inversa */
+A.preim={vb:"0 0 320 222",mk(c){const g=c.svg;const r=rng(16);const P=[...Array(22)].map(()=>({x:22+r()*276,y:24+r()*70,v:24+r()*272}));
+  el("rect",{x:10,y:10,width:300,height:96,rx:6,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,23,29,"Ω",{c:C.cj});
+  const Y=190;el("line",{x1:10,y1:Y,x2:310,y2:Y,stroke:C.fg,"stroke-width":.8},g);lab(g,304,Y+18,"ℝ",{});
+  const xl=lab(g,316,150,"X",{a:"end",c:C.va});
+  const band={a:120,b:190};const bd=el("rect",{y:Y-7,height:14,fill:C.cj,opacity:.4,cls:"anm-nt"},g);const bl=lab(g,0,Y+20,"B",{c:C.cj,fs:12});
+  const lines=el("g",{},g);const L=P.map(p=>el("line",{x1:p.x,y1:p.y,x2:p.v,y2:Y,stroke:C.va,"stroke-width":.6,opacity:.25,cls:"anm-nt"},lines));
+  const dots=P.map(p=>{el("circle",{cx:p.v,cy:Y,r:1.8,fill:C.fg},g);return el("circle",{cx:p.x,cy:p.y,r:3.4,fill:C.fg,stroke:C.cj,"stroke-width":0,cls:"anm-nt"},g)});
+  const pt2=lab(g,300,100,"",{a:"end",c:C.cj,fs:12});let K=0;
+  const upd=()=>{bd.setAttribute("x",band.a);bd.setAttribute("width",band.b-band.a);bl.setAttribute("x",(band.a+band.b)/2);
+    P.forEach((p,i)=>{const on=K>=2&&p.v>=band.a&&p.v<=band.b;dots[i].style.fill=on?C.cj:C.fg;dots[i].setAttribute("r",on?4.6:3.4);L[i].style.opacity=K<1?0:on?.9:K>=2?.08:.3;L[i].style.stroke=on?C.cj:C.va});
+    pt2.textContent=K>=2?"":"";if(K>=2){const t=lab(g,0,0,"X^{-1}(B)",{fs:12});[...t.childNodes].forEach(n=>pt2.appendChild(n));t.remove()}};
+  drag(c,bd,(p,f)=>{if(f)bd._o=p.x-band.a;const w=band.b-band.a;band.a=Math.max(10,Math.min(310-w,p.x-bd._o));band.b=band.a+w;upd()});
+  return{caps:[R`Un espacio muestral \(\cj{\Omega}\) con algunos de sus puntos \(\omega\).`,R`Una variable aleatoria \(\va{X}:\cj{\Omega}\to\mathbb{R}\) lleva cada \(\omega\) a un número \(\va{X}(\omega)\).`,
+   R`Un boreliano \(\cj{B}\) de la recta y su preimagen \(\va{X}^{-1}(\cj{B})=\{\omega:\va{X}(\omega)\in\cj{B}\}\). El intervalo se puede arrastrar.`,R`Al mover \(\cj{B}\) cambia la preimagen.`,
+   R`\(\va{X}\) es medible si cada \(\va{X}^{-1}(\cj{B})\) está en \(\F\). Todas esas preimágenes forman \(\sigma(\va{X})=\{\va{X}^{-1}(\cj{B}):\cj{B}\in\mathcal{B}(\mathbb{R})\}\), la \(\sigma\)-álgebra generada por \(\va{X}\).`],
+   go(k){K=k;op(xl,k>=1?1:0);op([bd,bl,pt2],k>=2?1:0);band.a=120;band.b=190;upd();
+     if(k===3)return c.tween(5000,p=>{const w=70;band.a=20+(220)*(.5-.5*Math.cos(p*Math.PI*2));band.b=band.a+w;upd()},null,1)}}}};
+/* 17 · σ(X) para X discreta */
+A.sX={vb:"0 0 320 224",mk(c){const g=c.svg;const r=rng(7);const VX=[80,160,240];const cols=[C.va,C.es,C.pa];
+  const P=[...Array(18)].map((_,i)=>({x:24+r()*272,y:26+r()*68,v:i%3}));
+  const fr=el("rect",{x:10,y:10,width:300,height:96,rx:6,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,23,29,"Ω",{c:C.cj});
+  const ax=el("g",{},g);el("line",{x1:30,y1:186,x2:290,y2:186,stroke:C.fg,"stroke-width":.8},ax);VX.forEach((x,i)=>{el("circle",{cx:x,cy:186,r:2.4,fill:C.fg},ax);lab(ax,x,204,String(i),{})});
+  const lines=P.map(p=>el("line",{x1:p.x,y1:p.y,x2:VX[p.v],y2:186,stroke:cols[p.v],"stroke-width":.7},g));
+  const cl=[0,0,0];const dots=P.map(p=>{const j=cl[p.v]++;const q=el("circle",{cx:0,cy:0,r:3.6,fill:C.fg},g);p.cx=VX[p.v]-18+(j%3)*18;p.cy=46+Math.floor(j/3)*18;return q});
+  const at=VX.map((x,i)=>{const q=el("g",{},g);el("ellipse",{cx:x,cy:55,rx:34,ry:30,fill:"none",stroke:cols[i],"stroke-width":1},q);lab(q,x,104,`{X=${i}}`,{c:C.cj,fs:12});return q});
+  const L8=["∅","{X=0}","{X=1}","{X=2}","{X≤1}","{X≠1}","{X≥1}","Ω"];const chips=L8.map((s,i)=>chip(g,44+(i%4)*77,150+Math.floor(i/4)*28,s,{fs:12}));
+  return{caps:[R`Un espacio muestral \(\cj{\Omega}\) y una variable aleatoria \(\va{X}\) que toma los valores 0, 1 y 2.`,R`Cada \(\omega\) va a su valor \(\va{X}(\omega)\).`,R`Se pinta cada punto según su valor.`,
+   R`Las preimágenes \(\{\va{X}=0\}\), \(\{\va{X}=1\}\), \(\{\va{X}=2\}\) son los átomos: disjuntos, y su unión es \(\cj{\Omega}\).`,
+   R`\(\sigma(\va{X})\) son las uniones de átomos: \(2^3=8\) eventos. Para saber si ocurrió uno de ellos alcanza con conocer el valor de \(\va{X}\).`],
+   go(k){op(lines,k===1?.7:0);op(ax,k<4?1:0);op(fr,k<3?1:.25);
+     dots.forEach((d,i)=>{const p=P[i];d.style.fill=k>=2?cols[p.v]:C.fg;d.style.transform=k>=3?`translate(${p.cx}px,${p.cy}px)`:`translate(${p.x}px,${p.y}px)`});
+     at.forEach(a=>op(a,k>=3?1:0));chips.forEach((q,i)=>{q.style.transitionDelay=k===4?(i*70)+"ms":"0ms";op(q,k===4?1:0)})}}}};
+/* 18 · Cardinales que explotan */
+A.card={vb:"0 0 320 214",mk(c){const g=c.svg;const bar=el("g",{},g);const segs=[...Array(16)].map((_,i)=>el("rect",{y:14,height:16,stroke:"var(--bg,#fff)","stroke-width":.8},bar));
+  const tA=lab(g,160,48,"",{fs:12,rm:true});const D=[...Array(256)].map(()=>el("circle",{r:2.6,fill:C.cj,cx:0,cy:0},g));const tE=lab(g,160,208,"",{fs:12,rm:true});
+  const big=lab(g,160,138,"65 536",{fs:34,rm:true,c:C.cj});
+  const lay=n=>{const N=2**(2**n),side=Math.sqrt(N);const sp=Math.min(9.4,140/side);const r=Math.min(6,sp*.32);D.forEach((d,i)=>{const on=i<N;const x=160+(i%side-(side-1)/2)*sp,y=126+(Math.floor(i/side)-(side-1)/2)*sp;
+    d.style.transform=`translate(${on?x:160}px,${on?y:126}px)`;d.setAttribute("r",on?r:0.1);op(d,on?.7:0);d.style.transitionDelay=on?(Math.min(i,255)*2)+"ms":"0ms"})};
+  return{caps:[R`Con un generador hay hasta \(2\) átomos y \(2^2=4\) eventos.`,R`Con dos: hasta \(2^2=4\) átomos y \(2^4=16\) eventos.`,R`Con tres: hasta \(2^3=8\) átomos y \(2^8=256\) eventos.`,
+   R`Con cuatro: hasta 16 átomos y \(2^{16}=65\,536\) eventos. Con \(n\) generadores, hasta \(2^n\) átomos y \(2^{2^n}\) eventos.`],
+   go(k){const n=k+1,A2=2**n,w=280/A2;segs.forEach((s,i)=>{s.setAttribute("x",20+i*w);s.setAttribute("width",i<A2?w:0);s.style.fill=AT[i%8];op(s,i<A2?.6:0)});
+     tA.textContent=`n = ${n}:  ${A2} átomos`;if(n<4){op(big,0);lay(n);tE.textContent=`${2**A2} eventos`}else{D.forEach(d=>op(d,.12));op(big,1);tE.textContent="65 536 eventos"}}}}};
+/* 19 · Álgebra vs σ-álgebra */
+A.alg={vb:"0 0 320 180",mk(c){const g=c.svg;const X=v=>30+260*v;const Y0=150;const ax=el("g",{},g);el("line",{x1:20,y1:Y0,x2:300,y2:Y0,stroke:C.fg,"stroke-width":.8},ax);
+  [[0,"0"],[1,"1"],[.5,"1/2"],[1/3,"1/3"],[.25,"1/4"]].forEach(([v,s])=>{el("line",{x1:X(v),y1:Y0-4,x2:X(v),y2:Y0+4,stroke:C.fg,"stroke-width":.8},ax);lab(ax,X(v),Y0+16,s,{fs:10,rm:true})});
+  const ivs=[...Array(10)].map((_,i)=>{const q=el("g",{},g);const n=i+1,y=Y0-14-i*10;el("line",{x1:X(1/n),y1:y,x2:X(1),y2:y,stroke:C.cj,"stroke-width":2},q);el("circle",{cx:X(1/n),cy:y,r:2.4,fill:C.cj},q);el("circle",{cx:X(1),cy:y,r:2.4,fill:C.cj},q);return q});
+  const lim=el("g",{},g);el("line",{x1:X(0),y1:24,x2:X(1),y2:24,stroke:C.op,"stroke-width":2.6},lim);el("circle",{cx:X(0),cy:24,r:3.4,fill:"var(--bg,#fff)",stroke:C.op,"stroke-width":1.4},lim);el("circle",{cx:X(1),cy:24,r:3.4,fill:C.op},lim);lab(lim,X(.5),16,"(0, 1]",{c:C.op,fs:12,rm:true});
+  const nat=el("g",{},g);const ND=[...Array(16)].map((_,i)=>{el("circle",{cx:22+i*18,cy:96,r:2,fill:C.fg},nat);lab(nat,22+i*18,116,String(i+1),{fs:9,rm:true});return el("circle",{cx:22+i*18,cy:96,r:5.5,fill:C.cj,opacity:0},nat)});
+  const nt=lab(nat,160,60,"",{fs:12,rm:true});
+  return{caps:[R`La clase \(\mathcal{C}\) de las uniones finitas de intervalos cerrados de \([0,1]\) es cerrada por uniones finitas.`,R`Los intervalos \([\tfrac1n,1]\) están en \(\mathcal{C}\) y crecen con \(n\).`,
+   R`Su unión es \(\bigcup_n[\tfrac1n,1]=(0,1]\), que no es unión finita de intervalos cerrados: la clase no es cerrada por uniones numerables.`,
+   R`Un álgebra que no es \(\sigma\)-álgebra: en \(\mathbb{N}\), la clase \(\mathcal{A}\) de los conjuntos finitos o de complemento finito. \(\{2\},\{2,4\},\{2,4,6\},\ldots\) están en \(\mathcal{A}\).`,
+   R`La unión numerable es el conjunto de los pares, que no es finito ni tiene complemento finito: \(\mathcal{A}\) es álgebra pero no \(\sigma\)-álgebra.`],
+   go(k){const ln=k<=2;op(ax,ln?1:0);op(lim,k===2?1:0);op(nat,k>=3?1:0);ivs.forEach((q,i)=>{q.style.transitionDelay=k===1?(i*160)+"ms":"0ms";op(q,ln&&k>=1?(k===2?.35:1):0)});
+     ND.forEach((d,i)=>{d.style.transitionDelay=k===3?(i/2*120)+"ms":"0ms";op(d,k>=3&&(i+1)%2===0&&(k===4||i<6)?.55:0)});
+     nt.textContent=k===3?"{2}, {2,4}, {2,4,6}, …":k===4?"{2, 4, 6, 8, …} ∉ 𝒜":"";nt.style.fill=k===4?C.op:""}}}};
+/* 20 · Límite superior e inferior */
+A.lims={vb:"0 0 330 214",mk(c){const g=c.svg;const NC=12,NR=8,x0=46,y0=34,w=18.5,h=19;
+  const F=[n=>1,n=>n>=4,n=>n%2===0,n=>n<=2,n=>0,n=>n%3===0,n=>n>=7,n=>n===5];const sup=[1,1,1,0,0,1,1,0],inf=[1,1,0,0,0,0,1,0];
+  [...Array(NC)].forEach((_,j)=>lab(g,x0+j*w+w/2,y0-8,String(j+1),{fs:9,rm:true}));lab(g,x0-30,y0-8,"n",{fs:11});
+  [...Array(NR)].forEach((_,i)=>lab(g,x0-16,y0+i*h+h/2+4,`ω_${i+1}`,{fs:11}));
+  const cells=[];for(let i=0;i<NR;i++)for(let j=0;j<NC;j++){const on=F[i](j+1);const r=el("rect",{x:x0+j*w+1,y:y0+i*h+1,width:w-2,height:h-2,fill:on?C.cj:"none",stroke:C.fg,"stroke-width":.3,opacity:on?0:1},g);r._on=on;r._j=j;cells.push(r)}
+  lab(g,286,y0-8,"sup",{fs:10,rm:true});lab(g,314,y0-8,"inf",{fs:10,rm:true});
+  const mS=sup.map((s,i)=>lab(g,286,y0+i*h+h/2+5,s?"●":"○",{fs:11,c:C.op,rm:true})),mI=inf.map((s,i)=>lab(g,314,y0+i*h+h/2+5,s?"●":"○",{fs:11,c:C.es,rm:true}));
+  const rowS=sup.map((s,i)=>el("rect",{x:x0-30,y:y0+i*h,width:NC*w+30,height:h,fill:"none",stroke:C.op,"stroke-width":1,rx:3},g)),rowI=inf.map((s,i)=>el("rect",{x:x0-30,y:y0+i*h+2,width:NC*w+30,height:h-4,fill:"none",stroke:C.es,"stroke-width":1,rx:3},g));
+  return{caps:[R`Cada columna es un evento \(\cj{A_n}\); una celda llena indica \(\omega\in\cj{A_n}\).`,R`Los eventos \(\cj{A_1},\ldots,\cj{A_{12}}\) (la sucesión sigue con el mismo patrón).`,
+   R`\(\limsup_n\cj{A_n}=\bigcap_{n}\bigcup_{k\ge n}\cj{A_k}\): los \(\omega\) que están en infinitos \(\cj{A_n}\).`,R`\(\liminf_n\cj{A_n}=\bigcup_{n}\bigcap_{k\ge n}\cj{A_k}\): los \(\omega\) que están en todos los \(\cj{A_n}\) desde algún \(n\) en adelante.`,
+   R`Siempre \(\liminf\cj{A_n}\subset\limsup\cj{A_n}\). Borel–Cantelli: si \(\sum_n\pr{P}(\cj{A_n})<\infty\), entonces \(\pr{P}(\limsup\cj{A_n})=0\).`],
+   go(k){cells.forEach(r=>{if(r._on){r.style.transitionDelay=k===1?(r._j*90)+"ms":"0ms";op(r,k>=1?.6:0)}});
+     mS.forEach(m=>op(m,k>=2?1:0));mI.forEach(m=>op(m,k>=3?1:0));rowS.forEach((r,i)=>op(r,(k===2||k===4)&&sup[i]?1:0));rowI.forEach((r,i)=>op(r,(k===3||k===4)&&inf[i]?1:0))}}}};
+/* 21 · Dados que se tiran solos */
+A.dice={vb:"0 0 320 214",mk(c){const g=c.svg;const B0=186,hx=i=>18+i*23;let cnt=[0,0,0,0,0,0],n=0,hit=0,pts=[];
+  el("line",{x1:12,y1:B0,x2:158,y2:B0,stroke:C.fg,"stroke-width":.8},g);const bars=cnt.map((_,i)=>{lab(g,hx(i)+8,B0+14,String(i+1),{fs:11,rm:true});return el("rect",{x:hx(i),width:16,y:B0,height:0,fill:i>=4?C.cj:C.gr,opacity:.65,cls:"anm-nt"},g)});
+  const yS=v=>B0-v*420;el("line",{x1:12,x2:158,y1:yS(1/6),y2:yS(1/6),stroke:C.pr,"stroke-width":.8,"stroke-dasharray":"3 3"},g);lab(g,158,yS(1/6)-4,"1/6",{a:"end",fs:10,c:C.pr,rm:true});
+  const px=v=>178+132*Math.log10(Math.max(1,v))/4,py=f=>B0-f*160;
+  el("line",{x1:178,y1:B0,x2:312,y2:B0,stroke:C.fg,"stroke-width":.8},g);el("line",{x1:178,y1:B0,x2:178,y2:py(1),stroke:C.fg,"stroke-width":.8},g);
+  [1,10,100,1e3,1e4].forEach(v=>lab(g,px(v),B0+14,v>=1e3?(v===1e3?"10³":"10⁴"):String(v),{fs:9,rm:true}));lab(g,174,py(1)+4,"1",{a:"end",fs:9,rm:true});
+  el("line",{x1:178,x2:312,y1:py(1/3),y2:py(1/3),stroke:C.pr,"stroke-width":.9,"stroke-dasharray":"4 3"},g);lab(g,312,py(1/3)-5,"P(A) = 1/3",{a:"end",fs:10,c:C.pr});
+  const path=el("path",{fill:"none",stroke:C.cj,"stroke-width":1.3,cls:"anm-nt"},g);const info=lab(g,312,22,"",{a:"end",fs:11,rm:true});lab(g,16,22,"A = {5, 6}",{a:"start",fs:11,c:C.cj,rm:true});
+  const roll=()=>{const f=Math.floor(Math.random()*6);cnt[f]++;n++;if(f>=4)hit++;if(pts.length<2||px(n)-pts[pts.length-1][0]>.6)pts.push([px(n),py(hit/n)])};
+  const draw=()=>{bars.forEach((b,i)=>{const v=n?cnt[i]/n:0;b.setAttribute("y",yS(v));b.setAttribute("height",B0-yS(v))});path.setAttribute("d",pts.length?"M"+pts.map(p=>p[0].toFixed(1)+" "+p[1].toFixed(1)).join("L"):"");
+    info.textContent=n?`n = ${n.toLocaleString("es-AR")}   f = ${fmt(hit/n,3)}`:""};
+  const reset=()=>{cnt=[0,0,0,0,0,0];n=0;hit=0;pts=[]};const TG=[0,10,100,1000,10000];
+  return{caps:[R`Se tira un dado equilibrado. El evento es \(\cj{A}=\{5,6\}\), con \(\pr{P}(\cj{A})=1/3\).`,R`10 tiradas: la frecuencia relativa todavía salta mucho.`,R`100 tiradas.`,R`1000 tiradas.`,
+   R`10 000 tiradas: la frecuencia relativa se acerca a \(\pr{P}(\cj{A})=1/3\) y cada cara se acerca a \(1/6\) (ley de los grandes números, Unidad 6).`],
+   go(k){if(n>TG[k]||n<(TG[k-1]||0)){reset();while(n<(TG[k-1]||0))roll()}draw();if(!k)return;const n0=n,n1=TG[k];
+     return c.tween(k===1?1600:2600,p=>{const t=Math.round(n0+(n1-n0)*p*p);while(n<t)roll();draw()},null)}}}};
+/* 22 · Independencia vs disjuntos */
+A.indep={vb:"0 0 320 214",mk(c){const g=c.svg;const S=200,O=8,X=v=>O+v*S;let t=.1;const pa=.4,wb=.3;
+  el("rect",{x:O,y:O,width:S,height:S,fill:"none",stroke:C.fg,"stroke-width":.8},g);lab(g,O+13,O+19,"Ω",{c:C.cj});
+  el("rect",{x:X(0),y:O,width:pa*S,height:S,fill:C.pa,opacity:.18,stroke:C.pa,"stroke-width":1},g);lab(g,X(.2),O+S-10,"A",{c:C.pa});
+  const rB=el("rect",{y:O,width:wb*S,height:S,fill:C.va,opacity:.18,stroke:C.va,"stroke-width":1,cls:"anm-nt"},g);const tB=lab(g,0,O+22,"B",{c:C.va,cls:"anm-nt"});
+  const rI=el("rect",{y:O,height:S,fill:C.cj,opacity:.5,cls:"anm-nt"},g);
+  const b1=el("rect",{x:226,width:26,fill:C.cj,opacity:.6,cls:"anm-nt"},g),b2=el("rect",{x:274,width:26,y:176-.12*400,height:.12*400,fill:C.pr,opacity:.6},g);
+  el("line",{x1:220,x2:308,y1:176,y2:176,stroke:C.fg,"stroke-width":.8},g);lab(g,239,192,"P(A∩B)",{fs:9});lab(g,287,192,"P(A)P(B)",{fs:9});
+  const v1=lab(g,239,0,"",{fs:10,rm:true}),v2=lab(g,287,176-.12*400-5,"0,12",{fs:10,rm:true});const st=lab(g,264,24,"",{fs:11,rm:true}),st2=lab(g,264,38,"",{fs:11,rm:true});
+  const draw=()=>{rB.setAttribute("x",X(t));tB.setAttribute("x",X(t+wb/2));const ov=Math.max(0,Math.min(pa,t+wb)-t);rI.setAttribute("x",X(t));rI.setAttribute("width",Math.max(0,Math.min(pa,t+wb)-t)*S);
+    b1.setAttribute("y",176-ov*400);b1.setAttribute("height",ov*400);v1.setAttribute("y",176-ov*400-5);v1.textContent=fmt(ov);
+    const ind=Math.abs(ov-.12)<.006;st.textContent=ov===0?"disjuntos":ind?"independientes":"no independientes";st2.textContent=ov===0?"no independientes":"";st.style.fill=st2.style.fill=ov===0?C.op:ind?C.es:""};
+  drag(c,rB,(p,f)=>{if(f)rB._o=p.x-X(t);t=Math.max(0,Math.min(1-wb,(p.x-rB._o-O)/S));draw()});
+  const go2=(to,ms)=>{const f=t;return c.tween(ms,p=>{t=f+(to-f)*p;draw()})};
+  return{caps:[R`\(\pr{P}(\cj{A})=0{,}4\) y \(\pr{P}(\cj{B})=0{,}3\), así que la independencia pide \(\pr{P}(\cj{A}\cap\cj{B})=0{,}12\). La franja \(\cj{B}\) se puede arrastrar.`,
+   R`Con \(\pr{P}(\cj{A}\cap\cj{B})=0{,}12\) son independientes, aunque se superponen.`,R`Disjuntos: \(\pr{P}(\cj{A}\cap\cj{B})=0\neq0{,}12=\pr{P}(\cj{A})\pr{P}(\cj{B})\).`,
+   R`Si \(\pr{P}(\cj{A})>0\) y \(\pr{P}(\cj{B})>0\), dos eventos disjuntos nunca son independientes: saber que ocurrió \(\cj{A}\) asegura que no ocurrió \(\cj{B}\).`],
+   go(k){if(k===0){t=.1;draw();return}if(k===1)return go2(.28,1400);if(k===2)return go2(.62,1400);t=.62;draw()}}}};
+
+/* placement: id del bloque -> animaciones */
+const PLACE={"def-sigma":["venn","alg"],"def-generada":["sA","sAB","part","hasse","nest","inter","union","card","preim","sX","borel"],
+  "def-prob":["area","dice"],"her-disjuntar":["ie"],"def-monotona":["mono","lims"],"def-condicional":["tree"],"teo-total":["total","bayes"],"def-indepev":["indep"]};
+window.__ANIM_U1={A,PLACE};
+
+const mount=it=>{const D=A[it.dataset.anim];if(!D)return null;const st=it.querySelector(".anm-st");const svg=el("svg",{viewBox:D.vb,class:"anm-svg",role:"img"});st.prepend(svg);
+  const cap=st.querySelector(".anm-cap"),kk=st.querySelector(".anm-k");const btn=s=>st.querySelector(`[data-a="${s}"]`);
+  const c={svg,defs:el("defs",{},svg),_r:new Set(),
+    stop(){this._r.forEach(f=>f());this._r.clear()},
+    tween(ms,f,done,loop){if(RM()&&!loop){f(1);done&&done();return 0}let s=null,id=0,ok=1;const fr=t=>{if(!ok)return;if(s==null)s=t;let p=Math.min(1,(t-s)/ms);f(loop?p:eio(p));if(p<1)id=requestAnimationFrame(fr);else if(loop){s=t;id=requestAnimationFrame(fr)}else{done&&done();}};id=requestAnimationFrame(fr);this._r.add(()=>{ok=0;cancelAnimationFrame(id)});return loop?0:ms},
+    cap(h){cap.innerHTML=h;rk(cap)}};
+  const rk=n=>{try{window.__KO&&renderMathInElement(n,window.__KO)}catch(_){}};
+  const R1=D.mk(c);const N=R1.caps.length;let k=0,tm=0,pl=0;
+  const show=i=>{k=i;c.stop();const d=R1.go(k)||0;cap.innerHTML=R1.caps[k];rk(cap);kk.textContent=`${k+1} de ${N}`;btn("p").disabled=k===0;btn("n").disabled=k===N-1;return d};
+  const stopP=()=>{pl=0;clearTimeout(tm);btn("r").textContent="Reproducir"};
+  const next=()=>{if(!pl)return;if(k>=N-1){stopP();return}const d=show(k+1);if(k>=N-1){tm=setTimeout(stopP,d+200);return}tm=setTimeout(next,Math.max(2800,d+1400))};
+  btn("p").onclick=()=>{stopP();show(Math.max(0,k-1))};btn("n").onclick=()=>{stopP();show(Math.min(N-1,k+1))};
+  btn("r").onclick=()=>{if(pl){stopP();return}pl=1;btn("r").textContent="Pausa";if(k>=N-1)show(0);tm=setTimeout(next,1200)};
+  st.addEventListener("pointerdown",e=>e.stopPropagation());
+  svg.classList.add("q");show(0);requestAnimationFrame(()=>requestAnimationFrame(()=>svg.classList.remove("q")));
+  return{pause(){stopP();c.stop()}}};
+
+const init=()=>{document.querySelectorAll(".anm").forEach(it=>{const b=it.querySelector("[data-a=v]"),st=it.querySelector(".anm-st");let M=null;
+  b.addEventListener("click",()=>{const on=!it.classList.contains("on");if(on){it.classList.add("on");if(!M)M=mount(it);b.textContent="Ocultar";
+      if(!RM())st.animate([{opacity:0,transform:"translateY(6px)"},{opacity:1,transform:"none"}],{duration:380,easing:"cubic-bezier(.65,0,.35,1)"})}
+    else{it.classList.remove("on");b.textContent="Ver animado";M&&M.pause()}
+    window.__re&&setTimeout(window.__re,60)})});};
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+</script>
 <script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body>
 </html>
